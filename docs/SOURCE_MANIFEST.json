@@ -1,0 +1,16 @@
+{
+  "recorded": "2026-12-14",
+  "purpose": "Original references; changes require explicit owner review, never automatically regenerate to hide a mismatch",
+  "sources": [
+    {
+      "path": "OldPaper+Poster/A_Novel_Approach_for_GenAI_integrated_Quadruped__Copy_.pdf",
+      "bytes": 7775763,
+      "sha256": "8fface91403b53e05318ac945eaa21b4e3cc98412f6b3a83190d87e9ad7610f1"
+    },
+    {
+      "path": "OldPaper+Poster/Andrew Ye_ 2024-2025 Science Fair Combined (1).pdf",
+      "bytes": 5256070,
+      "sha256": "c726116df6502eb6ff4fe7e003140ab881d4eec009c481e49a7f399b4af028a2"
+    }
+  ]
+}

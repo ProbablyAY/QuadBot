@@ -1,0 +1,17 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.sh text eol=lf
+.githooks/* text eol=lf
+*.pdf binary
+*.stl binary
+*.step binary
+*.STEP binary
+*.f3d binary
+*.png binary
+*.jpg binary
+*.kicad_sch text eol=lf
+*.kicad_pcb text eol=lf
+*.kicad_pro text eol=lf

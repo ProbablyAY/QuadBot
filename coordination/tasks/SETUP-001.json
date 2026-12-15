@@ -1,0 +1,44 @@
+{
+  "id": "SETUP-001",
+  "owner": "codex-coordinator-20261214",
+  "state": "blocked",
+  "objective": "Bootstrap shared protocols, hardware evidence, task ownership and Git; commit and push after owner supplies remote",
+  "scopes": [
+    ".gitattributes",
+    ".githooks",
+    ".gitignore",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "PCB Design/README.md",
+    "PROJECT_MEMORY.md",
+    "README.md",
+    "coordination/HANDOFF_TEMPLATE.md",
+    "coordination/TASKS.md",
+    "coordination/tasks/SETUP-001-handoff.md",
+    "coordination/tasks/SETUP-001.json",
+    "docs/COLLABORATION.md",
+    "docs/DECISIONS.md",
+    "docs/GIT_AND_RECOVERY.md",
+    "docs/HARDWARE_BASELINE.md",
+    "docs/KICAD_MCP_PLAN.md",
+    "docs/SOURCE_MANIFEST.json",
+    "tools"
+  ],
+  "acceptance": [
+    "Shared startup instructions and central memory usable by Codex, Claude Code and ChatGPT",
+    "Evidence-backed hardware inventory and unchanged original PDFs",
+    "Local claim conflicts and Git staged snapshot checks validated",
+    "Initial Git commit created and verified",
+    "Push verified at owner-provided remote; pending remote URL"
+  ],
+  "dependencies": [],
+  "created": "2026-12-15T00:30:52+00:00",
+  "updated": "2026-12-15T00:32:02+00:00",
+  "summary": "Local setup and six guardrail tests complete; initial commit follows. Remote push waiting for owner-provided URL.",
+  "validation": [
+    "Read all 12 source PDF pages as extracted text; visually inspected paper p2 hardware figure and full poster",
+    "python tools/test_workspace.py: 6 tests passed",
+    "python tools/workspace.py check: passed before staging"
+  ],
+  "handoff": "coordination/tasks/SETUP-001-handoff.md"
+}

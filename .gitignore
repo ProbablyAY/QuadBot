@@ -1,0 +1,31 @@
+# Local tools, private configuration, generated output
+.tools/
+.coordination/
+tmp/
+output/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+*.pem
+*.key
+credentials.json
+secrets.json
+.mcp.json
+.claude/settings.local.json
+.codex/config.toml
+.DS_Store
+Thumbs.db
+*.log
+# KiCad source files stay tracked; transient editor data does not.
+*.lck
+*.kicad_prl
+*-backups/
+_autosave-*
+~*.kicad_sch
+~*.kicad_pcb
+# Mechanical/electrical exports are released intentionally, not globally ignored.

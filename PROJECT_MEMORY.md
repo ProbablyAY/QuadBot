@@ -1,0 +1,40 @@
+# QuadBot central memory
+
+Updated: 2026-12-14. Maintainer: current coordinator (initially Codex).
+
+## Mission and current request
+
+Andrew is designing mechanical version 5 for lower weight and better packaging. Develop a custom PCB to take over motion/power duties currently handled by a REV Control Hub and Expansion Hub, with Raspberry Pi 5 compute. First establish safe collaboration and Git, then consider repository-local KiCad MCP connections for Codex and Claude Code.
+
+## Known state and confidence
+
+- **User-confirmed, 2026-12-14:** current actuation uses REV Control + Expansion Hub; custom PCB + Raspberry Pi 5 is the intended direction; Andrew owns mechanical V5; all work stays in this folder.
+- **Historical PDFs, visually checked:** eight goBILDA 12 V DC motors, four servos labeled "20kg", Raspberry Pi 5, one REV Control Hub, one Expansion Hub, REV distance sensor, MLX90640 thermal camera, LiDAR, dual-band Wi-Fi dongle. See `docs/HARDWARE_BASELINE.md` for page references and gaps.
+- **Historical design:** four differential leg modules; two motor inputs per leg; worm gearing/counterbalancing; prior printed drivetrain failures at hex bores/teeth; spring-supported wheels used during development. These observations do not certify V5 dimensions or load capacity.
+- **At workspace intake:** only two reference PDFs and an empty `PCB Design/` directory. No firmware, native CAD, schematics, PCB, BOM, part numbers or measured electrical budgets were supplied.
+- Exact actuator SKUs, motor gearing/encoders/stall currents, servo voltage/current, battery pack and connector pinouts remain **unverified**. An old "12 V battery" description is not a complete supply specification. The poster's 15 A experiment is not a verified per-motor stall rating.
+
+## Collaboration and decisions
+
+- Protocol: `AGENTS.md`; entry point for Claude: `CLAUDE.md`; practical workflow: `docs/COLLABORATION.md`.
+- Task authority: `coordination/TASKS.md` + individual JSON records. Same-checkout claims are enforced by the local coordination tool; remote clones need coordinator serialization. Claims do not prevent arbitrary manual writes.
+- One coordinator integrates Git and maintains shared memory; workers own disjoint paths. Andrew remains mechanical/product owner. Handoffs are files, not assumptions about shared chat memory.
+- Protect original references using `docs/SOURCE_MANIFEST.json` hashes. Keep native source and project-local libraries versioned; ignore generated/private state.
+- No driver IC, regulator, MCU, communications bus or manufacturing stack has been selected. No energized hardware work is authorized by workspace setup.
+- Design/workflow decision history: `docs/DECISIONS.md`.
+
+## Git and recovery
+
+Local repository initialized on `main`; local checks configured. Remote publishing requires an owner-provided remote URL and authentication. Read the latest SETUP-001 record and `git remote -v` / `git status` for actual publication state; do not infer a completed push from this document.
+
+## Next work in order
+
+1. Finish SETUP-001 validation, commit and push to the owner's chosen remote.
+2. HW-001: confirm exact actuator models and electrical data; capture battery, feedback and connector inventory with evidence.
+3. IFACE-001: agree V5 board envelope/mounting/keepouts, harness routing, power and control requirements with Andrew.
+4. MCP-001: inspect available KiCad/Codex/Claude versions and a suitable MCP implementation; review permissions; configure project-local integrations and test on a disposable copy before real design edits.
+5. ARCH-001: compare controller/power architectures against verified loads; review a proposed block diagram and protection behavior before schematic/layout.
+
+## Unresolved questions
+
+Git destination/visibility; exact motor and servo SKUs; battery chemistry/cell count/full-charge voltage and BMS; measured peak/sustained loads; encoder signal levels and resolution; mass/torque/speed targets; PCB envelope/layer and assembly constraints; installed KiCad and agent versions; appropriate supported MCP implementation.
