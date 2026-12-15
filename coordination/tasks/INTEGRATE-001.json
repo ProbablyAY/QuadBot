@@ -1,7 +1,7 @@
 {
   "id": "INTEGRATE-001",
   "owner": "codex-integration-20261214",
-  "state": "blocked",
+  "state": "done",
   "objective": "Integrate HW-001 draft 0.1 and user-confirmed decisions using freeze acknowledgement and sealed receipt",
   "scopes": [
     "PROJECT_MEMORY.md",
@@ -15,13 +15,10 @@
     "Inspect project-local vendor assets and confirm local view state exclusion",
     "Validate exact staged source checkpoint, obtain real roster acknowledgements, seal INT-010 and commit without bypassing hooks"
   ],
-  "dependencies": [
-    "Claude final workspace-digest acknowledgement after shared updates",
-    "Independent electrical and footprint review remains an HW-001 dependency, not required to archive this unreviewed draft"
-  ],
+  "dependencies": [],
   "created": "2026-12-15T20:35:10+00:00",
-  "updated": "2026-12-15T20:35:10+00:00",
-  "summary": "Shared records prepared; source checkpoint ready for final roster acknowledgement. No independent electrical review, new ERC, commit or push claimed.",
+  "updated": "2026-12-15T20:41:40+00:00",
+  "summary": "INT-010 sealed, committed at 46271ef3fb1ed75b2da1a26ccf35d67c99934149, pushed and exact remote main verified; thawed. Post-commit bookkeeping awaits next checkpoint.",
   "validation": [
     {
       "command": "git check-ignore -v PCB Design/arm-board/arm-board.kicad_prl",
@@ -30,6 +27,14 @@
     {
       "command": "Inspect project library tables, vendor footprints and STEP header",
       "result": "Project-relative links; 2 footprints and 1 STEP model, max file 1.79 MB; importer provenance present. TI geometry and redistribution licensing not verified."
+    },
+    {
+      "command": "python tools/workspace.py check --staged; python tools/integration.py verify; normal pre-commit hook",
+      "result": "PASS: source integrity, explicit staged snapshot, roster acknowledgements and sealed receipt. No new ERC or DRC."
+    },
+    {
+      "command": "git push origin main; git ls-remote origin refs/heads/main",
+      "result": "PASS: nonforce push succeeded; remote main equals 46271ef3fb1ed75b2da1a26ccf35d67c99934149"
     }
   ],
   "handoff": "coordination/tasks/INTEGRATE-001-handoff.md",
@@ -41,12 +46,16 @@
     "checked_date": "2026-12-15"
   },
   "context": {
-    "head": "80a3dfcb562992ba3705131e027b63684d219e90",
-    "summary": "Read root rules, memory, task board, collaboration/selection guides, active claims and relevant HW/ARCH/MCP/PWR/DRV/PARTS/PUBLISH handoffs. Confirmed draft files, existing prl ignore, project-relative vendor links and review limits."
+    "head": "46271ef3fb1ed75b2da1a26ccf35d67c99934149",
+    "summary": "After INT-010 commit and verified push, reread AGENTS, memory, task board, collaboration/selection guides, own records, HW-001 handoff and committed change summary. Freeze thawed. No further implementation resumed."
   },
   "integration": {
     "id": "INT-010",
-    "status": "prepared; awaiting final real acknowledgements",
-    "pushed": false
+    "commit": "46271ef3fb1ed75b2da1a26ccf35d67c99934149",
+    "branch": "main",
+    "status": "committed and pushed; remote full hash verified; thawed",
+    "pushed": true,
+    "remote_ref": "origin/main",
+    "remote_verified_head": "46271ef3fb1ed75b2da1a26ccf35d67c99934149"
   }
 }

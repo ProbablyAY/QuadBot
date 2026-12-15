@@ -1,0 +1,39 @@
+{
+  "id": "INT-011",
+  "coordinator": "codex-integration-20261214",
+  "base_head": "46271ef3fb1ed75b2da1a26ccf35d67c99934149",
+  "tasks": {
+    "ARCH-001": "claude-arch-20261214",
+    "DRV-001": "codex-integration-20261214",
+    "HW-001": "claude-arch-20261214",
+    "MCP-003": "claude-arch-20261214",
+    "PARTS-003": "codex-integration-20261214",
+    "PUBLISH-002": "codex-integration-20261214",
+    "PWR-001": "claude-arch-20261214"
+  },
+  "participants": [
+    "claude-arch-20261214",
+    "codex-integration-20261214"
+  ],
+  "receipt": "coordination/integrations/INT-011.json",
+  "created": "2026-12-15T23:22:51+00:00",
+  "acknowledgements": {
+    "codex-integration-20261214": {
+      "base_head": "46271ef3fb1ed75b2da1a26ccf35d67c99934149",
+      "workspace_digest": "bd8dd2d86cbe7254ca1b557bbc7d37c9d6373ff201fb9f1568836166f28f4be1",
+      "summary": "Read current rules, memory, task board, selection guide, INTEGRATE-001 record/handoff and exact four-file bookkeeping diff at 46271ef; source integrity and staged guardrails passed; writes stopped for final bookkeeping checkpoint.",
+      "at": "2026-12-15T23:22:51+00:00"
+    },
+    "claude-arch-20261214": {
+      "base_head": "46271ef3fb1ed75b2da1a26ccf35d67c99934149",
+      "workspace_digest": "bd8dd2d86cbe7254ca1b557bbc7d37c9d6373ff201fb9f1568836166f28f4be1",
+      "summary": "Read INT-011 final shared records and staged bookkeeping diff at 46271ef; writes stopped.",
+      "at": "2026-12-15T23:23:58+00:00"
+    }
+  },
+  "sealed": true,
+  "sealed_at": "2026-12-15T23:24:20+00:00",
+  "staged_digest": "409a16fecba24b1190fff4a016a15567aef472de05e0b2d6d3477378e494e408",
+  "workspace_digest": "bd8dd2d86cbe7254ca1b557bbc7d37c9d6373ff201fb9f1568836166f28f4be1",
+  "roster_confirmed": true
+}
