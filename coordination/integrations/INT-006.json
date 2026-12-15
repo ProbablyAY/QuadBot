@@ -1,0 +1,51 @@
+{
+  "id": "INT-006",
+  "coordinator": "codex-integration-20261214",
+  "base_head": "dfc3bf81c6dbe585d71b8267254bd1f26f3447f0",
+  "tasks": {
+    "ARCH-001": "claude-arch-20261214",
+    "MCP-001": "codex-mcp-20261214",
+    "MCP-002": "codex-mcp-20261214",
+    "PARTS-002": "codex-parts-20261214",
+    "PUBLISH-002": "codex-integration-20261214"
+  },
+  "participants": [
+    "claude-arch-20261214",
+    "codex-integration-20261214",
+    "codex-mcp-20261214",
+    "codex-parts-20261214"
+  ],
+  "receipt": "coordination/integrations/INT-006.json",
+  "created": "2026-12-15T03:56:29+00:00",
+  "acknowledgements": {
+    "codex-parts-20261214": {
+      "base_head": "dfc3bf81c6dbe585d71b8267254bd1f26f3447f0",
+      "workspace_digest": "7c2ae0f534a2be9fef0c21d5f5d206e2fbf1080a32ee72ed3c31e2f2ad60ce14",
+      "summary": "Refreshed shared protocols, memory, task records/handoffs and relevant INT-005/current metadata diff at dfc3bf8; own research context/publication record finalized; source writes stopped through INT-006 checkpoint and main fast-forward",
+      "at": "2026-12-15T03:56:38+00:00"
+    },
+    "codex-integration-20261214": {
+      "base_head": "dfc3bf81c6dbe585d71b8267254bd1f26f3447f0",
+      "workspace_digest": "7c2ae0f534a2be9fef0c21d5f5d206e2fbf1080a32ee72ed3c31e2f2ad60ce14",
+      "summary": "Read final shared records and all current checkpoint metadata at dfc3bf8; confirmed four-session roster and user-authorized main fast-forward plan; stop writes through INT-006 seal, commit, branch switch and verified push",
+      "at": "2026-12-15T03:56:39+00:00"
+    },
+    "codex-mcp-20261214": {
+      "base_head": "dfc3bf81c6dbe585d71b8267254bd1f26f3447f0",
+      "workspace_digest": "7c2ae0f534a2be9fef0c21d5f5d206e2fbf1080a32ee72ed3c31e2f2ad60ce14",
+      "summary": "Read final INT-006 records and diff at dfc3bf8; edits stopped through checkpoint commit, main fast-forward and push",
+      "at": "2026-12-15T03:58:12+00:00"
+    },
+    "claude-arch-20261214": {
+      "base_head": "dfc3bf81c6dbe585d71b8267254bd1f26f3447f0",
+      "workspace_digest": "7c2ae0f534a2be9fef0c21d5f5d206e2fbf1080a32ee72ed3c31e2f2ad60ce14",
+      "summary": "Read final INT-006 records and diff at dfc3bf8 (PARTS-002 context/publication update, PUBLISH-002 plan, my ARCH-001.json context refresh preserved); main 62d0bba is ancestor; edits stopped through checkpoint commit, main fast-forward and push",
+      "at": "2026-12-15T03:58:44+00:00"
+    }
+  },
+  "sealed": true,
+  "sealed_at": "2026-12-15T04:00:19+00:00",
+  "staged_digest": "391c30911f75cdd0ba0a7c14d14798a38d25a43789475e0178525383bb033909",
+  "workspace_digest": "7c2ae0f534a2be9fef0c21d5f5d206e2fbf1080a32ee72ed3c31e2f2ad60ce14",
+  "roster_confirmed": true
+}

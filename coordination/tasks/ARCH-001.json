@@ -20,7 +20,7 @@
     "battery selection (deferred)"
   ],
   "created": "2026-12-15T02:20:57+00:00",
-  "updated": "2026-12-15T03:50:00+00:00",
+  "updated": "2026-12-15T03:56:00+00:00",
   "summary": "Architecture v0.6 = schematic-start baseline (arm board first). PARTS-002 v0.5 findings V05-01..V05-11 all accepted (V05-08 deferred) with resolutions; resume file written. Uncommitted; ready for coordinator freeze, ack pending relay.",
   "validation": [
     {
@@ -45,8 +45,8 @@
     "checked_date": "2026-12-14"
   },
   "context": {
-    "head": "f4bbda977431e6ec35e088867bb9cb72ba450941",
-    "summary": "2026-12-14 ~21:40 CT: reread workspace status, PARTS-002 v0.5 refresh section (read-only), own records. Same HEAD, no freeze active."
+    "head": "dfc3bf81c6dbe585d71b8267254bd1f26f3447f0",
+    "summary": "Post-INT-005 refresh 2026-12-14 21:55 CT: read git show --stat HEAD (11 files, ARCH-001/PARTS-001/PARTS-002 + INT-005 receipt), confirmed committed ARCH-001 files match acknowledged v0.6; GitHub branch codex/kicad-mcp-setup = dfc3bf8 verified via API, main unchanged 62d0bba. Shared memory/task board unchanged."
   },
   "review": {
     "reviewed": "PARTS-002 docs/architecture/PARTS-001_parts-shortlist.md",

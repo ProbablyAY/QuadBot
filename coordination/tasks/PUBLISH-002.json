@@ -1,0 +1,48 @@
+{
+  "id": "PUBLISH-002",
+  "owner": "codex-integration-20261214",
+  "state": "blocked",
+  "objective": "Merge acknowledged codex/kicad-mcp-setup checkpoint into main, push without force, and verify remote main hash",
+  "scopes": [
+    "coordination/tasks/PUBLISH-002-handoff.md",
+    "coordination/tasks/PUBLISH-002.json"
+  ],
+  "acceptance": [
+    "Verify all four real INT-006 acknowledgements against the same current HEAD/workspace",
+    "Seal and commit publication checkpoint with only reviewed explicit paths and mandatory receipt",
+    "Fast-forward main to reviewed task-branch tip without force or loss of work; push origin/main",
+    "Verify remote main full hash equals local main and report branch, commit and publication status"
+  ],
+  "dependencies": [
+    "Fresh Claude and MCP owner acknowledgements; no file changes after acknowledgements",
+    "Remote main must remain an ancestor; no force push or automatic divergent merge"
+  ],
+  "created": "2026-12-15T03:55:08+00:00",
+  "updated": "2026-12-15T03:56:28+00:00",
+  "summary": "Main fast-forward planned; awaiting fresh INT-006 acknowledgements before checkpoint commit, branch switch and push",
+  "validation": [
+    {
+      "command": "git status/diff/log; git merge-base --is-ancestor main codex/kicad-mcp-setup; git ls-remote origin refs/heads/main refs/heads/codex/kicad-mcp-setup",
+      "result": "main62d0bba4d57e05caf1b88632c9f7c54ea924dc96 is ancestor of source dfc3bf81c6dbe585d71b8267254bd1f26f3447f0; remote hashes match. Only pre-existing working edit was Claude ARCH-001 JSON refresh; source/index otherwise unchanged. INT-005 checks previously passed15 tests."
+    }
+  ],
+  "handoff": "coordination/tasks/PUBLISH-002-handoff.md",
+  "routing": {
+    "client": "Codex",
+    "actual_model": "unknown",
+    "recommendation": "Codex coordinator with capable reasoning model",
+    "reason": "shared-checkout Git publication and synchronization barrier",
+    "checked_date": "2026-12-14"
+  },
+  "context": {
+    "head": "dfc3bf81c6dbe585d71b8267254bd1f26f3447f0",
+    "summary": "Read AGENTS, PROJECT_MEMORY, TASKS, collaboration/selection guides, ARCH/PARTS/MCP JSON/handoffs, INT-005 receipt and relevant Git diff/log. Remote source dfc3bf8 and main62d0bba verified; main ancestry confirmed. Preserve Claude post-INT-005 context edit."
+  },
+  "integration": {
+    "id": "INT-006",
+    "plan": "Commit reviewed metadata checkpoint on task branch with fresh seal; keep all writers stopped through fast-forward main and remote verification. A fast-forward creates no additional merge commit. Publish source checkpoint too, then origin/main. Thaw after outcome and require refresh.",
+    "initial_main": "62d0bba4d57e05caf1b88632c9f7c54ea924dc96",
+    "initial_source": "dfc3bf81c6dbe585d71b8267254bd1f26f3447f0",
+    "pushed": false
+  }
+}

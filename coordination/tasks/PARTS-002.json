@@ -68,8 +68,8 @@
     "checked_date": "2026-12-14"
   },
   "context": {
-    "head": "f4bbda977431e6ec35e088867bb9cb72ba450941",
-    "summary": "Integration intake: reread AGENTS, PROJECT_MEMORY, TASKS, COLLABORATION, selection guide, all ARCH/PARTS/MCP records and handoffs, architecture v0.6/resume note and v0.5 shortlist. Same HEAD. Andrew explicitly assigned this chat coordinator role for checkpoint integration; coordinator identity codex-integration-20261214, retained research identity codex-parts-20261214."
+    "head": "dfc3bf81c6dbe585d71b8267254bd1f26f3447f0",
+    "summary": "Post-INT-005 / PUBLISH-002 intake: reread shared protocol/memory/task records and handoffs, relevant committed diff/log; checkpoint dfc3bf8 published/verified on task branch. Same chat is coordinator for user-authorized main merge. Research claims retained; no research source edits."
   },
   "evidence": [
     "docs/architecture/PARTS-001_parts-shortlist.md"
@@ -80,9 +80,11 @@
   },
   "integration": {
     "id": "INT-005",
-    "status": "Preparing research checkpoint freeze; no commit/push yet",
+    "status": "INT-005 checkpoint committed and remote task-branch hash verified; main merge pending INT-006",
     "coordinator": "codex-integration-20261214",
     "branch": "codex/kicad-mcp-setup",
-    "scope": "ARCH-001 and PARTS-001/002 task JSON/handoffs plus docs/architecture and mandatory integration receipt only"
+    "scope": "ARCH-001 and PARTS-001/002 task JSON/handoffs plus docs/architecture and mandatory integration receipt only",
+    "commit": "dfc3bf81c6dbe585d71b8267254bd1f26f3447f0",
+    "pushed": true
   }
 }
