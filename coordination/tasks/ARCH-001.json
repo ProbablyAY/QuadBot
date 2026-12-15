@@ -1,0 +1,71 @@
+{
+  "id": "ARCH-001",
+  "owner": "claude-arch-20261214",
+  "state": "active",
+  "objective": "Propose Pi 5 controller/power/protection architecture (hub + 4 arm boards) with Andrew and hand off component research to ChatGPT",
+  "scopes": [
+    "coordination/tasks/ARCH-001-handoff.md",
+    "coordination/tasks/ARCH-001.json",
+    "docs/architecture/ARCH-001_chatgpt-parts-research-brief.md",
+    "docs/architecture/ARCH-001_pi5-controller-architecture.md",
+    "docs/architecture/ARCH-001_resume-here.md"
+  ],
+  "acceptance": [
+    "Andrew approves architecture direction",
+    "ChatGPT parts shortlist produced from the brief and reviewed"
+  ],
+  "dependencies": [
+    "HW-001 (partly answered by Andrew)",
+    "IFACE-001 board envelope",
+    "battery selection (deferred)"
+  ],
+  "created": "2026-12-15T02:20:57+00:00",
+  "updated": "2026-12-15T03:50:00+00:00",
+  "summary": "Architecture v0.6 = schematic-start baseline (arm board first). PARTS-002 v0.5 findings V05-01..V05-11 all accepted (V05-08 deferred) with resolutions; resume file written. Uncommitted; ready for coordinator freeze, ack pending relay.",
+  "validation": [
+    {
+      "command": "Datasheet reads: DRV8245-Q1 Rev E Table 6-1/6.5.5; Raspberry Pi HAT+ spec RP-008281-DS-1; Pi 5 UART overlays (community)",
+      "result": "Confirmed PARTS-002 driver data; continuous ratings are 4-layer board data; HAT+ 15-16 mm spacing and source-only power requirement"
+    },
+    {
+      "command": "Hand arithmetic: stall scaling, I2R, termination",
+      "result": "Matches PARTS-002"
+    },
+    {
+      "command": "Arithmetic re-derivation: Check B 11.1 V envelope, 12.6 V stall, balance current, runtime",
+      "result": "Matches PARTS-002 (57.9 A, 9.66 A, 44.7 mA, 8.3 min)"
+    }
+  ],
+  "handoff": "coordination/tasks/ARCH-001-handoff.md",
+  "routing": {
+    "client": "Claude Code",
+    "actual_model": "claude-opus-5-5",
+    "recommendation": "strong reasoning model for architecture; ChatGPT for parts availability/pricing per Andrew",
+    "reason": "Andrew's requested split",
+    "checked_date": "2026-12-14"
+  },
+  "context": {
+    "head": "f4bbda977431e6ec35e088867bb9cb72ba450941",
+    "summary": "2026-12-14 ~21:40 CT: reread workspace status, PARTS-002 v0.5 refresh section (read-only), own records. Same HEAD, no freeze active."
+  },
+  "review": {
+    "reviewed": "PARTS-002 docs/architecture/PARTS-001_parts-shortlist.md",
+    "by": "claude-arch-20261214 (AI review, not qualified human electrical review)",
+    "result": "All Check E findings accepted (several resolved in v0.4 proposals, others deferred to battery/servo/Andrew); Checks A-D accepted as estimates; v0.3 claim that no battery supplies 74 A rejected. Details in handoff table.",
+    "v05": "PARTS-002 v0.5 refresh: V05-01..07,09..11 accepted and resolved/proposed in v0.6; V05-08 accepted, deferred (brake clamp footprint); budget accepted as estimate and flagged vs cost goal. AI review, not qualified human review."
+  },
+  "decisions": [
+    {
+      "date": "2026-12-14T21:15-06:00",
+      "by": "Andrew",
+      "items": [
+        "3S LiPo battery",
+        "DS3235 regular (not PRO)",
+        "mechanical main power switch",
+        "servos may go limp on E-stop",
+        "hub above Pi (HAT+ orientation)",
+        "on-board charging with full indication requested"
+      ]
+    }
+  ]
+}

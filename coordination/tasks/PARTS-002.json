@@ -1,0 +1,88 @@
+{
+  "id": "PARTS-002",
+  "owner": "codex-parts-20261214",
+  "state": "blocked",
+  "objective": "Produce sourced ARCH-001 parts shortlist, live distributor pricing and stock, datasheet checks and engineering calculations",
+  "scopes": [
+    "coordination/tasks/PARTS-002-handoff.md",
+    "coordination/tasks/PARTS-002.json",
+    "docs/architecture/PARTS-001_parts-shortlist.md"
+  ],
+  "acceptance": [
+    "Research 2-3 candidates per architecture block with sources, specifications, price/stock evidence or explicit unavailable data",
+    "Run copper, power, Pi powering and fabrication-cost checks; flag architecture risks",
+    "Deliver requested shortlist and linked handoff; no architecture edits, purchase or hardware action",
+    "Address all 11 v0.5 refresh items with sourced candidates/checks and revised one-robot budget, preserving historical evidence and architecture ownership"
+  ],
+  "dependencies": [
+    "ARCH-001 v0.5 and review handoff read; Andrew decisions recorded there",
+    "Exact 3S pack/cell and mechanical data; charger and protection review; live quotes; qualified electrical review and coordinator integration"
+  ],
+  "created": "2026-12-15T02:27:14+00:00",
+  "updated": "2026-12-15T03:44:31.354427+00:00",
+  "summary": "v0.5 research checkpoint delivered and Claude AI review received; v0.6 dispositions read. Awaiting procurement/design evidence, qualified review and coordinator checkpoint integration. Claims retained.",
+  "validation": [
+    {
+      "command": "Python stdlib calculations (formulas and inputs in report)",
+      "result": "Passed execution: driver conduction loss, copper-fit and IPC-2221 comparison, arm/robot budgets, ripple, shunt/FET power, capacitor droop and energy. Analytical only; IPC-2152 fit extrapolated."
+    },
+    {
+      "command": "Official Pi documentation and manufacturer datasheet/distributor research",
+      "result": "Pi PSU/USB behavior verified. Exact 5 A mating assembly unqualified; external encoder numbered pinout unresolved. Live price/stock verification incomplete; indexed extracts and estimates labeled."
+    },
+    {
+      "command": "python tools/workspace.py check",
+      "result": "PASS: source hashes, claims, private paths, credential patterns, conflicts, file sizes, whitespace"
+    },
+    {
+      "command": "git diff --check",
+      "result": "PASS exit 0; preexisting line-ending conversion warnings only"
+    },
+    {
+      "command": "Get-FileHash docs/architecture/ARCH-001_pi5-controller-architecture.md",
+      "result": "Stable during report completion: SHA256 7b9066508197e697fda00b628811068ef98c4b78d8f87f0baa69109cbd59850e"
+    },
+    {
+      "command": "Python one-robot cost arithmetic",
+      "result": "Core ICs USD 90.554; subtotal 333.462–546.37; with 20% uncertainty 400.1544–655.644. Estimates/dated price tiers, not order quotes."
+    },
+    {
+      "command": "v0.5 Python stdlib arithmetic and official manufacturer/firmware documentation research",
+      "result": "Executed: core ICs113.9014 USD; subtotal551.9014-958.9014; 20% allowance662.28168-1150.68168. Current envelope56.719-60.207 A at12.6-9 V, 9.66 A cold motor stall; ripple1.123 A; bulk energy0.4366 J; balancing44.68 mA upper bound/0.09383 W per47 ohm resistor; UVLO ratios/reset thresholds. Official Pi5 UART0/2/3/4 mapping verified, no installation or hardware test."
+    },
+    {
+      "command": "v0.5 read-only source hash comparison",
+      "result": "Architecture SHA2561b1d7bd3f3aa97345335238c2f5192f7e1eaf1ce2ebfd08aaa455b063b8b326f and brief73862e0e194d8670b7bc4e6e93be43d4171caa2f5917a1005b128267a6374a93 match pre-refresh values. Historical v0.3 hash entries above are historical, not current."
+    },
+    {
+      "command": "Final v0.5 workspace check, git diff --check, explicit untracked-file checks and source hashes",
+      "result": "PASS: repository check; git diff --check exit0 (existing line-ending warnings only); all three owned UTF-8 files pass explicit whitespace/conflict inspection; JSON parses; all11 refresh items and separate Checks A-E present; architecture and brief SHA256 match pre-refresh. No hardware/installed-Pi/thermal/procurement approval inferred."
+    }
+  ],
+  "handoff": "coordination/tasks/PARTS-002-handoff.md",
+  "routing": {
+    "client": "Codex",
+    "actual_model": "unknown",
+    "recommendation": "capable reasoning model with datasheet and web access",
+    "reason": "multi-block component research and reproducible engineering calculations",
+    "checked_date": "2026-12-14"
+  },
+  "context": {
+    "head": "f4bbda977431e6ec35e088867bb9cb72ba450941",
+    "summary": "Integration intake: reread AGENTS, PROJECT_MEMORY, TASKS, COLLABORATION, selection guide, all ARCH/PARTS/MCP records and handoffs, architecture v0.6/resume note and v0.5 shortlist. Same HEAD. Andrew explicitly assigned this chat coordinator role for checkpoint integration; coordinator identity codex-integration-20261214, retained research identity codex-parts-20261214."
+  },
+  "evidence": [
+    "docs/architecture/PARTS-001_parts-shortlist.md"
+  ],
+  "review": {
+    "independent": true,
+    "status": "Claude ARCH-001 AI review of v0.5 additions recorded in ARCH-001-handoff and v0.6 architecture; arithmetic independently rederived, other cited claims not all redownloaded. No qualified human electrical review. Review proposals are not verified circuit resolutions."
+  },
+  "integration": {
+    "id": "INT-005",
+    "status": "Preparing research checkpoint freeze; no commit/push yet",
+    "coordinator": "codex-integration-20261214",
+    "branch": "codex/kicad-mcp-setup",
+    "scope": "ARCH-001 and PARTS-001/002 task JSON/handoffs plus docs/architecture and mandatory integration receipt only"
+  }
+}

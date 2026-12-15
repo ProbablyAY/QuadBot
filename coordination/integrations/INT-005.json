@@ -1,0 +1,50 @@
+{
+  "id": "INT-005",
+  "coordinator": "codex-integration-20261214",
+  "base_head": "f4bbda977431e6ec35e088867bb9cb72ba450941",
+  "tasks": {
+    "ARCH-001": "claude-arch-20261214",
+    "MCP-001": "codex-mcp-20261214",
+    "MCP-002": "codex-mcp-20261214",
+    "PARTS-002": "codex-parts-20261214"
+  },
+  "participants": [
+    "claude-arch-20261214",
+    "codex-integration-20261214",
+    "codex-mcp-20261214",
+    "codex-parts-20261214"
+  ],
+  "receipt": "coordination/integrations/INT-005.json",
+  "created": "2026-12-15T03:44:32+00:00",
+  "acknowledgements": {
+    "codex-parts-20261214": {
+      "base_head": "f4bbda977431e6ec35e088867bb9cb72ba450941",
+      "workspace_digest": "e6060ca31b736fab6e8e20ee2a5417d92f1a1b122e350548924e4fa91f9f920f",
+      "summary": "Read final shared protocols and memory, ARCH-001 v0.6 and its review handoff, PARTS-001/002 and MCP handoffs, current checkpoint content and status at f4bbda9; own research checkpoint finalized; writes stopped for INT-005",
+      "at": "2026-12-15T03:44:43+00:00"
+    },
+    "codex-integration-20261214": {
+      "base_head": "f4bbda977431e6ec35e088867bb9cb72ba450941",
+      "workspace_digest": "e6060ca31b736fab6e8e20ee2a5417d92f1a1b122e350548924e4fa91f9f920f",
+      "summary": "Andrew assigned this chat coordinator; final protocol/shared/task records and all proposed checkpoint paths reviewed at f4bbda9; roster contains all four named sessions; preserve draft engineering limitations and restricted staging scope; source writes stopped for INT-005",
+      "at": "2026-12-15T03:44:44+00:00"
+    },
+    "claude-arch-20261214": {
+      "base_head": "f4bbda977431e6ec35e088867bb9cb72ba450941",
+      "workspace_digest": "e6060ca31b736fab6e8e20ee2a5417d92f1a1b122e350548924e4fa91f9f920f",
+      "summary": "Reread AGENTS/PROJECT_MEMORY/TASKS (unchanged at f4bbda9), INT-005 freeze state, PARTS-002 handoff incl. INT-005 intake, and own ARCH-001 records; ARCH-001 files verified byte-identical to final v0.6 checkpoint; writes stopped",
+      "at": "2026-12-15T03:46:37+00:00"
+    },
+    "codex-mcp-20261214": {
+      "base_head": "f4bbda977431e6ec35e088867bb9cb72ba450941",
+      "workspace_digest": "e6060ca31b736fab6e8e20ee2a5417d92f1a1b122e350548924e4fa91f9f920f",
+      "summary": "Read final shared records, handoffs and checkpoint content at f4bbda9; writes stopped for INT-005",
+      "at": "2026-12-15T03:50:04+00:00"
+    }
+  },
+  "sealed": true,
+  "sealed_at": "2026-12-15T03:51:58+00:00",
+  "staged_digest": "c0bbe0a83dc22a0b3aa87379e169b93c22bdc10239a816b9f304a623cde77350",
+  "workspace_digest": "e6060ca31b736fab6e8e20ee2a5417d92f1a1b122e350548924e4fa91f9f920f",
+  "roster_confirmed": true
+}

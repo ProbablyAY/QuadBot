@@ -1,0 +1,25 @@
+{
+  "id": "PARTS-001",
+  "owner": "codex-parts-20261214",
+  "state": "cancelled",
+  "objective": "Research ARCH-001 parts and checks; requested output claim blocked by ARCH-001 parent-directory reservation",
+  "scopes": [
+    "coordination/tasks/PARTS-001-handoff.md",
+    "coordination/tasks/PARTS-001.json"
+  ],
+  "acceptance": [
+    "Superseded intake recorded and ownership released"
+  ],
+  "dependencies": [],
+  "created": "2026-12-15T02:26:02+00:00",
+  "updated": "2026-12-15T02:27:16+00:00",
+  "summary": "Superseded by PARTS-002 after architecture owner narrowed its claim; see PARTS-001-handoff.md",
+  "validation": [
+    "Initial output claim refused due to parent-directory conflict; subsequent ARCH-001 narrowing verified before PARTS-002 claim"
+  ],
+  "handoff": "coordination/tasks/PARTS-001-handoff.md",
+  "context": {
+    "head": "f4bbda977431e6ec35e088867bb9cb72ba450941",
+    "summary": "Repository intake and ARCH-001 records read; narrow preliminary task superseded by PARTS-002."
+  }
+}
