@@ -3,8 +3,8 @@
 - Owner/session: `codex-protocol-review-20261214`, current coordinator for this assigned review.
 - Client/model/routing: Codex; exact running model unknown. Codex recommended for repository protocol/tooling continuity; Claude can independently review. No delegation occurred.
 - Objective: implement Andrew's post-setup review request: shared Codex/Claude protocols, durable task handoffs, current agent context before commits, and a maintained task/model routing guide.
-- Acceptance: see task JSON; implementation and checks complete, local integration pending at this checkpoint.
-- State: active, retained ownership until coordinator integration is recorded.
+- Acceptance: see task JSON; implementation and checks complete, integrated locally at `d429c1fb05bf3e315d77e7bf27f481800fcc9e75` with receipt INT-001 and successful actual pre-commit hook.
+- State: done after coordinator integration; task claims released through the coordination tool. Final status/handoff bookkeeping uses its own INT-002 receipt.
 - Context: read `AGENTS.md`, `CLAUDE.md`, memory, task board, SETUP-001 JSON, collaboration/handoff/Git documents, hook and both existing tooling files. Starting HEAD `237361ca2ae2a51377b8a415610203965477ee01`. Andrew reported setup finished; task claims show no other active owner. No additional live readers/reviewers are known.
 
 ## Changed paths and behavior
@@ -32,7 +32,8 @@
 
 - Accepted by implementing Andrew's explicit request: D-004 and D-005 in `docs/DECISIONS.md`. Existing hardware unknowns and safety boundaries remain unchanged.
 - Limits: hooks are local and bypassable; fresh clones must enable them. Acknowledgements are cooperative and cannot prove comprehension or discover unreported sessions. Hosted branch rules/CI remain unconfigured. Native KiCad access and installed Claude model remain unverified. No benchmark proves a model winner for QuadBot.
-- Before integration: all owned changes are uncommitted on `codex/protocol-handoff-review`. No remote push performed. Record actual implementation commit after successful hook verification; do not invent a hash in advance.
-- Next action: coordinator finalizes this checkpoint, freezes with a unique INT ID, rereads final shared records/diff, acknowledges under its own session name, stages explicit owned paths, seals, stages only the receipt and commits. Then thaw, reread actual commit, record integration and finish the task. Final task bookkeeping needs its own acknowledged integration.
+- Implementation commit: `d429c1fb05bf3e315d77e7bf27f481800fcc9e75` on `codex/protocol-handoff-review`; actual hook verified source integrity and INT-001 acknowledgement/sealed index. Not pushed or merged into main. Final bookkeeping is a subsequent commit on this branch with INT-002; resolve branch HEAD for its hash.
+- Context refresh: after implementation commit/thaw, reread rules, memory, task board, routing guide and actual committed changes; recorded new HEAD in owned task JSON before finalization.
+- Next action: current coordinator may review/publish this local branch and use the same shared rules for HW-001/MCP-001 assignments. Every future commit requires a fresh integration ID and acknowledgements. No implementation work remains for this task.
 - Next owner after completion: Andrew/current coordinator. Optional live-client check: start each client in QuadBot, ask for session/task/HEAD/ownership/routing report and a summary of coordinator-only Git, handoffs and commit synchronization; check Claude `/memory` for imported `AGENTS.md`. This can verify a live client's configuration, beyond repository wiring.
 - Remote publication: not requested in this review; local branch changes are not remotely backed up unless a later verified push is recorded.

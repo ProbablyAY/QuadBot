@@ -5,7 +5,7 @@ Coordinator owns this index. Read individual JSON records for authoritative acti
 | ID | Objective | Initial owner | Dependencies | State |
 | --- | --- | --- | --- | --- |
 | SETUP-001 | Shared protocols, source baseline, Git guardrails, initial commit and remote push | codex-coordinator-20261214 | None remaining | Done; pushed and verified |
-| PROTOCOL-001 | Review shared agent instructions, task handoffs, commit synchronization and model routing | codex-protocol-review-20261214 | SETUP-001 | See task record |
+| PROTOCOL-001 | Review shared agent instructions, task handoffs, commit synchronization and model routing | codex-protocol-review-20261214 | SETUP-001 | Done; integrated locally, not pushed |
 | HW-001 | Verify actuator/battery/feedback inventory | Unassigned | Owner labels/datasheets | Planned |
 | IFACE-001 | Agree V5 mechanical/electrical envelope and requirements | Unassigned; Andrew supplies CAD constraints | HW-001 as needed | Planned |
 | MCP-001 | Configure and validate project-local KiCad MCP for both clients | Unassigned | SETUP-001; installed tools and reviewed server | Planned |

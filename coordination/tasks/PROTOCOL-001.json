@@ -1,7 +1,7 @@
 {
   "id": "PROTOCOL-001",
   "owner": "codex-protocol-review-20261214",
-  "state": "active",
+  "state": "done",
   "objective": "Review shared Codex/Claude protocols; enforce documented handoffs and commit synchronization; add evidence-based task routing",
   "scopes": [
     ".githooks",
@@ -32,20 +32,21 @@
     "SETUP-001 complete"
   ],
   "created": "2026-12-15T00:53:54+00:00",
-  "updated": "2026-12-15T00:53:54+00:00",
-  "summary": "Implementation and verification complete; preparing local coordinator integration.",
+  "updated": "2026-12-15T01:03:13+00:00",
+  "summary": "Acceptance met; coordinator implementation integrated at d429c1f with actual hook and INT-001 receipt; final handoff recorded; local branch not pushed",
   "validation": [
     "python tools/test_workspace.py: 6 passed",
     "python tools/test_integration.py: 9 passed, including actual pre-commit rejection/success in scratch repositories",
     "python tools/workspace.py check: passed; original PDF hashes unchanged",
     "git diff --check: passed",
     "Official OpenAI and Claude documentation opened/read on 2026-12-14; sources in docs/AGENT_SELECTION.md",
-    "No live Claude session or hosted branch protection was tested"
+    "No live Claude session or hosted branch protection was tested",
+    "Actual project pre-commit hook passed during implementation commit d429c1fb05bf3e315d77e7bf27f481800fcc9e75"
   ],
   "handoff": "coordination/tasks/PROTOCOL-001-handoff.md",
   "context": {
-    "head": "237361ca2ae2a51377b8a415610203965477ee01",
-    "summary": "Read AGENTS, memory, task board, collaboration, task records, handoffs, Git procedure, hook and tooling; reviewed all owned changes."
+    "head": "d429c1fb05bf3e315d77e7bf27f481800fcc9e75",
+    "summary": "After thaw, reread shared rules, memory, task board, routing guide and actual committed changes before finalization."
   },
   "routing": {
     "client": "Codex",
@@ -53,5 +54,14 @@
     "recommendation": "Codex coordinator for repository protocols/tooling; Claude for optional independent review",
     "reason": "Continuity and current repository/tool access; no hardware-specialist claim",
     "checked_date": "2026-12-14"
+  },
+  "integration": {
+    "branch": "codex/protocol-handoff-review",
+    "implementation_commit": "d429c1fb05bf3e315d77e7bf27f481800fcc9e75",
+    "receipt": "coordination/integrations/INT-001.json",
+    "reviewed_by": "codex-protocol-review-20261214",
+    "independent_review": "not performed; no electrical/manufacturing changes",
+    "remote_push_verified": false,
+    "publication_status": "local only; not pushed or merged into main"
   }
 }

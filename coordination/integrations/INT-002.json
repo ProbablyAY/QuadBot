@@ -1,0 +1,24 @@
+{
+  "id": "INT-002",
+  "coordinator": "codex-protocol-review-20261214",
+  "base_head": "d429c1fb05bf3e315d77e7bf27f481800fcc9e75",
+  "tasks": {},
+  "participants": [
+    "codex-protocol-review-20261214"
+  ],
+  "receipt": "coordination/integrations/INT-002.json",
+  "created": "2026-12-15T01:03:13+00:00",
+  "acknowledgements": {
+    "codex-protocol-review-20261214": {
+      "base_head": "d429c1fb05bf3e315d77e7bf27f481800fcc9e75",
+      "workspace_digest": "53adf978aa97b8554e47cfbe9c986a16f4044509aa51b0703352fcec308566ba",
+      "summary": "Read final completion records, shared memory, task board and handoff; implementation commit verified; only known live session; writes stopped",
+      "at": "2026-12-15T01:03:14+00:00"
+    }
+  },
+  "sealed": true,
+  "sealed_at": "2026-12-15T01:03:34+00:00",
+  "staged_digest": "4a9f564e40982fbf54a1da116f70e90afe4bbbbe6d94310db1436821446d6cde",
+  "workspace_digest": "53adf978aa97b8554e47cfbe9c986a16f4044509aa51b0703352fcec308566ba",
+  "roster_confirmed": true
+}

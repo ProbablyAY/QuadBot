@@ -31,6 +31,8 @@ Andrew is designing mechanical version 5 for lower weight and better packaging. 
 
 Local repository initialized on `main`; local checks configured and pre-commit hook verified. Initial setup commit: `2d4be27368ba48166ac43f2fd80ba5528126acaa`; six guardrail tests passed and the initial working tree was clean. Origin is `https://github.com/ProbablyAY/QuadBot.git`, supplied by Andrew. Initial publication succeeded; remote `refs/heads/main` matched local commit `5d0c9744e6733876b4afdec5a6143f3712c7a2f2` by `git ls-remote`. Local main tracks origin/main. SETUP-001 is complete; consult Git refs for the newest commit. Hosted branch protection and CI remain unconfigured.
 
+PROTOCOL-001 implementation integrated locally on `codex/protocol-handoff-review` at `d429c1fb05bf3e315d77e7bf27f481800fcc9e75`; actual pre-commit source checks and sealed INT-001 receipt passed. Final task bookkeeping follows on that branch with a separate INT-002 receipt. This review branch has not been pushed or merged into main; do not assume the remote has these improvements. See task JSON/handoff and Git refs for current status.
+
 ## Next work in order
 
 1. SETUP-001 complete: shared workspace committed, pushed and remote hash verified.
