@@ -25,7 +25,7 @@ Andrew is designing mechanical version 5 for lower weight and better packaging. 
 
 ## Git and recovery
 
-Local repository initialized on `main`; local checks configured. Remote publishing requires an owner-provided remote URL and authentication. Read the latest SETUP-001 record and `git remote -v` / `git status` for actual publication state; do not infer a completed push from this document.
+Local repository initialized on `main`; local checks configured and pre-commit hook verified. Initial setup commit: `2d4be27368ba48166ac43f2fd80ba5528126acaa`; six guardrail tests passed and the initial working tree was clean. Remote publishing requires an owner-provided remote URL and authentication. Read the latest SETUP-001 record and `git remote -v` / `git status` for actual publication state; do not infer a completed push from this document.
 
 ## Next work in order
 
