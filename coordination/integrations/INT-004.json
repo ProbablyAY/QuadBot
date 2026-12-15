@@ -1,0 +1,27 @@
+{
+  "id": "INT-004",
+  "coordinator": "codex-mcp-20261214",
+  "base_head": "62d0bba4d57e05caf1b88632c9f7c54ea924dc96",
+  "tasks": {
+    "MCP-001": "codex-mcp-20261214",
+    "MCP-002": "codex-mcp-20261214"
+  },
+  "participants": [
+    "codex-mcp-20261214"
+  ],
+  "receipt": "coordination/integrations/INT-004.json",
+  "created": "2026-12-15T01:28:03+00:00",
+  "acknowledgements": {
+    "codex-mcp-20261214": {
+      "base_head": "62d0bba4d57e05caf1b88632c9f7c54ea924dc96",
+      "workspace_digest": "16384022a48daca9fc5c83e86501540faf8e2f86a7365cbfdb074cddcd4667b8",
+      "summary": "Read final shared instructions, memory, task board, both MCP handoffs and tracked/ignored configuration changes; source and protocol/live checks passed; all setup edits stopped pending local checkpoint. Only known assigned live session is this coordinator.",
+      "at": "2026-12-15T01:28:03+00:00"
+    }
+  },
+  "sealed": true,
+  "sealed_at": "2026-12-15T01:28:20+00:00",
+  "staged_digest": "120c3558ef1c2b4175ecaf0c6b39603708ce283dfebef74b79748a5eb2c250aa",
+  "workspace_digest": "16384022a48daca9fc5c83e86501540faf8e2f86a7365cbfdb074cddcd4667b8",
+  "roster_confirmed": true
+}

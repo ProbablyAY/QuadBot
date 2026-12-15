@@ -1,0 +1,88 @@
+{
+  "id": "MCP-001",
+  "owner": "codex-mcp-20261214",
+  "state": "blocked",
+  "objective": "Install and validate repository-local KiCad MCP for Codex and Claude Code",
+  "scopes": [
+    "PROJECT_MEMORY.md",
+    "coordination/TASKS.md",
+    "coordination/tasks/MCP-001-handoff.md",
+    "coordination/tasks/MCP-001.json",
+    "docs/KICAD_MCP_PLAN.md"
+  ],
+  "acceptance": [
+    "Reviewed pinned third-party source and repository-local runtime",
+    "Both client configurations written without global changes",
+    "MCP handshake, scoped reads, reversible edit and native reopen checked on disposable project",
+    "ERC/DRC results and live-client limitations documented"
+  ],
+  "dependencies": [
+    "Andrew: restart Codex and check kicad; open Claude Desktop Code local session in original QuadBot checkout and check kicad"
+  ],
+  "created": "2026-12-15T01:15:34+00:00",
+  "updated": "2026-12-15T01:28:03+00:00",
+  "summary": "Installed and protocol/native/live tested; awaiting fresh Codex and Claude Code activation by Andrew",
+  "validation": [
+    {
+      "command": "KiCad venv import pcbnew; pip check",
+      "result": "Python 3.11.5, pcbnew 10.0.6; no broken requirements"
+    },
+    {
+      "command": "tmp/mcp-001/smoke.py initial headless run",
+      "result": "Both config launches initialized; root refusal, missing-file error, discovery and board/net/footprint reads passed. Script tool absent. Created blank 40x30 mm project; MCP text edit survived native pcbnew reload; original bytes restored. ERC/DRC code 0 with zero findings on blank design; native nonfatal cache warnings retained."
+    },
+    {
+      "command": "tmp/mcp-001/smoke.py final actual-user run",
+      "result": "Both config launches read the live MCP_Test PCB without a path; live connected true and board_open true. Full results saved under ignored tmp/mcp-001."
+    },
+    {
+      "command": "kicad_mcp doctor, final actual-user run",
+      "result": "Ready; all displayed checks passed, live PCB open"
+    },
+    {
+      "command": "tmp/mcp-001/check-codex-config.py actual-user app-server config/read",
+      "result": "kicad loaded and enabled from project layer, no disabled reason. Restricted-account check had a separate trust context; no global setting changed."
+    },
+    {
+      "command": "Fresh client UI activation",
+      "result": "Not yet performed. Andrew must restart Codex and open a local Claude Code session in the original QuadBot checkout; approve project trust if prompted."
+    },
+    {
+      "command": "python tools/workspace.py check",
+      "result": "Passed: original source hashes, ownership, private paths, credentials patterns, conflicts, size and whitespace"
+    }
+  ],
+  "handoff": "coordination/tasks/MCP-001-handoff.md",
+  "context": {
+    "head": "62d0bba4d57e05caf1b88632c9f7c54ea924dc96",
+    "summary": "Read AGENTS, PROJECT_MEMORY, task board, selection guide, collaboration, MCP plan and prior publication handoff; clean intake and no active claims. Task branch codex/kicad-mcp-setup."
+  },
+  "routing": {
+    "client": "Codex",
+    "actual_model": "unknown",
+    "recommendation": "Codex with capable coding model",
+    "reason": "Windows tool installation, repository-local configuration and reproducible protocol validation",
+    "checked_date": "2026-12-14"
+  },
+  "source": {
+    "url": "https://github.com/lucatib/kicad-mcp",
+    "commit": "9455a323c61d0675b49eb97f0e5294d19b97786f",
+    "version": "qbtapp-kicad-mcp 0.4.1"
+  },
+  "local_artifacts": [
+    ".tools/kicad-mcp",
+    ".tools/pip-cache",
+    "tmp/mcp-001"
+  ],
+  "review": {
+    "independent_review": "not performed; no separately assigned reviewer",
+    "limitations": "Targeted third-party code review and author-run tests are not a security audit or electrical review"
+  },
+  "integration": {
+    "id": "INT-004",
+    "status": "local setup checkpoint; actual-client activation pending",
+    "branch": "codex/kicad-mcp-setup",
+    "commit": "resolve INT-004 receipt and Git log after checkpoint",
+    "pushed": false
+  }
+}

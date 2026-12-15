@@ -44,3 +44,11 @@ PROTOCOL-001 implementation is `d429c1fb05bf3e315d77e7bf27f481800fcc9e75`, final
 ## Unresolved questions
 
 Repository visibility/hosted branch rules; exact motor and servo SKUs; battery chemistry/cell count/full-charge voltage and BMS; measured peak/sustained loads; encoder signal levels and resolution; mass/torque/speed targets; PCB envelope/layer and assembly constraints; installed KiCad and agent versions; appropriate supported MCP implementation.
+
+## KiCad MCP setup milestone | 2026-12-14
+
+Andrew authorized setup for both clients. Session codex-mcp-20261214 owns MCP-001/MCP-002 on codex/kicad-mcp-setup. Installed reviewed lucatib/kicad-mcp commit 9455a323c61d0675b49eb97f0e5294d19b97786f (MIT; qbtapp-kicad-mcp 0.4.1) into an ignored local KiCad-Python venv. Native KiCad is 10.0.6; Python 3.11.5; mcp SDK 2.3.0; kicad-python 0.9.3; Codex CLI 0.174.0-alpha.17. Claude Desktop 19.9903.1.0 is installed; standalone Claude CLI was not found.
+
+Repository-local .codex/config.toml and .mcp.json are installed. Actual-user Codex config/read loads the kicad project entry. Both launch configurations completed MCP protocol checks, scoped reads, path refusal and script absence; both read the live disposable PCB after Andrew completed the local KiCad wizard and the editor was restarted. A reversible file edit/native reload/exact restoration and native ERC/DRC passed on a blank scratch design. These are setup checks, not validation of QuadBot circuitry or independent review.
+
+Next: Andrew restarts Codex and starts Claude Desktop Code in a local session using the original QuadBot folder, approves project MCP trust if prompted, and checks kicad_status in each. Normal Claude Desktop chat AppData configuration was not changed. Scope remains tmp/mcp-001/smoke-test; the launcher there preserves the per-process local KiCad/IPC environment. No global Git/profile/app configuration, real CAD, firmware or live hardware was changed. Native tool nonfatal cache warnings and limitations are documented. Ignored configs/dependencies/scratch artifacts are machine-local and not backed up by Git. See docs/KICAD_MCP_PLAN.md and task handoffs. Checkpoint publication status: no remote push; consult current task records/receipt for local integration.
