@@ -1,0 +1,57 @@
+{
+  "id": "PROTOCOL-001",
+  "owner": "codex-protocol-review-20261214",
+  "state": "active",
+  "objective": "Review shared Codex/Claude protocols; enforce documented handoffs and commit synchronization; add evidence-based task routing",
+  "scopes": [
+    ".githooks",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "PROJECT_MEMORY.md",
+    "README.md",
+    "coordination/HANDOFF_TEMPLATE.md",
+    "coordination/TASKS.md",
+    "coordination/integrations",
+    "coordination/tasks/PROTOCOL-001-handoff.md",
+    "coordination/tasks/PROTOCOL-001.json",
+    "docs/AGENT_SELECTION.md",
+    "docs/COLLABORATION.md",
+    "docs/DECISIONS.md",
+    "docs/GIT_AND_RECOVERY.md",
+    "tools"
+  ],
+  "acceptance": [
+    "Codex root instructions and Claude documented import share one rulebook",
+    "Durable handoffs and refresh-on-resume instructions documented for both clients",
+    "Commit hook rejects missing/stale acknowledgements and sealed staged snapshots",
+    "Dated official-source routing guide is referenced at task intake by both clients",
+    "Guardrail and integration tests pass; originals remain hash-identical",
+    "Coordinator records actual local integration and publication status"
+  ],
+  "dependencies": [
+    "SETUP-001 complete"
+  ],
+  "created": "2026-12-15T00:53:54+00:00",
+  "updated": "2026-12-15T00:53:54+00:00",
+  "summary": "Implementation and verification complete; preparing local coordinator integration.",
+  "validation": [
+    "python tools/test_workspace.py: 6 passed",
+    "python tools/test_integration.py: 9 passed, including actual pre-commit rejection/success in scratch repositories",
+    "python tools/workspace.py check: passed; original PDF hashes unchanged",
+    "git diff --check: passed",
+    "Official OpenAI and Claude documentation opened/read on 2026-12-14; sources in docs/AGENT_SELECTION.md",
+    "No live Claude session or hosted branch protection was tested"
+  ],
+  "handoff": "coordination/tasks/PROTOCOL-001-handoff.md",
+  "context": {
+    "head": "237361ca2ae2a51377b8a415610203965477ee01",
+    "summary": "Read AGENTS, memory, task board, collaboration, task records, handoffs, Git procedure, hook and tooling; reviewed all owned changes."
+  },
+  "routing": {
+    "client": "Codex",
+    "actual_model": "unknown",
+    "recommendation": "Codex coordinator for repository protocols/tooling; Claude for optional independent review",
+    "reason": "Continuity and current repository/tool access; no hardware-specialist claim",
+    "checked_date": "2026-12-14"
+  }
+}

@@ -57,6 +57,15 @@ class GuardrailTests(unittest.TestCase):
             w.finish(Namespace(id='TEST-001', owner='a', state='blocked', summary='waiting'))
         with self.assertRaisesRegex(ValueError, 'overlaps'):
             self.claim('TEST-002', 'b', 'docs/design.md')
+        with self.assertRaisesRegex(ValueError, 'Done requires'):
+            w.finish(Namespace(id='TEST-001', owner='a', state='done', summary='premature'))
+        path = w.task_path('TEST-001')
+        task = json.loads(path.read_text())
+        handoff = 'coordination/tasks/TEST-001-handoff.md'
+        (w.ROOT / handoff).write_text('Reviewed fixture handoff\n')
+        task.update(acceptance=['met'], validation=['passed'], handoff=handoff,
+                    integration={'reviewed_by': 'fixture-coordinator', 'reference': 'fixture integration'})
+        w.save(path, task)
         with contextlib.redirect_stdout(io.StringIO()):
             w.finish(Namespace(id='TEST-001', owner='a', state='done', summary='reviewed'))
         self.claim('TEST-002', 'b', 'docs/design.md')

@@ -4,11 +4,11 @@ Version 5 quadruped development: a lighter mechanical design and a custom motion
 
 ## Start every session here
 
-1. Read [AGENTS.md](AGENTS.md), [PROJECT_MEMORY.md](PROJECT_MEMORY.md), and [task board](coordination/TASKS.md).
+1. Read [AGENTS.md](AGENTS.md), [PROJECT_MEMORY.md](PROJECT_MEMORY.md), [task board](coordination/TASKS.md), [workflow](docs/COLLABORATION.md) and [agent selection guide](docs/AGENT_SELECTION.md).
 2. Run `git status --short --branch` and `python tools/workspace.py status`.
 3. Have the coordinator assign a task and claim its paths before editing. Use the same checkout for local coordination; see [workflow](docs/COLLABORATION.md).
 
-Claude Code starts with [CLAUDE.md](CLAUDE.md). ChatGPT should receive the same four startup files or repository access; it cannot see another model's chat history.
+Claude Code starts with [CLAUDE.md](CLAUDE.md), which imports the shared rulebook. ChatGPT should receive the same startup files or repository access; it cannot see another model's chat history. Report current HEAD, session/task/ownership and routing recommendation before editing. Refresh context after commits and protocol changes.
 
 ## Enable local checks (each fresh clone)
 
@@ -21,7 +21,9 @@ git config --local fetch.prune true
 python tools/workspace.py check
 ```
 
-The hook checks the staged snapshot, source PDF hashes, common secret filenames/content, conflict markers, whitespace and file size. It is a local guardrail, not a complete secret scanner or a substitute for review. Remote branch rules must be configured at the host after a remote exists.
+Validate collaboration tooling with `python tools/test_workspace.py` and `python tools/test_integration.py`. Tests retain disposable repositories under ignored `tmp/` for inspection.
+
+The hook checks the staged snapshot, source PDF hashes, common secret filenames/content, conflict markers, whitespace, file size and a sealed integration receipt. Every commit requires current handoffs and acknowledgements from all active/blocked owners and other known live sessions; follow the [commit procedure](docs/COLLABORATION.md). It is a cooperative local guardrail, not a complete secret scanner or a substitute for review. Remote branch rules remain separate.
 
 ## Project map
 
@@ -32,6 +34,8 @@ The hook checks the staged snapshot, source PDF hashes, common secret filenames/
 | `coordination/` | Task board, individual task records and handoffs |
 | `docs/HARDWARE_BASELINE.md` | Evidence-backed hardware inventory and unknowns |
 | `docs/DECISIONS.md` | Recorded engineering/workflow decisions |
+| `docs/AGENT_SELECTION.md` | Dated sources and task/model recommendations for both clients |
+| `coordination/integrations/` | Versioned commit-readiness receipts |
 | `docs/GIT_AND_RECOVERY.md` | Review, push and recovery procedure |
 | `docs/KICAD_MCP_PLAN.md` | Prerequisites and bounded KiCad integration plan |
 | `OldPaper+Poster/` | Preserved original reference PDFs |

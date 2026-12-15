@@ -4,7 +4,7 @@
 
 Git identity uses the existing configured owner identity; no global settings are changed. Local hooks and fast-forward-only pulls are configured for this checkout. Each fresh clone must enable `.githooks` using README instructions. Hooks can be bypassed and do not protect the server; configure remote protections separately.
 
-At the initial commit the coordinator may commit to `main`. Later implementation uses `task/<ID>-<description>` branches. During the integration freeze, account for every dirty path and task owner. Stage explicit paths, inspect `git diff --cached --stat` and `git diff --cached`, run `python tools/workspace.py check --staged`, then commit with a descriptive message containing task ID. Do not include another worker's unfinished task. Publish task branches for review; integrate into main through a PR when a host is available. Do not self-approve electrical/fabrication changes as independently reviewed.
+At the initial commit the coordinator may commit to `main`. Later implementation uses task branches (`codex/<ID>-<description>` when created by Codex). Follow the full freeze/acknowledge/seal/refresh procedure in `COLLABORATION.md` for every commit, including bookkeeping commits. Account for every dirty path and task owner. Stage explicit paths, inspect `git diff --cached --stat` and `git diff --cached`, run `python tools/workspace.py check --staged`, seal and stage the integration receipt, then commit with a descriptive message containing task ID. Do not include another worker's unfinished task. Publish task branches for review; integrate into main through a PR when a host is available. Do not self-approve electrical/fabrication changes as independently reviewed.
 
 ## First remote push
 

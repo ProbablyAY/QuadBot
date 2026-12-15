@@ -101,6 +101,8 @@ def claim(args):
     requested = sorted(set([scope(x) for x in args.scope] +
                            ['coordination/tasks/' + path.name]))
     with gate():
+        from integration import assert_not_frozen
+        assert_not_frozen(ROOT)
         TASKS.mkdir(parents=True, exist_ok=True)
         existing = records()
         if path.exists():
@@ -120,12 +122,19 @@ def claim(args):
 
 def finish(args):
     with gate():
+        from integration import assert_not_frozen
+        assert_not_frozen(ROOT)
         path = task_path(args.id)
         task = json.loads(path.read_text(encoding='utf-8'))
         if task['owner'] != args.owner:
             raise ValueError('Only the recorded owner can finish this task')
         if task['state'] in TERMINAL:
             raise ValueError('Task already released; create a new task instead')
+        if args.state == 'done':
+            handoff = task.get('handoff', '')
+            if (not handoff or not task.get('acceptance') or not task.get('validation') or
+                    not task.get('integration') or not (ROOT / scope(handoff)).is_file()):
+                raise ValueError('Done requires acceptance, validation, handoff and coordinator integration record')
         task.update(state=args.state, summary=args.summary, updated=stamp())
         save(path, task)
     print(args.id + ': ' + args.state)
@@ -173,6 +182,13 @@ def check(staged=False):
     task_records = [json.loads(snapshot(n, staged)) for n in sorted(set(entries) - {''})
                     if n.startswith('coordination/tasks/') and n.endswith('.json')]
     active = [t for t in task_records if t['state'] not in TERMINAL]
+    for task in task_records:
+        if task['state'] == 'done':
+            handoff = task.get('handoff', '')
+            if not handoff or not task.get('acceptance') or not task.get('validation') or not task.get('integration'):
+                errors.append('Done task lacks acceptance/validation/handoff/integration: ' + task['id'])
+            elif scope(handoff) not in entries:
+                errors.append('Done task handoff missing from snapshot: ' + task['id'])
     for i, first in enumerate(active):
         for second in active[i + 1:]:
             if any(overlaps(scope(a), scope(b)) for a in first['scopes'] for b in second['scopes']):

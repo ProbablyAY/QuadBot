@@ -1,0 +1,26 @@
+{
+  "id": "INT-001",
+  "coordinator": "codex-protocol-review-20261214",
+  "base_head": "237361ca2ae2a51377b8a415610203965477ee01",
+  "tasks": {
+    "PROTOCOL-001": "codex-protocol-review-20261214"
+  },
+  "participants": [
+    "codex-protocol-review-20261214"
+  ],
+  "receipt": "coordination/integrations/INT-001.json",
+  "created": "2026-12-15T01:01:46+00:00",
+  "acknowledgements": {
+    "codex-protocol-review-20261214": {
+      "base_head": "237361ca2ae2a51377b8a415610203965477ee01",
+      "workspace_digest": "c7717c43211f79a36f1d9a524aa4799cf7bcfea7ba38f0d34335097d58cdda5d",
+      "summary": "Read final shared rules, memory, routing guide, PROTOCOL-001 handoff and relevant diff; only known active session; writes stopped",
+      "at": "2026-12-15T01:01:47+00:00"
+    }
+  },
+  "sealed": true,
+  "sealed_at": "2026-12-15T01:02:05+00:00",
+  "staged_digest": "b4480a187b564ec0efb76e80bcaf7fd7c2a1096e2bc9ebb4dd3ceee147f959cd",
+  "workspace_digest": "c7717c43211f79a36f1d9a524aa4799cf7bcfea7ba38f0d34335097d58cdda5d",
+  "roster_confirmed": true
+}
