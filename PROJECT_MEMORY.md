@@ -25,11 +25,11 @@ Andrew is designing mechanical version 5 for lower weight and better packaging. 
 
 ## Git and recovery
 
-Local repository initialized on `main`; local checks configured and pre-commit hook verified. Initial setup commit: `2d4be27368ba48166ac43f2fd80ba5528126acaa`; six guardrail tests passed and the initial working tree was clean. Remote publishing requires an owner-provided remote URL and authentication. Read the latest SETUP-001 record and `git remote -v` / `git status` for actual publication state; do not infer a completed push from this document.
+Local repository initialized on `main`; local checks configured and pre-commit hook verified. Initial setup commit: `2d4be27368ba48166ac43f2fd80ba5528126acaa`; six guardrail tests passed and the initial working tree was clean. Origin is `https://github.com/ProbablyAY/QuadBot.git`, supplied by Andrew. Initial publication succeeded; remote `refs/heads/main` matched local commit `5d0c9744e6733876b4afdec5a6143f3712c7a2f2` by `git ls-remote`. Local main tracks origin/main. SETUP-001 is complete; consult Git refs for the newest commit. Hosted branch protection and CI remain unconfigured.
 
 ## Next work in order
 
-1. Finish SETUP-001 validation, commit and push to the owner's chosen remote.
+1. SETUP-001 complete: shared workspace committed, pushed and remote hash verified.
 2. HW-001: confirm exact actuator models and electrical data; capture battery, feedback and connector inventory with evidence.
 3. IFACE-001: agree V5 board envelope/mounting/keepouts, harness routing, power and control requirements with Andrew.
 4. MCP-001: inspect available KiCad/Codex/Claude versions and a suitable MCP implementation; review permissions; configure project-local integrations and test on a disposable copy before real design edits.
@@ -37,4 +37,4 @@ Local repository initialized on `main`; local checks configured and pre-commit h
 
 ## Unresolved questions
 
-Git destination/visibility; exact motor and servo SKUs; battery chemistry/cell count/full-charge voltage and BMS; measured peak/sustained loads; encoder signal levels and resolution; mass/torque/speed targets; PCB envelope/layer and assembly constraints; installed KiCad and agent versions; appropriate supported MCP implementation.
+Repository visibility/hosted branch rules; exact motor and servo SKUs; battery chemistry/cell count/full-charge voltage and BMS; measured peak/sustained loads; encoder signal levels and resolution; mass/torque/speed targets; PCB envelope/layer and assembly constraints; installed KiCad and agent versions; appropriate supported MCP implementation.

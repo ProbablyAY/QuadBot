@@ -1,7 +1,7 @@
 {
   "id": "SETUP-001",
   "owner": "codex-coordinator-20261214",
-  "state": "blocked",
+  "state": "done",
   "objective": "Bootstrap shared protocols, hardware evidence, task ownership and Git; commit and push after owner supplies remote",
   "scopes": [
     ".gitattributes",
@@ -29,24 +29,28 @@
     "Evidence-backed hardware inventory and unchanged original PDFs",
     "Local claim conflicts and Git staged snapshot checks validated",
     "Initial Git commit created and verified",
-    "Push verified at owner-provided remote; pending remote URL"
+    "Push verified at owner-provided remote https://github.com/ProbablyAY/QuadBot.git"
   ],
   "dependencies": [],
   "created": "2026-12-15T00:30:52+00:00",
-  "updated": "2026-12-15T00:44:04+00:00",
-  "summary": "Local setup committed and verified. Remote push waiting for owner-provided repository URL; no remote or remote backup exists yet. No MCP configuration performed.",
+  "updated": "2026-12-15T00:50:50+00:00",
+  "summary": "Workspace setup integrated, pushed to ProbablyAY/QuadBot and remote main hash verified; claims released.",
   "validation": [
     "Read all 12 source PDF pages as extracted text; visually inspected paper p2 hardware figure and full poster",
     "python tools/test_workspace.py: 6 tests passed",
     "python tools/workspace.py check: passed before staging",
     "python tools/workspace.py check --staged: passed; actual pre-commit hook also passed during initial commit",
     "Initial commit verified at 2d4be27368ba48166ac43f2fd80ba5528126acaa; working tree clean immediately afterward",
-    "Repository-local hooksPath, pull.ff=only and fetch.prune=true verified; local/private paths ignored"
+    "Repository-local hooksPath, pull.ff=only and fetch.prune=true verified; local/private paths ignored",
+    "git push -u origin main succeeded; git ls-remote origin refs/heads/main matched local HEAD 5d0c9744e6733876b4afdec5a6143f3712c7a2f2"
   ],
   "handoff": "coordination/tasks/SETUP-001-handoff.md",
   "integration": {
     "branch": "main",
     "initial_commit": "2d4be27368ba48166ac43f2fd80ba5528126acaa",
-    "remote_push_verified": false
+    "remote_push_verified": true,
+    "remote": "https://github.com/ProbablyAY/QuadBot.git",
+    "remote_ref": "refs/heads/main",
+    "verified_published_commit": "5d0c9744e6733876b4afdec5a6143f3712c7a2f2"
   }
 }
