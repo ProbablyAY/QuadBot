@@ -21,3 +21,7 @@ Owner: Codex protocol-review coordinator, implementing Andrew's explicit post-se
 ## D-005 | 2026-12-14 | Evidence-based task routing, without a claimed hardware winner
 
 Owner: Codex protocol-review coordinator, implementing Andrew's model-routing request. Both clients consult `docs/AGENT_SELECTION.md` and state a recommendation at task intake. Preserve Codex integration continuity; use separately assigned Claude review/research where helpful. Actual model, tools and project results decide task suitability; neither client is certified for robotics/electrical safety. Evidence: official vendor sources dated in the guide. Consequence: no automatic model switch/delegation, no invented benchmark superiority; update guidance with dated project evidence and recheck sources when stale.
+
+## D-006 | 2026-12-15 | Claude is sole KiCad owner for now
+
+Owner: Andrew. Codex's project KiCad MCP entry is disabled, and Claude's project MCP is scoped to `PCB Design/arm-board`. MCP-001/MCP-002 were cancelled and MCP-003 records the configuration. Consequence: Claude owns all KiCad edits; actual Claude restart/trust and live connection confirmation are still pending. Configuration files are local/private and are not committed.

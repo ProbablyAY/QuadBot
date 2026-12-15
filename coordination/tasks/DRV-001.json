@@ -1,0 +1,37 @@
+{
+  "id": "DRV-001",
+  "owner": "codex-integration-20261214",
+  "state": "active",
+  "objective": "Verify exact DRV8245H hardware PH/EN braking and nSLEEP behavior from TI source for HW-001 and report via Codex-owned handoff",
+  "scopes": [
+    "coordination/tasks/DRV-001-handoff.md",
+    "coordination/tasks/DRV-001.json"
+  ],
+  "acceptance": [
+    "Identify the exact HW-variant orderable part in the parts shortlist and confirm its PH/EN, DRVOFF, and nSLEEP truth table from the current TI datasheet",
+    "Record the findings, source pages, design implications, risks, and next action in the linked Codex-owned handoff for Claude"
+  ],
+  "dependencies": [],
+  "created": "2026-12-15T19:26:02+00:00",
+  "updated": "2026-12-15T19:26:02+00:00",
+  "summary": "Verified the shortlist's DRV8245HQRXZRQ1 against TI DRV8245-Q1 Rev E (June 2026): with nSLEEP high, DRVOFF low, and EN/IN1 low, PH/IN2 is don't-care and both outputs are H; nSLEEP low forces both outputs Hi-Z. Reviewed Claude's final architecture edit: output state and high-side recirculation wording are now consistent. HW-001/MCP-003 records reflect DRV confirmation and current MCP scope. Awaiting integration acknowledgements.",
+  "validation": [
+    {
+      "command": "Compared docs/architecture/PARTS-001_parts-shortlist.md exact orderable part against TI datasheet Rev E, Tables 4-1/7-4 and Table 9-1, and orderable addendum",
+      "result": "Confirmed DRV8245H (HW) VQFN-HR 16-pin variant; truth-table and recirculation findings recorded in handoff. No hardware test performed.",
+      "date": "2026-12-15"
+    }
+  ],
+  "handoff": "coordination/tasks/DRV-001-handoff.md",
+  "routing": {
+    "client": "Codex",
+    "actual_model": "gpt-6-luna",
+    "recommendation": "Strong reasoning model for subsequent safety-critical sequence review; this session can perform and source the datasheet truth-table verification, but this is not a safety sign-off.",
+    "reason": "Exact component datasheet extraction is bounded and verified; interpreting brake energy and a system shutdown sequence needs separate electrical/thermal review.",
+    "checked_date": "2026-12-15"
+  },
+  "context": {
+    "head": "0411b3b016f973e3c765637d4d3a51b966096ee9",
+    "summary": "Read AGENTS.md, PROJECT_MEMORY.md, coordination/TASKS.md, docs/COLLABORATION.md, docs/AGENT_SELECTION.md, HW-001 task and handoff, and the parts shortlist. Verified TI DRV8245-Q1 Rev E and the orderable addendum. Reviewed Claude's final architecture diff and confirmed the low-side heat statement was corrected to high-side recirculation; HW-001 and MCP-003 notes also reflect the finding."
+  }
+}

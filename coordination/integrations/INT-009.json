@@ -1,0 +1,39 @@
+{
+  "id": "INT-009",
+  "coordinator": "codex-integration-20261214",
+  "base_head": "0411b3b016f973e3c765637d4d3a51b966096ee9",
+  "tasks": {
+    "ARCH-001": "claude-arch-20261214",
+    "DRV-001": "codex-integration-20261214",
+    "HW-001": "claude-arch-20261214",
+    "MCP-003": "claude-arch-20261214",
+    "PARTS-003": "codex-integration-20261214",
+    "PUBLISH-002": "codex-integration-20261214",
+    "PWR-001": "claude-arch-20261214"
+  },
+  "participants": [
+    "claude-arch-20261214",
+    "codex-integration-20261214"
+  ],
+  "receipt": "coordination/integrations/INT-009.json",
+  "created": "2026-12-15T19:42:10+00:00",
+  "acknowledgements": {
+    "codex-integration-20261214": {
+      "base_head": "0411b3b016f973e3c765637d4d3a51b966096ee9",
+      "workspace_digest": "e71fde4f14641f9f456f70f6c5aa3e672387f72f884f9a499f4c1b14469fdb3e",
+      "summary": "Reviewed HW-001 validation update and Claude acknowledgement, final shared records and handoffs. Workspace and whitespace checks passed. Writes stopped.",
+      "at": "2026-12-15T19:43:09+00:00"
+    },
+    "claude-arch-20261214": {
+      "base_head": "0411b3b016f973e3c765637d4d3a51b966096ee9",
+      "workspace_digest": "e71fde4f14641f9f456f70f6c5aa3e672387f72f884f9a499f4c1b14469fdb3e",
+      "summary": "Reread INT-009 frozen state at 0411b3b: PROJECT_MEMORY, TASKS, DECISIONS D-006, MCP-001/002 cancellations, DRV-001, and own ARCH-001/HW-001/MCP-003/PWR-001 records and diffs. DRV8245 brake wording corrected (both outputs high, high-side recirculation, brake heat in motor and high-side FETs). Open: encoder pinout, MODE strap, DRVOFF wiring, energy/thermal, Claude MCP activation. HW-001 validation field added during freeze (Codex re-ack needed). Writes stopped for all claude-arch tasks.",
+      "at": "2026-12-15T19:42:35+00:00"
+    }
+  },
+  "sealed": true,
+  "sealed_at": "2026-12-15T19:43:31+00:00",
+  "staged_digest": "b625148687b45451f359238c33c8f2d1c04b67be5590a20a93c26f49804272e6",
+  "workspace_digest": "e71fde4f14641f9f456f70f6c5aa3e672387f72f884f9a499f4c1b14469fdb3e",
+  "roster_confirmed": true
+}

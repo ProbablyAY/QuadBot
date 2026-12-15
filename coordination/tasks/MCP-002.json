@@ -1,7 +1,7 @@
 {
   "id": "MCP-002",
   "owner": "codex-mcp-20261214",
-  "state": "blocked",
+  "state": "cancelled",
   "objective": "Configure both clients for the MCP-001 local KiCad server",
   "scopes": [
     ".codex/config.toml",
@@ -17,8 +17,8 @@
     "Andrew: restart Codex and check kicad; open Claude Desktop Code local session in original QuadBot checkout and check kicad"
   ],
   "created": "2026-12-15T01:16:17+00:00",
-  "updated": "2026-12-15T01:28:03+00:00",
-  "summary": "Both project configurations written and launch-tested; awaiting client restart/trust",
+  "updated": "2026-12-15T19:20:14+00:00",
+  "summary": "Andrew directed Claude to be sole KiCad owner. Codex and Claude project-local config entries remain installed and unchanged; actual fresh-session activation is still unfinished. Handed off to coordinator for claim transfer/routing to PCB Design/arm-board. No further KiCad edits by this owner.",
   "validation": [
     {
       "command": "tmp/mcp-001/smoke.py final actual-user run",

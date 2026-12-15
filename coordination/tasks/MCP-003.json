@@ -1,0 +1,34 @@
+{
+  "id": "MCP-003",
+  "owner": "claude-arch-20261214",
+  "state": "active",
+  "objective": "Disable Codex KiCad MCP and configure Claude project MCP to the claimed PCB Design/arm-board project only",
+  "scopes": [
+    ".codex/config.toml",
+    ".mcp.json",
+    "coordination/tasks/MCP-003.json"
+  ],
+  "acceptance": [
+    "Codex project KiCad MCP entry disabled",
+    "Claude project KiCad MCP root points only to PCB Design/arm-board",
+    "Both config files parse and scope is recorded; activation pending Claude restart/trust"
+  ],
+  "dependencies": [
+    "Claude owns PCB Design/arm-board via HW-001",
+    "Andrew/client restarts Claude Code and approves project MCP trust if prompted"
+  ],
+  "created": "2026-12-15T13:21:03-06:00",
+  "updated": "2026-12-15T13:21:03-06:00",
+  "summary": "Codex KiCad MCP entry disabled. Claude project MCP is scoped to PCB Design/arm-board, matching the Claude-owned HW-001 project directory. Fresh Claude activation/restart and trust approval remain pending.",
+  "validation": [
+    {
+      "command": "Read project config files and parse .mcp.json",
+      "result": "Claude root exactly PCB Design/arm-board; Codex .codex/config.toml contains no KiCad server and is disabled by an explanatory comment."
+    },
+    {
+      "command": "python tools/workspace.py check",
+      "result": "PASS: source hashes, claims, private paths, credential patterns, conflicts, file sizes and whitespace."
+    }
+  ],
+  "handoff": "coordination/tasks/MCP-003-handoff.md"
+}

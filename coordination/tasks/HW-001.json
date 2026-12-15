@@ -1,0 +1,35 @@
+{
+  "id": "HW-001",
+  "owner": "claude-arch-20261214",
+  "state": "blocked",
+  "objective": "Draft the QuadBot arm board (4 identical) KiCad project in PCB Design/arm-board from ARCH-001 v0.6, PARTS-003 and PWR-REVIEW-001: design inputs first, schematic/layout drafts only; no energizing, flashing, buying or fabrication",
+  "scopes": [
+    "PCB Design/arm-board",
+    "coordination/tasks/HW-001.json"
+  ],
+  "acceptance": [
+    "Design inputs and conflicts recorded (done)",
+    "Claude MCP activation on PCB Design/arm-board; encoder pinout, MODE strap and DRVOFF wiring resolved before schematic freeze",
+    "Schematic and layout drafts under PCB Design/arm-board, ERC/DRC recorded"
+  ],
+  "dependencies": [
+    "Claude Code restart to load arm-board KiCad MCP root (MCP-003)",
+    "Encoder pinout (F6)",
+    "PH/EN MODE strap and DRVOFF wiring",
+    "Brake energy/thermal review"
+  ],
+  "created": "2026-12-15T19:15:16+00:00",
+  "updated": "2026-12-15T19:35:10+00:00",
+  "summary": "Design inputs recorded. DRV8245 PH/EN behavior datasheet-confirmed (DRV-001). KiCad MCP root set to PCB Design/arm-board via MCP-003, activation pending restart. Open: encoder pinout, MODE strap, DRVOFF wiring, energy/thermal. No KiCad files yet.",
+  "validation": [
+    {
+      "command": "python tools/workspace.py check",
+      "result": "PASS 2026-12-15 after HW-001 handoff/record refresh. No KiCad files exist yet; no ERC/DRC applicable."
+    }
+  ],
+  "handoff": "coordination/tasks/HW-001-handoff.md",
+  "context": {
+    "head": "0411b3b",
+    "summary": "Read ARCH-001 v0.6, PWR-REVIEW-001, PARTS-003 commit, KiCad plan and PCB Design README."
+  }
+}

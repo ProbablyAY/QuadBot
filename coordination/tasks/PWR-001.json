@@ -1,0 +1,32 @@
+{
+    "id":  "PWR-001",
+    "owner":  "claude-arch-20261214",
+    "state":  "active",
+    "objective":  "Bring PWR-REVIEW-001 power design review of ARCH-001 v0.6 from project files into the repo for coordinator integration",
+    "scopes":  [
+                   "coordination/tasks/PWR-001-handoff.md",
+                   "coordination/tasks/PWR-001.json",
+                   "docs/architecture/PWR-REVIEW-001_power-design-review.md"
+               ],
+    "acceptance":  [
+                       "File byte-identical to project-file copy",
+                       "Coordinator integrates via freeze/ack/seal"
+                   ],
+    "dependencies":  [
+
+                     ],
+    "created":  "2026-12-15T19:13:33+00:00",
+    "updated":  "2026-12-15T19:13:49+00:00",
+    "summary":  "PWR-REVIEW-001 copied unchanged into docs/architecture; ready for coordinator integration. Uncommitted.",
+    "validation":  [
+                       {
+                           "result":  "MATCH D0E393E86AB3D83905233E17AFA72FB6FA123B190CEAF69C322CFFE4E03DD211",
+                           "command":  "Get-FileHash SHA256 repo vs project-file copy"
+                       }
+                   ],
+    "handoff":  "coordination/tasks/PWR-001-handoff.md",
+    "context":  {
+                    "summary":  "Resumed after INT-007 thaw; reread AGENTS, COLLABORATION, PARTS-003 commit.",
+                    "head":  "0411b3b"
+                }
+}

@@ -1,0 +1,21 @@
+# PWR-001 handoff
+
+- Owner/session: `claude-arch-20261214` (Claude Code thread session on Andrew's device).
+- Client, actual model/version (or unknown), routing recommendation and reason: Claude Code, Opus 5.5 (this session). Routing: any capable model; task is a file transfer, no engineering change. The review itself was written by a separate Claude (Sonnet 5.5) session.
+- Context read: HEAD `0411b3b` (PARTS-003 commit), freeze INT-007 thawed. Read AGENTS.md, CLAUDE.md, COLLABORATION.md, PARTS-003 records, ARCH-001 resume-here, 2026-12-15.
+- Objective and acceptance criteria: put `PWR-REVIEW-001_power-design-review.md` from the project files into `docs/architecture/` unchanged, so it is versioned with ARCH-001. Accept when file is byte-identical to the project-file copy and the coordinator integrates it.
+- State: active (ready for coordinator integration).
+- Claimed/changed paths: `docs/architecture/PWR-REVIEW-001_power-design-review.md` (new), `coordination/tasks/PWR-001.json`, this handoff.
+- What changed and why: Added the power design review (findings F1-F8 on ARCH-001 v0.6: breaker opened under load, breaker vs short-circuit fuse, always-live charge tap, charge inhibit, servo rail 6.8-7.0 V, encoder pinout unverified, board outline, battery open). Andrew asked for it to be committed. No architecture document was edited.
+- Work completed / unfinished: copy done; uncommitted. ARCH-001 v0.7 update for F1-F5 not started (separate work under ARCH-001).
+- Dependencies and interface assumptions: none for the copy. Encoder connector must not be frozen until pinout is verified (F6).
+- Findings: source `/mnt/project-files/QuadBot/architecture/PWR-REVIEW-001_power-design-review.md`, fetched 2026-12-15.
+- Decisions proposed / accepted by whom: none new. Review records Andrew's 2026-12-15 answers as stated in chat.
+- Validation commands and actual results: see task JSON.
+- Review findings and disposition: review is NOT independent (same model family as the v0.6 author); qualified human electrical review still required.
+- Remaining risks / unknowns: as listed in the review (charging, breaker/fuse coordination, regen energy, thermal).
+- Commit and branch: uncommitted on `main`.
+- Remote push verified: no.
+- Next owner and next action: coordinator (Codex) freezes, collects acks, stages these three paths, seals, commits.
+- Pre-commit readiness: handoff current, writes stopped after this edit.
+- Post-commit refresh: pending.

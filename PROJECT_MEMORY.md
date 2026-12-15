@@ -45,6 +45,12 @@ PROTOCOL-001 implementation is `d429c1fb05bf3e315d77e7bf27f481800fcc9e75`, final
 
 Repository visibility/hosted branch rules; exact motor and servo SKUs; battery chemistry/cell count/full-charge voltage and BMS; measured peak/sustained loads; encoder signal levels and resolution; mass/torque/speed targets; PCB envelope/layer and assembly constraints; installed KiCad and agent versions; appropriate supported MCP implementation.
 
+## 2026-12-15 | KiCad ownership and DRV8245 verification
+
+- Andrew directed that Claude Code be the sole KiCad owner for now. MCP-001/MCP-002 are historical/cancelled; MCP-003 owns the project configuration. The Codex project KiCad entry is disabled, and Claude's project MCP root is `PCB Design/arm-board`. Claude restart/trust and live connection confirmation are still pending; this is not yet a verified active client connection.
+- DRV-001 verified the shortlist orderable `DRV8245HQRXZRQ1` as the hardware-interface H variant. TI DRV8245-Q1 Rev E (June 2026), Table 7-4: nSLEEP=1, DRVOFF=0, EN/IN1=0 yields both outputs high, PH/IN2 don't-care; nSLEEP=0 forces both outputs Hi-Z. Table 9-1 classifies PH/EN motor recirculation as high-side. See `coordination/tasks/DRV-001-handoff.md`. This corrects a datasheet interpretation only; brake energy, thermal suitability, MODE strap, DRVOFF circuit, and independent E-stop review remain open. No hardware test or safety approval is implied.
+- The architecture/power-review checkpoint remains uncommitted, with the DRV8245 output/thermal wording corrected and architecture/HW/MCP handoffs refreshed. Integration acknowledgements are pending. No local MCP settings or credentials belong in Git.
+
 ## KiCad MCP setup milestone | 2026-12-14
 
 Andrew authorized setup for both clients. Session codex-mcp-20261214 owns MCP-001/MCP-002 on codex/kicad-mcp-setup. Installed reviewed lucatib/kicad-mcp commit 9455a323c61d0675b49eb97f0e5294d19b97786f (MIT; qbtapp-kicad-mcp 0.4.1) into an ignored local KiCad-Python venv. Native KiCad is 10.0.6; Python 3.11.5; mcp SDK 2.3.0; kicad-python 0.9.3; Codex CLI 0.174.0-alpha.17. Claude Desktop 19.9903.1.0 is installed; standalone Claude CLI was not found.

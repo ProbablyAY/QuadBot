@@ -1,7 +1,7 @@
 {
   "id": "MCP-001",
   "owner": "codex-mcp-20261214",
-  "state": "blocked",
+  "state": "cancelled",
   "objective": "Install and validate repository-local KiCad MCP for Codex and Claude Code",
   "scopes": [
     "PROJECT_MEMORY.md",
@@ -20,8 +20,8 @@
     "Andrew: restart Codex and check kicad; open Claude Desktop Code local session in original QuadBot checkout and check kicad"
   ],
   "created": "2026-12-15T01:15:34+00:00",
-  "updated": "2026-12-15T01:28:03+00:00",
-  "summary": "Installed and protocol/native/live tested; awaiting fresh Codex and Claude Code activation by Andrew",
+  "updated": "2026-12-15T19:20:14+00:00",
+  "summary": "Andrew directed Claude to be sole KiCad owner. MCP runtime and project-local client entries remain installed and unchanged; actual fresh-session activation is still unfinished. Handed off to coordinator for claim transfer/routing to PCB Design/arm-board. No further KiCad edits by this owner.",
   "validation": [
     {
       "command": "KiCad venv import pcbnew; pip check",

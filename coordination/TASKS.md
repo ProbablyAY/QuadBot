@@ -7,13 +7,18 @@ Coordinator owns this index. Read individual JSON records for authoritative acti
 | SETUP-001 | Shared protocols, source baseline, Git guardrails, initial commit and remote push | codex-coordinator-20261214 | None remaining | Done; pushed and verified |
 | PROTOCOL-001 | Review shared agent instructions, task handoffs, commit synchronization and model routing | codex-protocol-review-20261214 | SETUP-001 | Done; merged/published by PUBLISH-001 |
 | PUBLISH-001 | Merge reviewed protocols into main and verify GitHub publication | codex-protocol-review-20261214 | PROTOCOL-001 | Done; reviewed tip pushed and verified; see task record |
-| HW-001 | Verify actuator/battery/feedback inventory | Unassigned | Owner labels/datasheets | Planned |
+| HW-001 | Draft arm-board KiCad prototype and record electrical inputs | claude-arch-20261214 | Claude MCP activation; encoder pinout; MODE/DRVOFF circuit; energy/thermal review | Blocked; design inputs recorded, no KiCad files yet |
 | IFACE-001 | Agree V5 mechanical/electrical envelope and requirements | Unassigned; Andrew supplies CAD constraints | HW-001 as needed | Planned |
-| MCP-001 | Install and validate project-local KiCad MCP | codex-mcp-20261214 | Andrew activates fresh client sessions | Installed; protocol/native/live tested; waiting for user activation |
-| MCP-002 | Configure Codex and Claude Code project MCP entries | codex-mcp-20261214 | MCP-001; client restart/trust | Configured; actual-client activation pending |
-| ARCH-001 | Propose controller, power and protection architecture | Unassigned | HW-001, IFACE-001 | Planned |
+| MCP-001 | Install and validate project-local KiCad MCP | codex-mcp-20261214 | Historical setup task | Cancelled after handoff; runtime remains local |
+| MCP-002 | Configure Codex and Claude Code project MCP entries | codex-mcp-20261214 | Superseded by MCP-003 | Cancelled; Codex KiCad entry disabled, Claude scope moved to MCP-003 |
+| MCP-003 | Disable Codex KiCad MCP and scope Claude MCP to arm-board | claude-arch-20261214 | Claude restart/trust and live connection check | Active; config prepared, activation pending |
+| ARCH-001 | Propose Pi 5 controller/power/protection architecture | claude-arch-20261214 | IFACE-001, battery selection; coordinator integration | Active; architecture update pending final owner checkpoint |
+| DRV-001 | Verify DRV8245H PH/EN brake and nSLEEP behavior | codex-integration-20261214 | Coordinator integration | Active; datasheet finding complete, integration pending |
+| PARTS-003 | Source breaker and 3S battery candidates | codex-integration-20261214 | Current market evidence and architecture fit | Active; research recorded, integration pending |
+| PWR-001 | Bring power design review into the repository | claude-arch-20261214 | Coordinator integration | Active; copy and hash verified, integration pending |
+| PUBLISH-002 | Publish the reviewed KiCad setup checkpoint | codex-integration-20261214 | Historical INT-006 acknowledgement/push completion | Blocked; see task record |
 
-Initial role split: Andrew owns mechanical V5 and product decisions; Codex coordinates workspace/integration; Claude Code is available for a separately assigned hardware research or independent review task; ChatGPT can review architecture/evidence through the same handoff process. Read `docs/AGENT_SELECTION.md` for provisional task/model recommendations; the role split is not a benchmark ranking. Current protocol-review coordinator: `codex-protocol-review-20261214`, assigned by Andrew after SETUP-001 finished. No other session is currently assigned active work; report any live reader/reviewer to the coordinator before integration.
+Initial role split: Andrew owns mechanical V5 and product decisions; Codex coordinates workspace/integration; Claude Code is available for a separately assigned hardware research or independent review task; ChatGPT can review architecture/evidence through the same handoff process. Read `docs/AGENT_SELECTION.md` for provisional task/model recommendations; the role split is not a benchmark ranking. Current coordinator: `codex-integration-20261214`, assigned by Andrew. Active task owners are Claude (`claude-arch-20261214`) and Codex (`codex-integration-20261214`); include any additional live reader/reviewer in each integration roster.
 
 Use unique IDs and session owner names. Task records/handoffs live in `coordination/tasks/`. Create claims via the tool; do not manually invent concurrent active claims. Coordinator reconciles planned tasks into assignments without duplicating work.
 

@@ -78,3 +78,10 @@ Context: HEAD f4bbda9 (branch codex/kicad-mcp-setup), workspace status rechecked
 Validation this round: hand/Python-free arithmetic re-derivations above; `python tools/workspace.py check` after edits (see JSON). No schematic, ERC/DRC, firmware or energized tests.
 
 Commit readiness: ARCH-001 files are final for this checkpoint; writes stopped after this update. Ready for coordinator freeze; Claude will acknowledge with `python tools/integration.py ack --owner claude-arch-20261214 ...` when Andrew relays the freeze (no acknowledgement given in advance).
+
+## Update 2026-12-15 (claude-arch-20261214): DRV8245 brake wording
+
+- Source: DRV-001 (Codex) and TI DRV8245-Q1 datasheet Rev E, Tables 7-4 and 9-1 (https://www.ti.com/lit/ds/symlink/drv8245-q1.pdf).
+- `ARCH-001_pi5-controller-architecture.md` E-stop bullet corrected: PH/EN with nSLEEP=1, DRVOFF=0, EN=0 drives both outputs HIGH; recirculation is high-side. Removed "both low-side FETs on" and the low-side brake-heat statement. nSLEEP stays high through the brake interval (nSLEEP=0 = Hi-Z).
+- Open: encoder pinout, PH/EN MODE strap, DRVOFF wiring, brake duration, motor energy, VM rise, driver/board heating. Not independently reviewed.
+- Related: PWR-001 (power review in repo), HW-001 (arm board), MCP-003 (KiCad MCP root). Uncommitted.

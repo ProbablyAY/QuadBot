@@ -20,8 +20,8 @@
     "battery selection (deferred)"
   ],
   "created": "2026-12-15T02:20:57+00:00",
-  "updated": "2026-12-15T03:56:00+00:00",
-  "summary": "Architecture v0.6 = schematic-start baseline (arm board first). PARTS-002 v0.5 findings V05-01..V05-11 all accepted (V05-08 deferred) with resolutions; resume file written. Uncommitted; ready for coordinator freeze, ack pending relay.",
+  "updated": "2026-12-15T19:35:10+00:00",
+  "summary": "v0.6 DRV8245 brake wording corrected per DRV-001 (both outputs high, high-side recirculation; brake heat in motor and high-side FETs). Encoder pinout, MODE strap, DRVOFF wiring, energy/thermal review open.",
   "validation": [
     {
       "command": "Datasheet reads: DRV8245-Q1 Rev E Table 6-1/6.5.5; Raspberry Pi HAT+ spec RP-008281-DS-1; Pi 5 UART overlays (community)",
