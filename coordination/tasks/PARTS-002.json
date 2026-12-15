@@ -1,7 +1,7 @@
 {
   "id": "PARTS-002",
   "owner": "codex-parts-20261214",
-  "state": "blocked",
+  "state": "cancelled",
   "objective": "Produce sourced ARCH-001 parts shortlist, live distributor pricing and stock, datasheet checks and engineering calculations",
   "scopes": [
     "coordination/tasks/PARTS-002-handoff.md",
@@ -19,8 +19,8 @@
     "Exact 3S pack/cell and mechanical data; charger and protection review; live quotes; qualified electrical review and coordinator integration"
   ],
   "created": "2026-12-15T02:27:14+00:00",
-  "updated": "2026-12-15T03:44:31.354427+00:00",
-  "summary": "v0.5 research checkpoint delivered and Claude AI review received; v0.6 dispositions read. Awaiting procurement/design evidence, qualified review and coordinator checkpoint integration. Claims retained.",
+  "updated": "2026-12-15T18:57:25+00:00",
+  "summary": "Original v0.5 research scope delivered and integrated. Continuing architecture/procurement/electrical dependencies remain documented; shortlisting follow-up is transferred to new PARTS-003 task. PARTS-002 historical records retained.",
   "validation": [
     {
       "command": "Python stdlib calculations (formulas and inputs in report)",
@@ -44,7 +44,7 @@
     },
     {
       "command": "Python one-robot cost arithmetic",
-      "result": "Core ICs USD 90.554; subtotal 333.462–546.37; with 20% uncertainty 400.1544–655.644. Estimates/dated price tiers, not order quotes."
+      "result": "Core ICs USD 90.554; subtotal 333.462\u2013546.37; with 20% uncertainty 400.1544\u2013655.644. Estimates/dated price tiers, not order quotes."
     },
     {
       "command": "v0.5 Python stdlib arithmetic and official manufacturer/firmware documentation research",

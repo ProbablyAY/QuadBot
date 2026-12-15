@@ -1,0 +1,51 @@
+{
+  "id": "INT-007",
+  "coordinator": "codex-integration-20261214",
+  "base_head": "ee8fd06a35ebe583f59972a4bf09df51d5dffdf8",
+  "tasks": {
+    "ARCH-001": "claude-arch-20261214",
+    "MCP-001": "codex-mcp-20261214",
+    "MCP-002": "codex-mcp-20261214",
+    "PARTS-003": "codex-integration-20261214",
+    "PUBLISH-002": "codex-integration-20261214"
+  },
+  "participants": [
+    "claude-arch-20261214",
+    "codex-integration-20261214",
+    "codex-mcp-20261214",
+    "codex-parts-20261214"
+  ],
+  "receipt": "coordination/integrations/INT-007.json",
+  "created": "2026-12-15T19:01:06+00:00",
+  "acknowledgements": {
+    "codex-integration-20261214": {
+      "base_head": "ee8fd06a35ebe583f59972a4bf09df51d5dffdf8",
+      "workspace_digest": "9bc74ab6bc3d95d3cc4b31afa4749ac7392b880dc72cedd449c0100c598faca2",
+      "summary": "Coordinator reread current AGENTS, memory, task board, selection and collaboration guides, PARTS-002 release and PARTS-003 task/handoff plus frozen shortlist diff; writes stopped.",
+      "at": "2026-12-15T19:01:45+00:00"
+    },
+    "codex-parts-20261214": {
+      "base_head": "ee8fd06a35ebe583f59972a4bf09df51d5dffdf8",
+      "workspace_digest": "9bc74ab6bc3d95d3cc4b31afa4749ac7392b880dc72cedd449c0100c598faca2",
+      "summary": "Same Codex chat owns this parts identity; reread PARTS-002 cancellation and PARTS-003 handoff, current shortlist diff and frozen integration context; no further edits.",
+      "at": "2026-12-15T19:01:46+00:00"
+    },
+    "claude-arch-20261214": {
+      "base_head": "ee8fd06a35ebe583f59972a4bf09df51d5dffdf8",
+      "workspace_digest": "9bc74ab6bc3d95d3cc4b31afa4749ac7392b880dc72cedd449c0100c598faca2",
+      "summary": "Claude reread AGENTS, PARTS-003 task/handoff, PARTS-002 cancellation and frozen shortlist diff against ARCH-001 v0.6 and PWR-REVIEW-001 (project files, not yet in repo). No blocking issues: research-only, no architecture change. Non-blocking notes: (1) Andrew chose FRC-style breaker used under load; Blue Sea 7038 maker cautions vs high-inrush switching, so no candidate yet covers on-load switching (F1); (2) separate fast pack-side fuse should be stated explicitly (F2); (3) peak envelope 57-60 A here vs 57-65 A in power review; (4) PWR-REVIEW-001 still needs repo integration. Writes stopped.",
+      "at": "2026-12-15T19:03:09+00:00"
+    },
+    "codex-mcp-20261214": {
+      "base_head": "ee8fd06a35ebe583f59972a4bf09df51d5dffdf8",
+      "workspace_digest": "9bc74ab6bc3d95d3cc4b31afa4749ac7392b880dc72cedd449c0100c598faca2",
+      "summary": "MCP owner reread current AGENTS, memory, task board, selection/collaboration guides, both MCP task records/handoffs, PARTS-002 cancellation and PARTS-003 task/handoff, frozen shortlist diff, ARCH-001 context and INT-007 roster at HEAD ee8fd06a35ebe583f59972a4bf09df51d5dffdf8. No MCP integration blocker; scratch scope and pending client-activation limits remain. This acknowledges the research checkpoint, not electrical/manufacturing approval. Repository edits stopped; frozen records unchanged.",
+      "at": "2026-12-15T19:07:26+00:00"
+    }
+  },
+  "sealed": true,
+  "sealed_at": "2026-12-15T19:12:36+00:00",
+  "staged_digest": "4f9837a6a7a82d28808bf184a16d95ef82d5b8a9067d2638f309c0fabec02d18",
+  "workspace_digest": "9bc74ab6bc3d95d3cc4b31afa4749ac7392b880dc72cedd449c0100c598faca2",
+  "roster_confirmed": true
+}
