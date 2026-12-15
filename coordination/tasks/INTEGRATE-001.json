@@ -1,0 +1,52 @@
+{
+  "id": "INTEGRATE-001",
+  "owner": "codex-integration-20261214",
+  "state": "blocked",
+  "objective": "Integrate HW-001 draft 0.1 and user-confirmed decisions using freeze acknowledgement and sealed receipt",
+  "scopes": [
+    "PROJECT_MEMORY.md",
+    "coordination/TASKS.md",
+    "coordination/tasks/INTEGRATE-001-handoff.md",
+    "coordination/tasks/INTEGRATE-001.json",
+    "docs/DECISIONS.md"
+  ],
+  "acceptance": [
+    "Record Andrew-confirmed battery, motor, encoder and hub decisions in shared memory/task board/decision log",
+    "Inspect project-local vendor assets and confirm local view state exclusion",
+    "Validate exact staged source checkpoint, obtain real roster acknowledgements, seal INT-010 and commit without bypassing hooks"
+  ],
+  "dependencies": [
+    "Claude final workspace-digest acknowledgement after shared updates",
+    "Independent electrical and footprint review remains an HW-001 dependency, not required to archive this unreviewed draft"
+  ],
+  "created": "2026-12-15T20:35:10+00:00",
+  "updated": "2026-12-15T20:35:10+00:00",
+  "summary": "Shared records prepared; source checkpoint ready for final roster acknowledgement. No independent electrical review, new ERC, commit or push claimed.",
+  "validation": [
+    {
+      "command": "git check-ignore -v PCB Design/arm-board/arm-board.kicad_prl",
+      "result": "PASS: existing .gitignore rule *.kicad_prl excludes local view state."
+    },
+    {
+      "command": "Inspect project library tables, vendor footprints and STEP header",
+      "result": "Project-relative links; 2 footprints and 1 STEP model, max file 1.79 MB; importer provenance present. TI geometry and redistribution licensing not verified."
+    }
+  ],
+  "handoff": "coordination/tasks/INTEGRATE-001-handoff.md",
+  "routing": {
+    "client": "Codex",
+    "actual_model": "unknown",
+    "recommendation": "Codex coordinator with capable coding model",
+    "reason": "Repository integration and Git continuity; no native KiCad edits",
+    "checked_date": "2026-12-15"
+  },
+  "context": {
+    "head": "80a3dfcb562992ba3705131e027b63684d219e90",
+    "summary": "Read root rules, memory, task board, collaboration/selection guides, active claims and relevant HW/ARCH/MCP/PWR/DRV/PARTS/PUBLISH handoffs. Confirmed draft files, existing prl ignore, project-relative vendor links and review limits."
+  },
+  "integration": {
+    "id": "INT-010",
+    "status": "prepared; awaiting final real acknowledgements",
+    "pushed": false
+  }
+}

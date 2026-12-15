@@ -25,3 +25,9 @@ Owner: Codex protocol-review coordinator, implementing Andrew's model-routing re
 ## D-006 | 2026-12-15 | Claude is sole KiCad owner for now
 
 Owner: Andrew. Codex's project KiCad MCP entry is disabled, and Claude's project MCP is scoped to `PCB Design/arm-board`. MCP-001/MCP-002 were cancelled and MCP-003 records the configuration. Consequence: Claude owns all KiCad edits; actual Claude restart/trust and live connection confirmation are still pending. Configuration files are local/private and are not committed.
+
+## D-007 | 2026-12-15 | Arm-board draft 0.1 inputs accepted
+
+Owner: Andrew. Evidence: Andrew's 2026-12-15 integration request and `coordination/tasks/HW-001-handoff.md` updates. Battery stays 3S LiPo; the Zeee 2S option is withdrawn. Motor is goBILDA 5000-0002-4008 with external 1:84 gearing. Encoder JST-XH pins are 1 VCC/red, 2 GND/black, 3 A/blue, 4 B/white. Hub 10-pin JST-GH v0.1 is accepted: 1-2 VLOGIC_IN, 3 GND, 4 LINK_Y, 5 LINK_Z, 6 GND, 7 LINK_A, 8 LINK_B, 9 ENABLE_IN (3.3 V), 10 SPARE_IN.
+
+Other accepted inputs: 6.92 V servo rail, XT90, 65 A target, ITRIP about 7.4 A (RIPROPI 2.0k), unidirectional SMCJ15A on the motor rail, coast on MCU reset, servo PWM enable requiring ARM_EN AND VSERVO present. Consequence: integrate draft 0.1 as unreviewed source, retaining the TI footprint, electrical/thermal, actual cable, exact pack and TBD-part checks. These choices do not establish continuous ratings or authorize fabrication, purchase or energized tests. Library assets have documented import provenance but no explicit license text in-file; redistribution clearance is not asserted.

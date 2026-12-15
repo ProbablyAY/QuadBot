@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "LCSC") (type "KiCad") (uri "${KIPRJMOD}/LCSC.pretty") (options "") (descr "Parts imported from LCSC; source: JLCEDA/EasyEDA official library (https://lceda.cn/, https://easyeda.com)"))
+)

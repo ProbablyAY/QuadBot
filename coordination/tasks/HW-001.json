@@ -9,27 +9,43 @@
   ],
   "acceptance": [
     "Design inputs and conflicts recorded (done)",
-    "Claude MCP activation on PCB Design/arm-board; encoder pinout, MODE strap and DRVOFF wiring resolved before schematic freeze",
-    "Schematic and layout drafts under PCB Design/arm-board, ERC/DRC recorded"
+    "Claude MCP activation on PCB Design/arm-board (done 2026-12-15); MODE strap (GND = PH/EN) and explicit DRVOFF wiring drafted; encoder pinout (F6) still open before schematic freeze",
+    "Schematic draft 0.1 under PCB Design/arm-board with ERC recorded (done: 0 errors, 114 warnings explained); layout and DRC not started"
   ],
   "dependencies": [
-    "Claude Code restart to load arm-board KiCad MCP root (MCP-003)",
-    "Encoder pinout (F6)",
-    "PH/EN MODE strap and DRVOFF wiring",
-    "Brake energy/thermal review"
+    "Brake clamp energy/thermal review and trip point vs 3S full-charge voltage",
+    "Independent electrical review of draft 0.1",
+    "Verify EasyEDA DRV8245 RXZ / LM61460 RJR footprints against TI land patterns",
+    "TBD parts (inductors, bulk caps, brake FET/resistor, connectors)"
   ],
   "created": "2026-12-15T19:15:16+00:00",
-  "updated": "2026-12-15T19:35:10+00:00",
-  "summary": "Design inputs recorded. DRV8245 PH/EN behavior datasheet-confirmed (DRV-001). KiCad MCP root set to PCB Design/arm-board via MCP-003, activation pending restart. Open: encoder pinout, MODE strap, DRVOFF wiring, energy/thermal. No KiCad files yet.",
+  "updated": "2026-12-15T20:32:58+00:00",
+  "summary": "Schematic draft 0.1 written (root + motor_channel x2, power, servo, comms; project symbols for DRV8245H-Q1 and LM61460-Q1). 6.92 V servo rail, XT90 in, 65 A target, MODE=GND (PH/EN), DRVOFF per-driver GPIO with pull-up, ARM_EN gates driver EN and servo buffer, encoder JST-XH unfrozen with DNP map links. ERC 0 errors. Uncommitted, unreviewed. Andrew 2026-12-15: stay on 3S (2S Zeee withdrawn); draft 0.1 already fits 3S. Servo DS3235 non-PRO (limits unverified). Encoder cable goBILDA 5000-0002-4008, pin-to-signal still unverified (F6). Motor SKU still needed. Motor = goBILDA 5000-0002-4008 (stall 9.2 A @12 V), external 1:84. Encoder pinout per Andrew: 1 VCC red, 2 GND black, 3 A blue, 4 B white; applied to schematic, ERC 0 errors. ITRIP raised to ~7.4 A (RIPROPI 2.0k, 6.7-8.1 A; 8x8.1 A = 65 A) per Andrew. Decisions applied 2026-12-15: TVS unidirectional SMCJ15A; coast on reset accepted; servo enable = ARM_EN AND VSERVO present (Q2+Q3); hub pinout v0.1 accepted, ENABLE 3.3 V. Footprints added from EasyEDA (verification pending).",
   "validation": [
     {
       "command": "python tools/workspace.py check",
       "result": "PASS 2026-12-15 after HW-001 handoff/record refresh. No KiCad files exist yet; no ERC/DRC applicable."
+    },
+    {
+      "command": "kicad MCP run_erc PCB Design/arm-board/arm-board.kicad_sch",
+      "result": "2026-12-15: 0 errors, 114 warnings (98 headless lib-table config, 16 off-grid root wire stubs). Earlier 10 errors fixed. schematic_netlist cross-sheet check OK."
+    },
+    {
+      "command": "kicad MCP run_erc + schematic_netlist after encoder remap",
+      "result": "2026-12-15: 0 errors, 114 warnings; J2/J4 pin1->ENC_VCC(+3V3), pin2->GND confirmed"
+    },
+    {
+      "command": "kicad MCP run_erc after RIPROPI 2.0k",
+      "result": "2026-12-15: 0 errors, 114 warnings"
+    },
+    {
+      "command": "kicad MCP run_erc after decisions + footprints",
+      "result": "2026-12-15: 0 errors, 116 warnings (lib-table + off-grid classes)"
     }
   ],
   "handoff": "coordination/tasks/HW-001-handoff.md",
   "context": {
-    "head": "0411b3b",
-    "summary": "Read ARCH-001 v0.6, PWR-REVIEW-001, PARTS-003 commit, KiCad plan and PCB Design README."
+    "head": "80a3dfc",
+    "summary": "Read AGENTS.md, HW-001 record/handoff, ARCH-001 resume-here and v0.6, DRV-001 handoff, PWR-REVIEW-001; kicad_status root confirmed PCB Design/arm-board."
   }
 }

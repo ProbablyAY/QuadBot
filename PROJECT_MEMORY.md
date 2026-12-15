@@ -1,6 +1,6 @@
 # QuadBot central memory
 
-Updated: 2026-12-14. Maintainer: current coordinator (initially Codex).
+Updated: 2026-12-15. Maintainer: current coordinator (initially Codex).
 
 ## Mission and current request
 
@@ -12,7 +12,7 @@ Andrew is designing mechanical version 5 for lower weight and better packaging. 
 - **Historical PDFs, visually checked:** eight goBILDA 12 V DC motors, four servos labeled "20kg", Raspberry Pi 5, one REV Control Hub, one Expansion Hub, REV distance sensor, MLX90640 thermal camera, LiDAR, dual-band Wi-Fi dongle. See `docs/HARDWARE_BASELINE.md` for page references and gaps.
 - **Historical design:** four differential leg modules; two motor inputs per leg; worm gearing/counterbalancing; prior printed drivetrain failures at hex bores/teeth; spring-supported wheels used during development. These observations do not certify V5 dimensions or load capacity.
 - **At workspace intake:** only two reference PDFs and an empty `PCB Design/` directory. No firmware, native CAD, schematics, PCB, BOM, part numbers or measured electrical budgets were supplied.
-- Exact actuator SKUs, motor gearing/encoders/stall currents, servo voltage/current, battery pack and connector pinouts remain **unverified**. An old "12 V battery" description is not a complete supply specification. The poster's 15 A experiment is not a verified per-motor stall rating.
+- Current motor, battery and connector decisions are recorded in the 2026-12-15 section below. Servo electrical limits, exact pack specification, measured loads and encoder output type remain unverified. Historical ratings do not establish current hardware limits.
 
 ## Collaboration and decisions
 
@@ -24,7 +24,7 @@ Andrew is designing mechanical version 5 for lower weight and better packaging. 
 - Model split is provisional: Codex maintains repository/software integration continuity; either capable model can research/design, with Claude useful as a separately assigned independent reviewer. No evidence establishes either client as a QuadBot hardware specialist. KiCad edits depend on validated tool access. See the dated sources/refresh rules in the selection guide.
 - PROTOCOL-001 validation: six workspace guardrail tests and nine integration tests passed, including real hook rejection/success in scratch repos. Original source hashes and whitespace checks passed. Live Claude loading/compliance and hosted enforcement were not tested. Consult its task record for actual local commit/publication status.
 - Protect original references using `docs/SOURCE_MANIFEST.json` hashes. Keep native source and project-local libraries versioned; ignore generated/private state.
-- No driver IC, regulator, MCU, communications bus or manufacturing stack has been selected. No energized hardware work is authorized by workspace setup.
+- Draft component/control choices now exist in HW-001; they are not independently reviewed or approved for manufacture. No energized hardware work is authorized.
 - Design/workflow decision history: `docs/DECISIONS.md`.
 
 ## Git and recovery
@@ -49,7 +49,7 @@ Repository visibility/hosted branch rules; exact motor and servo SKUs; battery c
 
 - Andrew directed that Claude Code be the sole KiCad owner for now. MCP-001/MCP-002 are historical/cancelled; MCP-003 owns the project configuration. The Codex project KiCad entry is disabled, and Claude's project MCP root is `PCB Design/arm-board`. Claude restart/trust and live connection confirmation are still pending; this is not yet a verified active client connection.
 - DRV-001 verified the shortlist orderable `DRV8245HQRXZRQ1` as the hardware-interface H variant. TI DRV8245-Q1 Rev E (June 2026), Table 7-4: nSLEEP=1, DRVOFF=0, EN/IN1=0 yields both outputs high, PH/IN2 don't-care; nSLEEP=0 forces both outputs Hi-Z. Table 9-1 classifies PH/EN motor recirculation as high-side. See `coordination/tasks/DRV-001-handoff.md`. This corrects a datasheet interpretation only; brake energy, thermal suitability, MODE strap, DRVOFF circuit, and independent E-stop review remain open. No hardware test or safety approval is implied.
-- The architecture/power-review checkpoint remains uncommitted, with the DRV8245 output/thermal wording corrected and architecture/HW/MCP handoffs refreshed. Integration acknowledgements are pending. No local MCP settings or credentials belong in Git.
+- The architecture/power-review checkpoint was integrated locally at `80a3dfcb562992ba3705131e027b63684d219e90` (INT-009). This intake does not establish its remote publication status. No local MCP settings or credentials belong in Git.
 
 ## KiCad MCP setup milestone | 2026-12-14
 
@@ -58,3 +58,16 @@ Andrew authorized setup for both clients. Session codex-mcp-20261214 owns MCP-00
 Repository-local .codex/config.toml and .mcp.json are installed. Actual-user Codex config/read loads the kicad project entry. Both launch configurations completed MCP protocol checks, scoped reads, path refusal and script absence; both read the live disposable PCB after Andrew completed the local KiCad wizard and the editor was restarted. A reversible file edit/native reload/exact restoration and native ERC/DRC passed on a blank scratch design. These are setup checks, not validation of QuadBot circuitry or independent review.
 
 Next: Andrew restarts Codex and starts Claude Desktop Code in a local session using the original QuadBot folder, approves project MCP trust if prompted, and checks kicad_status in each. Normal Claude Desktop chat AppData configuration was not changed. Scope remains tmp/mcp-001/smoke-test; the launcher there preserves the per-process local KiCad/IPC environment. No global Git/profile/app configuration, real CAD, firmware or live hardware was changed. Native tool nonfatal cache warnings and limitations are documented. Ignored configs/dependencies/scratch artifacts are machine-local and not backed up by Git. See docs/KICAD_MCP_PLAN.md and task handoffs. Checkpoint publication status: no remote push; consult current task records/receipt for local integration.
+
+## 2026-12-15 | HW-001 draft 0.1 decisions and integration checkpoint
+
+Authority: Andrew's integration request dated 2026-12-15 and `coordination/tasks/HW-001-handoff.md`; accepted design inputs, not independent electrical verification. This section supersedes earlier unresolved-input and withdrawn 2S statements.
+
+- Battery: **3S LiPo**, not the withdrawn Zeee 2S option; draft assumes standard LiPo 11.1 V nominal / 12.6 V full charge. Exact pack and standard LiPo versus LiHV must be confirmed before protection thresholds are frozen.
+- Motor: **goBILDA 5000-0002-4008**, with Andrew's external **1:84** gearing. The HW-001 handoff cites the goBILDA product page for 12 V nominal and 9.2 A stall at 12 V; these are documented ratings, not measured combined robot loads.
+- Encoder JST-XH: **1 VCC red, 2 GND black, 3 A blue, 4 B white**, per Andrew. Real-cable pin-1 orientation and encoder output type still require verification before first power.
+- Accepted hub 10-pin JST-GH pinout v0.1: **1-2 VLOGIC_IN; 3 GND; 4 LINK_Y; 5 LINK_Z; 6 GND; 7 LINK_A; 8 LINK_B; 9 ENABLE_IN; 10 SPARE_IN**. ENABLE_IN is **3.3 V logic**. See HW-001 comms sheet/handoff; the corresponding hub implementation still needs interface verification.
+- Other accepted inputs: servo rail **6.92 V**, **XT90**, **65 A design target**, ITRIP about **7.4 A** with RIPROPI **2.0k**, unidirectional motor-rail **SMCJ15A**, coast on MCU reset, servo PWM enable requires **ARM_EN AND VSERVO present**. These targets do not prove continuous current capability, thermal margin or protection adequacy.
+- HW-001 draft 0.1 includes native schematic, blank 4-layer PCB and project-local vendor libraries. Author-reported final ERC: **0 errors, 116 warnings** (headless library-table warnings plus 16 off-grid stubs). Codex has not rerun ERC or independently reviewed the circuitry. No routed layout or DRC validation exists.
+- Vendor source files are retained for reproducibility: LCSC symbols, two footprints and one STEP model; project-relative library/model links checked. TI RXZ/RJR land-pattern checks remain required. No explicit redistribution license was found in these files; no license clearance is claimed. Local `*.kicad_prl` view state is already ignored.
+- Integration task `INTEGRATE-001`, receipt planned as `INT-010`: staged local checkpoint pending final real-owner acknowledgement/seal/commit. No push requested or performed. HW-001 stays blocked for independent electrical review, footprint checks, energy/thermal sizing and TBD parts; integration freeze is not design/fabrication approval.

@@ -1,0 +1,40 @@
+{
+  "id": "INT-010",
+  "coordinator": "codex-integration-20261214",
+  "base_head": "80a3dfcb562992ba3705131e027b63684d219e90",
+  "tasks": {
+    "ARCH-001": "claude-arch-20261214",
+    "DRV-001": "codex-integration-20261214",
+    "HW-001": "claude-arch-20261214",
+    "INTEGRATE-001": "codex-integration-20261214",
+    "MCP-003": "claude-arch-20261214",
+    "PARTS-003": "codex-integration-20261214",
+    "PUBLISH-002": "codex-integration-20261214",
+    "PWR-001": "claude-arch-20261214"
+  },
+  "participants": [
+    "claude-arch-20261214",
+    "codex-integration-20261214"
+  ],
+  "receipt": "coordination/integrations/INT-010.json",
+  "created": "2026-12-15T20:36:52+00:00",
+  "acknowledgements": {
+    "codex-integration-20261214": {
+      "base_head": "80a3dfcb562992ba3705131e027b63684d219e90",
+      "workspace_digest": "728f781cae8746eeb9c337de7bef0cb999dc29213c5a2958a4ad59d458f3d6ef",
+      "summary": "Read final shared rules, memory, task board, selection guide, active handoffs and staged diff at 80a3dfc; checked explicit source paths, project-relative vendor assets, existing prl exclusion and staged guardrails; no independent electrical review or new ERC claimed; writes stopped pending Claude final digest acknowledgement.",
+      "at": "2026-12-15T20:36:52+00:00"
+    },
+    "claude-arch-20261214": {
+      "base_head": "80a3dfcb562992ba3705131e027b63684d219e90",
+      "workspace_digest": "728f781cae8746eeb9c337de7bef0cb999dc29213c5a2958a4ad59d458f3d6ef",
+      "summary": "Read final AGENTS rules, PROJECT_MEMORY 2026-12-15 section, TASKS, D-007, INTEGRATE-001 record/handoff and staged diff of shared records at 80a3dfc; HW-001 JSON/handoff and arm-board native project staged unchanged from my last write; agree records match accepted inputs and open items (TI RXZ/RJR footprint check, real-cable pin 1, pack chemistry, brake energy, TBD parts, independent review). Writes stopped.",
+      "at": "2026-12-15T20:39:17+00:00"
+    }
+  },
+  "sealed": true,
+  "sealed_at": "2026-12-15T20:40:19+00:00",
+  "staged_digest": "e34731d200b8f37d14be295bb74f3b3532e4879243a6efe027d4ce522bf5714a",
+  "workspace_digest": "728f781cae8746eeb9c337de7bef0cb999dc29213c5a2958a4ad59d458f3d6ef",
+  "roster_confirmed": true
+}
