@@ -1,0 +1,24 @@
+{
+  "id": "INT-003",
+  "coordinator": "codex-protocol-review-20261214",
+  "base_head": "6de0ed7ae716c7c3b0e06faee81637c3c9219996",
+  "tasks": {},
+  "participants": [
+    "codex-protocol-review-20261214"
+  ],
+  "receipt": "coordination/integrations/INT-003.json",
+  "created": "2026-12-15T01:06:44+00:00",
+  "acknowledgements": {
+    "codex-protocol-review-20261214": {
+      "base_head": "6de0ed7ae716c7c3b0e06faee81637c3c9219996",
+      "workspace_digest": "3334d8bdb05710e34818e1082df82ba581641fb844f4fc4f9b8b78095b05ed82",
+      "summary": "Read final publication records and shared memory; reviewed commits verified on GitHub; only known session; writes stopped",
+      "at": "2026-12-15T01:06:44+00:00"
+    }
+  },
+  "sealed": true,
+  "sealed_at": "2026-12-15T01:07:05+00:00",
+  "staged_digest": "8cefab453df4dd2140c67e4b7e40a26d3314cfa66c67f51d9c5853b3ca95d329",
+  "workspace_digest": "3334d8bdb05710e34818e1082df82ba581641fb844f4fc4f9b8b78095b05ed82",
+  "roster_confirmed": true
+}

@@ -1,0 +1,54 @@
+{
+  "id": "PUBLISH-001",
+  "owner": "codex-protocol-review-20261214",
+  "state": "done",
+  "objective": "Merge reviewed protocol branch into main, publish to GitHub and record verified local/remote state",
+  "scopes": [
+    "PROJECT_MEMORY.md",
+    "coordination/TASKS.md",
+    "coordination/integrations",
+    "coordination/tasks/PUBLISH-001-handoff.md",
+    "coordination/tasks/PUBLISH-001.json"
+  ],
+  "acceptance": [
+    "Reviewed protocol tip merged into main without overwriting remote work",
+    "GitHub main push succeeded and its reviewed-tip hash verified",
+    "Central memory, task board and durable publication handoff record actual evidence"
+  ],
+  "dependencies": [
+    "PROTOCOL-001 done; explicit Andrew authorization to merge and push"
+  ],
+  "created": "2026-12-15T01:05:53+00:00",
+  "updated": "2026-12-15T01:06:43+00:00",
+  "summary": "Reviewed protocols merged into main, pushed and remote hash verified at 6de0ed7; publication handoff recorded",
+  "validation": [
+    "git fetch origin succeeded; local main and origin/main identical before integration",
+    "git merge --ff-only codex/protocol-handoff-review succeeded on main",
+    "git push origin main succeeded: 237361c..6de0ed7",
+    "git ls-remote origin refs/heads/main equals local reviewed tip 6de0ed7ae716c7c3b0e06faee81637c3c9219996",
+    "git status --short --branch clean main...origin/main before publication bookkeeping",
+    "python tools/workspace.py check passed; implementation unchanged from 15-test reviewed version"
+  ],
+  "handoff": "coordination/tasks/PUBLISH-001-handoff.md",
+  "context": {
+    "head": "6de0ed7ae716c7c3b0e06faee81637c3c9219996",
+    "summary": "Reread rules, memory, task board, PROTOCOL-001 record/handoff, workflow and model guide; verified fast-forward and remote match."
+  },
+  "routing": {
+    "client": "Codex",
+    "actual_model": "unknown",
+    "recommendation": "Codex coordinator",
+    "reason": "Repository integration continuity and Git tooling",
+    "checked_date": "2026-12-14"
+  },
+  "integration": {
+    "branch": "main",
+    "reviewed_tip": "6de0ed7ae716c7c3b0e06faee81637c3c9219996",
+    "reviewed_by": "Andrew authorized publication of reviewed changes",
+    "remote": "https://github.com/ProbablyAY/QuadBot.git",
+    "remote_ref": "refs/heads/main",
+    "remote_push_verified": true,
+    "verified_published_commit": "6de0ed7ae716c7c3b0e06faee81637c3c9219996",
+    "publication_record_receipt": "coordination/integrations/INT-003.json"
+  }
+}
