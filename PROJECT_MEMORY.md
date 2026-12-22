@@ -80,3 +80,8 @@ Authority: Andrew's integration request dated 2026-12-15 and `coordination/tasks
 - This replaces every earlier statement here about a Codex coordinator, task claims, freezes, acknowledgements, model routing and the agent mail relay. Thirteen open task records were closed by the takeover; each has a `retired` note with its previous state.
 - KiCad check on 2026-12-22: KiCad 10.0.6, MCP root `PCB Design/arm-board`, file access works; the live editor connection was not tested because KiCad was closed. The only project KiCad MCP entry is Claude's `.mcp.json`.
 - Next unfinished milestone: architecture and part selection for the arm board, with the hub at interface level. See `coordination/TASKS.md`.
+
+## 2026-12-22, later | Claude owns the checks; ChatGPT keeps the notebook
+
+- Andrew withdrew the ChatGPT milestone review the same day. Claude owns everything in engineering, including the checks. This replaces the reviewer role in the section above; the rest of it stands. See D-009.
+- ChatGPT keeps the Drive notebook, Tracker and folders, and makes graphics. Its instructions: `docs/notebook/CHATGPT.md`. Claude writes reflections in `docs/notebook/reflections/`; Andrew passes them on.

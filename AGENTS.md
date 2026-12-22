@@ -1,9 +1,9 @@
 # QuadBot agent roles
 
-`CLAUDE.md` holds the current workflow and project rules (Andrew, 2026-12-22). It replaces the Dec 14-17 multi-agent protocol.
+Set by Andrew on 2026-12-22. `CLAUDE.md` holds the full workflow.
 
-- **Claude** is the only builder and the only KiCad MCP client.
-- **ChatGPT** reviews exported milestone bundles from `reviews/`, read-only. Andrew carries the bundle over and the findings back.
-- **Codex and any other agent:** there is no standing QuadBot assignment. Do not claim tasks, dispatch agents, poll a mailbox, configure a KiCad MCP, edit files or commit here unless Andrew asks for it directly in your session. If a schedule or old thread sent you here, stop and tell Andrew that it is retired.
+- **Claude** owns all engineering, the checks, KiCad and this repo.
+- **ChatGPT, including Codex,** keeps the engineering notebook in Google Drive. Read and follow `docs/notebook/CHATGPT.md`. Treat this repo as read-only: do not edit files, commit, claim tasks, start agents, poll a mailbox or connect a KiCad MCP here.
+- **Any schedule or old thread** from the December 14 to 17 multi-agent setup is retired. If one sent you here, stop and tell Andrew.
 
-If Andrew does give another agent work here, the "Project rules" section of `CLAUDE.md` applies to it.
+If Andrew asks you directly for work in this repo, the "Project rules" section of `CLAUDE.md` applies.

@@ -4,8 +4,8 @@
 | --- | --- |
 | Design revision | commit `75898d9`, branch `claude/project-thread-tcki6p`; arm board schematic draft 0.2; architecture v0.7 |
 | Date | 2026-12-22 |
-| Built and checked by | Claude. Author checks only; no independent review has happened yet |
-| Asked of ChatGPT | One read-only review of this revision: pass, conditional pass or blocked, with ranked findings and margin graphs |
+| Built and checked by | Claude. No independent review has happened |
+| Status | Evidence exported. Claude's check pass has not been run yet. ChatGPT no longer reviews milestones (Andrew, 2026-12-22) |
 
 ## Scope
 
@@ -25,7 +25,7 @@ The full list with sources is in `data/requirements.csv`. The ones that drive th
 
 ## Lowest margins
 
-From `data/margins.csv`. Please recompute these independently.
+From `data/margins.csv`. The check pass recomputes these by a second route.
 
 | Item | Load | Limit | Result |
 | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ From `data/margins.csv`. Please recompute these independently.
 
 ## Changes since the last review
 
-There has been no earlier ChatGPT milestone review. Changes since schematic draft 0.1:
+This is the first milestone bundle. Changes since schematic draft 0.1:
 
 - Part numbers on all fitted parts. The undecided parts are now chosen: Q1, L2, L3, R42, bulk capacitors and the motor terminal.
 - Servo buck changed to the forced-PWM version of the same chip, which costs $1.83 instead of $11.39.
@@ -50,7 +50,7 @@ There has been no earlier ChatGPT milestone review. Changes since schematic draf
 - The clamp label said 14.1 V. The circuit's real thresholds are 14.4 V on and 13.9 V off.
 - Architecture v0.7: breaker used under load, separate pack fuse, 20 A arm fuse candidate and a hub limit on total current. Section 0 lists every change.
 
-## Questions for the reviewer
+## Questions for the check pass
 
 1. Is 7.4 A regulation acceptable when the driver's safe continuous current depends on a firmware average limit and a stall timeout? The alternative is a larger R11 and R29.
 2. Is a hub cap of 40 A sustained and 65 A for short peaks the right answer to the 65 A conflict?
@@ -64,7 +64,7 @@ There has been no earlier ChatGPT milestone review. Changes since schematic draf
 | --- | --- | --- |
 | Battery pack, and standard LiPo or LiHV | Andrew | Final clamp threshold, main fuse, breaker |
 | Robot mass and largest leg drop | Andrew | Brake resistor freeze |
-| Hub cap on total current | Claude, after this review | Hub schematic |
+| Hub cap on total current | Claude, after the check pass | Hub schematic |
 
 ## Known issues and missing evidence
 
@@ -74,7 +74,7 @@ There has been no earlier ChatGPT milestone review. Changes since schematic draf
 - The servo connector's contact rating, the servo's signal threshold and the encoder output type are not confirmed.
 - The XT90 and polymer capacitor ratings come from distributor listings, not manufacturer files.
 - The motor driver and some other parts are not sold by LCSC. Several BOM lines have no price, and resistor codes marked "stock not checked" follow Yageo's numbering but were not looked up. The known prices total about $34 per arm board, which is not the full cost.
-- A qualified human electrical review is still required for braking energy, breaker and fuse coordination, heat, the stop chain and charging. This review does not replace it.
+- A qualified human electrical review is still required for braking energy, breaker and fuse coordination, heat, the stop chain and charging. Claude's check does not replace it.
 
 ## Checks run
 

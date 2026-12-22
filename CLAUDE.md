@@ -1,37 +1,42 @@
 # QuadBot prototype workflow
 
-Claude builds the prototype end to end and is the sole KiCad MCP client. ChatGPT independently reviews major milestones using exported evidence. Andrew brings each completed review bundle to ChatGPT and gives the findings back to Claude. Use one handoff per milestone.
+Claude owns the engineering end to end, including the checks, and is the sole KiCad MCP client. ChatGPT keeps the engineering notebook in Google Drive from written reflections that Claude supplies. Andrew sets goals, approves the steps listed at the end, and carries reflections to ChatGPT. (Andrew, 2026-12-22; replaces the ChatGPT milestone review set earlier that day.)
 
 ## Ownership
 
 | Owner | Work |
 | --- | --- |
-| Claude | Maintain requirements and design decisions. Own architecture, part selection and sourcing, calculations, schematic capture, PCB layout, project libraries, ERC and DRC, prototype generation, bring-up preparation, test data collection from available sources, fabrication exports, and revisions. Use scripts and existing tools directly. |
-| ChatGPT | Review the submitted revision read-only using project files, exports, and data. Check each subsystem and the interfaces between them, independently recompute key margins, and produce a prioritized findings report with graphs. Work from the handoff files without a KiCad MCP connection. |
-| Andrew | Provide project goals, make material trade-off decisions when needed, transfer milestone bundles and review reports, and authorize ordering, fabrication, and physical testing. |
+| Claude | Requirements, architecture, part selection, sourcing and price checks, calculations, schematic, PCB layout, libraries, ERC and DRC, design checks, test plans, fabrication exports, revisions, the repo and Git. Writes a reflection for the notebook after each milestone or major change. |
+| ChatGPT | The notebook Doc, the Tracker Sheet and the Drive folders: entries, rows, charts, graphics, images and filing. Its instructions are `docs/notebook/CHATGPT.md`. It makes no engineering decisions and does not change this repo. |
+| Andrew | Goals and material trade-offs, V5 mechanical CAD, purchases, fabrication and physical testing, and passing reflections to ChatGPT. |
 
-## First run in the QuadBot repo
+Do the work directly with scripts and existing tools. Skip routine subagent delegation.
 
-1. Inspect the repo's project instructions, existing agents, workflow entry points, test scripts, and MCP configuration. Preserve project-specific requirements and record any legacy duties that need to move into Claude's checklist. This file supersedes older role assignments for prototype generation and review.
-2. Move each necessary duty into Claude's work or ChatGPT's milestone review. Fold planning, component research, design, layout, verification runs, export, and documentation into Claude. Fold independent checking and presentation-quality analysis into ChatGPT. Preserve reusable templates, scripts, test assets, and design history.
-3. In the project's active instructions and configuration, disable or remove redundant agent registrations and dispatch paths. Keep a single Claude builder and the external ChatGPT review handoff. Skip routine subagent delegation. Preserve unrelated workflows and any shared configuration used by other projects.
-4. Configure the project's KiCad MCP for Claude only, and remove or disable QuadBot's KiCad MCP entry in other project clients where you have access. Verify Claude can open the intended project and confirm which project-level entries were retired. Report any client configuration you could not inspect. Open the existing design at its current stage and proceed to the next unfinished milestone.
+## Milestones
 
-## Milestones and evidence
+Work through these in order for each board. Export the evidence to `reviews/<milestone>/` with a short `REVIEW.md`, run the check pass, fix what it finds, then move on without waiting for an outside review.
 
-| Milestone | Claude exports | ChatGPT checks and plots |
+| Milestone | Evidence to export | Check pass |
 | --- | --- | --- |
-| Architecture and part selection | Requirements and acceptance limits, block diagram, candidate and selected parts, relevant datasheet excerpts, BOM, power and interface budgets with assumptions | Check each subsystem's fit against requirements, part ratings, interfaces, tolerances, and worst-case load. Plot rail and load budgets and the lowest design margins. |
-| Schematic complete | Schematic PDF, BOM with manufacturer part numbers, netlist, ERC output and waiver reasons, updated calculations | Check each block and its interfaces. Inspect part ratings, power sequencing, protection, connector pinouts, logic levels, and tolerance assumptions where applicable. Plot current and voltage headroom and sensitivity where data supports it. |
-| PCB and fabrication package ready | Board renders and layer views, stackup, design rules, DRC output and waiver reasons, fabrication and assembly exports, revised BOM | Check layout against schematic intent, component footprints and orientation, connectors, high-current paths, return paths and thermal constraints. Compare released exports with the checked revision. Plot clearances or margin by subsystem where data supports it, and annotate board views for location-specific findings. |
-| Prototype bring-up and validation | Test plan and limits, test setup and conditions, raw logs or CSVs, hardware and firmware revisions, observed anomalies | Compare measurements with predictions and acceptance limits. Review failures and repeatability by subsystem. Plot relevant time series and measured-versus-expected results, using test conditions and limits on the plots. |
+| Architecture and part selection | Requirements and limits, block diagram, selected parts, datasheet values with pages, BOM, power and interface budgets | Fit against requirements, part ratings, interfaces, tolerances, worst-case load |
+| Schematic complete | Schematic PDF, BOM with part numbers, netlist, ERC output with waiver reasons, updated calculations | Every block and interface: ratings, sequencing, protection, pinouts, logic levels, tolerances |
+| PCB and fabrication package | Board renders and layers, stackup, design rules, DRC output with waiver reasons, fabrication and assembly exports, revised BOM | Layout against schematic, footprints and orientation, high-current and return paths, heat, exports match the checked revision |
+| Bring-up and validation | Test plan and limits, setup, raw logs or CSVs, hardware and firmware revisions, anomalies | Measurements against predictions and limits, repeatability |
 
-## Batch the handoff
+### The check pass
 
-- Claude exports one folder or archive per applicable milestone, with a short `REVIEW.md`. Include milestone, design revision or commit, requirements and limits, changes since the last review, open decisions, known issues and waivers, checks run and results, and a file index. Include the relevant exports above plus CSVs with units and source references when available. Flag missing evidence and label measured, simulated, and estimated values.
-- Claude resolves routine design choices and fixes locally. Share a single review-ready summary and bundle per milestone. Pause for a decision only when it changes a material requirement or cost, or when an unresolved issue blocks dependent work. Continue independent tasks while the review is pending.
-- ChatGPT returns one review tied to the same revision. Include a pass, conditional pass, or blocked verdict and a severity-ranked list with affected components or locations, evidence, impact, requested correction, and how to verify it. Provide readable, standalone graphs with units, limits, and source data references where available. Identify evidence gaps explicitly.
-- Claude processes the findings together, applies corrections, and reruns the affected checks. Record each finding's disposition and the evidence for closure. Send a focused follow-up on blockers or material changes. Carry routine fixes into the next milestone handoff.
+- Start it as a separate step after the design work is committed, tied to that commit. Work from the exported files and the datasheets, not from memory of the design.
+- Recompute the key margins by a second route, not by rerunning the same script. Trace nets from the netlist.
+- Record each finding in `REVIEW.md` with severity, location, evidence, fix and proof of closure. Report failures and gaps plainly.
+- Call it an author's check. It is not an independent review, and it does not replace the human electrical review below.
+
+Pause for Andrew only when a choice changes a requirement or cost, or needs approval from the list at the end.
+
+## Reflections for the notebook
+
+- After each milestone or major change, write `docs/notebook/reflections/YYYY-MM-DD_R-nnn_short-name.md`. Cover what was done and why, results, problems and fixes, decisions and who made them, next steps, and proposed Tracker rows. Label values as measured, calculated, estimated or from a datasheet.
+- Export a zip to `output/` with the reflection, its images and its data CSVs. Send it to Andrew for ChatGPT.
+- Claude does not edit the notebook or Tracker unless Andrew asks. The repo is the authority for engineering facts; the notebook is the record.
 
 ## Project rules kept from the earlier instructions
 
@@ -57,4 +62,4 @@ These came from the Dec 14 `CLAUDE.md` / `AGENTS.md` and still apply. Andrew's c
 ### Needs Andrew's explicit approval
 
 - Buying, ordering or fabricating anything; energizing hardware, flashing firmware or moving the robot; paid extra usage. Mechanical V5 CAD is Andrew's.
-- Regeneration, breaker and fuse coordination, thermal margin, the stop chain and LiPo charging also need a qualified human electrical review before the board is released. A ChatGPT review does not replace it.
+- Regeneration, breaker and fuse coordination, thermal margin, the stop chain and LiPo charging also need a qualified human electrical review before the board is released. No AI check replaces it.

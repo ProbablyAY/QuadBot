@@ -35,3 +35,7 @@ Other accepted inputs: 6.92 V servo rail, XT90, 65 A target, ITRIP about 7.4 A (
 ## D-008 | 2026-12-22 | One builder, one external reviewer
 
 Owner: Andrew. Claude builds the prototype end to end and is the only KiCad MCP client. ChatGPT reviews each milestone from exported evidence. Supersedes D-001 (coordinator and claims), D-004 (freeze and acknowledgements), D-005 (model routing) and extends D-006. D-002 (evidence rules), D-003 (project-local tooling) and D-007 (accepted arm-board inputs) stand. Consequence: the claim, freeze, mail-relay and heartbeat tooling is archived; the staged-content checks in the pre-commit hook stay.
+
+## D-009 | 2026-12-22 | Claude owns the checks; ChatGPT keeps the notebook
+
+Owner: Andrew. Replaces the reviewer role in D-008. Claude owns all engineering work including the milestone checks. ChatGPT keeps the Drive notebook, Tracker and folders from Claude's reflections (`docs/notebook/CHATGPT.md`) and makes no engineering decisions. Consequence: no AI other than the author checks the design, so Claude's check pass is a separate recorded step and the qualified human electrical review stays required.

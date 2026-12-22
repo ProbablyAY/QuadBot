@@ -1,6 +1,6 @@
 # QuadBot V5 controller electronics: architecture (v0.7)
 
-Status: DRAFT, submitted for ChatGPT milestone review M1. v0.7, 2026-12-22 (America/Chicago). Not independently reviewed by a qualified electrical reviewer; nothing selected, purchased, fabricated, flashed or powered.
+Status: DRAFT, in milestone M1, author check pass pending. v0.7, 2026-12-22 (America/Chicago). Not independently reviewed by a qualified electrical reviewer; nothing selected, purchased, fabricated, flashed or powered.
 Owner: Claude (sole builder, D-008).
 Labels: **[APPROVED]** decided by Andrew. **[PROPOSED]** this author's proposal, awaiting Andrew. **[WEB]/[DS]** vendor page / datasheet. **[EST]** estimate. **[OPEN]** unresolved.
 
