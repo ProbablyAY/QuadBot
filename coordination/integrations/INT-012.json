@@ -1,0 +1,24 @@
+{
+  "id": "INT-012",
+  "coordinator": "claude-builder-20261222",
+  "base_head": "04216e06dfbbddaf0f7e9b81ba70d4d68a404f2a",
+  "tasks": {},
+  "participants": [
+    "claude-builder-20261222"
+  ],
+  "receipt": "coordination/integrations/INT-012.json",
+  "created": "2026-12-22T22:41:30+00:00",
+  "acknowledgements": {
+    "claude-builder-20261222": {
+      "base_head": "04216e06dfbbddaf0f7e9b81ba70d4d68a404f2a",
+      "workspace_digest": "6204d25470d288e62184ed30b27616d3e59f460a7d2b4c2a270602ee28ec19a3",
+      "summary": "Sole builder per Andrew's 2026-12-22 instructions; all earlier claims closed, no other session live; read all shared records",
+      "at": "2026-12-22T22:41:30+00:00"
+    }
+  },
+  "sealed": true,
+  "sealed_at": "2026-12-22T22:41:31+00:00",
+  "staged_digest": "8562629edef386f67786dadbc3c846030df5ce86e46cb00dc13497a92f0d34db",
+  "workspace_digest": "6204d25470d288e62184ed30b27616d3e59f460a7d2b4c2a270602ee28ec19a3",
+  "roster_confirmed": true
+}

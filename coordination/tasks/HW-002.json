@@ -1,0 +1,43 @@
+{
+  "id": "HW-002",
+  "owner": "claude-relay-b649eb00-e0da-49e9-987b-53c9e026e4f2",
+  "state": "cancelled",
+  "objective": "Own arm-board draft 0.1 after the explicit HW-001 handoff and integrate independently checked footprint fixes and electrical closure in controlled engineering steps.",
+  "scopes": [
+    "PCB Design/arm-board",
+    "coordination/tasks/HW-002-handoff.md",
+    "coordination/tasks/HW-002.json"
+  ],
+  "acceptance": [
+    "Preserve the published HW-001 draft; audit TI RXZ0016A and RJR0014A geometry including numbering, origin, copper, mask, and paste; validate candidates before applying any change.",
+    "Disposition brake-clamp energy and thermal, current budget, independent stop/servo enable, pack and actuator data, and TBD parts with source-backed evidence.",
+    "Report native ERC after approved schematic changes. Keep placement/routing blocked until design evidence and owner review permit it; no purchases, energizing, flashing or fabrication."
+  ],
+  "dependencies": [
+    "ARMFIX-001 disposable candidate check and qualified package disposition before applying a live footprint change",
+    "ARMPWR-001 electrical work and unresolved pack, actuator, energy and component inputs before layout"
+  ],
+  "created": "2026-12-17T23:37:10+00:00",
+  "updated": "2026-12-22T22:34:09+00:00",
+  "summary": "",
+  "validation": [],
+  "handoff": "coordination/tasks/HW-002-handoff.md",
+  "context": {
+    "head": "04216e06dfbbddaf0f7e9b81ba70d4d68a404f2a",
+    "summary": "Accepted transfer from HW-001 after exact incumbent identified and explicitly released project; no native edits authorized yet."
+  },
+  "transfer": {
+    "from_task": "HW-001",
+    "from_owner": "claude-arch-20261214",
+    "from_session": "6af9918b-6f2a-4476-b5e7-ba0a7023e0c1",
+    "coordinator_task": "COORD-001",
+    "reason": "Explicit incumbent handoff and authorization for coordinator to run the prior owner's release command"
+  },
+  "retired": {
+    "at": "2026-12-22T22:34:09+00:00",
+    "previous_state": "active",
+    "by": "Claude (single builder)",
+    "authority": "Andrew, 2026-12-22: take over prototype generation and KiCad, retire redundant project agents (CLAUDE.md, First run step 3)",
+    "note": "Reservation closed by takeover, not by the recorded owner. Findings and handoff are preserved; open work moved to coordination/TASKS.md."
+  }
+}

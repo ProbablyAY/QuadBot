@@ -1,7 +1,7 @@
 {
   "id": "DRV-001",
   "owner": "codex-integration-20261214",
-  "state": "active",
+  "state": "cancelled",
   "objective": "Verify exact DRV8245H hardware PH/EN braking and nSLEEP behavior from TI source for HW-001 and report via Codex-owned handoff",
   "scopes": [
     "coordination/tasks/DRV-001-handoff.md",
@@ -13,7 +13,7 @@
   ],
   "dependencies": [],
   "created": "2026-12-15T19:26:02+00:00",
-  "updated": "2026-12-15T19:26:02+00:00",
+  "updated": "2026-12-22T22:34:09+00:00",
   "summary": "Verified the shortlist's DRV8245HQRXZRQ1 against TI DRV8245-Q1 Rev E (June 2026): with nSLEEP high, DRVOFF low, and EN/IN1 low, PH/IN2 is don't-care and both outputs are H; nSLEEP low forces both outputs Hi-Z. Reviewed Claude's final architecture edit: output state and high-side recirculation wording are now consistent. HW-001/MCP-003 records reflect DRV confirmation and current MCP scope. Awaiting integration acknowledgements.",
   "validation": [
     {
@@ -33,5 +33,12 @@
   "context": {
     "head": "0411b3b016f973e3c765637d4d3a51b966096ee9",
     "summary": "Read AGENTS.md, PROJECT_MEMORY.md, coordination/TASKS.md, docs/COLLABORATION.md, docs/AGENT_SELECTION.md, HW-001 task and handoff, and the parts shortlist. Verified TI DRV8245-Q1 Rev E and the orderable addendum. Reviewed Claude's final architecture diff and confirmed the low-side heat statement was corrected to high-side recirculation; HW-001 and MCP-003 notes also reflect the finding."
+  },
+  "retired": {
+    "at": "2026-12-22T22:34:09+00:00",
+    "previous_state": "active",
+    "by": "Claude (single builder)",
+    "authority": "Andrew, 2026-12-22: take over prototype generation and KiCad, retire redundant project agents (CLAUDE.md, First run step 3)",
+    "note": "Reservation closed by takeover, not by the recorded owner. Findings and handoff are preserved; open work moved to coordination/TASKS.md."
   }
 }

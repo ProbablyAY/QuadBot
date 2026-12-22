@@ -1,0 +1,78 @@
+{
+  "id": "COORD-001",
+  "owner": "codex-coord-20261217",
+  "state": "cancelled",
+  "objective": "Automate agent handoff, freeze and credit-hold coordination without Andrew relaying routine messages",
+  "scopes": [
+    "coordination/tasks/COORD-001-handoff.md",
+    "coordination/tasks/COORD-001.json",
+    "docs/AGENT_COORDINATION.md",
+    "tools/coordination_mail.py"
+  ],
+  "acceptance": [
+    "Demonstrate a subscription-only Codex-to-Claude-to-Codex exchange without Andrew relaying it.",
+    "Make real task, freeze and acknowledgement state visible without replacing owner acknowledgements.",
+    "Verify shared low-credit hold, deduplication and explicit restart in disposable state.",
+    "Dispatch a task to a fresh Claude session, receive its result and close a returned Codex work request.",
+    "Verify the scoped KiCad connection and retain existing engineering claims until their owner hands off or releases them.",
+    "Verify the scheduled Codex run can reach the mailbox and the Slack escalation path.",
+    "Complete coordinator review, freeze/seal and integration under the shared protocol."
+  ],
+  "dependencies": [
+    "Production desktop heartbeat has not demonstrated an unattended end-to-end mailbox-to-Slack run.",
+    "HW-002 owns native files. Validate candidates and close relevant engineering blockers before native changes or layout.",
+    "Real acknowledgements from every active or blocked owner and other live reader for integration."
+  ],
+  "created": "2026-12-17T23:12:01+00:00",
+  "updated": "2026-12-22T22:34:09+00:00",
+  "summary": "Verified automatic Claude assignment and detached Codex pickup. Incumbent explicitly handed HW-001 to HW-002, and Claude is working on the footprint and electrical gates. Desktop heartbeat execution and formal integration remain pending.",
+  "validation": [
+    {
+      "command": "Disposable mailbox, usage and freeze fixture exercised from Python",
+      "result": "PASS: idempotent send, addressed receipts, concurrent threshold, reset persistence, resume, Claude usage input and stale freeze acknowledgement."
+    },
+    {
+      "command": "python -m unittest discover -s tools; python tools/workspace.py check",
+      "result": "PASS: 15 tests, source integrity and repository guardrails. First suite attempt hit a transient Windows permission error replacing a disposable fixture; rerun passed."
+    },
+    {
+      "command": "python tools/coordination_mail.py relay --watch and check --as codex",
+      "result": "PASS: genuine Claude replies using structured output. No hold was triggered in production."
+    },
+    {
+      "command": "Queue CLAIM-001 assignment, collect its work product and consume its returned Codex request",
+      "result": "PASS after fixing a response-format error and resuming the named read-only worker. Audit archived; Codex's completed footprint comparison was returned to the Claude mailbox."
+    },
+    {
+      "command": "Claude Code restricted CLI with project MCP and only kicad_status authorized",
+      "result": "PASS for existing arm-board file/headless access. Live KiCad IPC returned connection refused. No native edits."
+    },
+    {
+      "command": "Two bounded desktop heartbeat observation windows and a detached Codex CLI smoke test",
+      "result": "The desktop test thread did not wake within the windows and the test automation was paused. Detached subscription Codex CLI classified the exact synthetic hold correctly and recorded mailbox receipt. No production hold."
+    },
+    {
+      "command": "workspace.py finish HW-001 with explicit owner authorization; workspace.py claim HW-002 with full project directory",
+      "result": "Verified release and exclusive successor claim. Native project diff remained empty."
+    }
+  ],
+  "handoff": "coordination/tasks/COORD-001-handoff.md",
+  "routing": {
+    "client": "Codex",
+    "actual_model": "gpt-6.2-sol",
+    "recommendation": "everyday engineering model",
+    "reason": "repository-local tooling and validation with supported agent transport",
+    "checked_date": "2026-12-17"
+  },
+  "context": {
+    "head": "04216e06dfbbddaf0f7e9b81ba70d4d68a404f2a",
+    "summary": "Read AGENTS/CLAUDE, memory, collaboration/selection, board, claim and freeze tooling, active hardware/architecture integration records and handoffs, relevant prior Codex workflow thread, Slack history and the two Claude replies."
+  },
+  "retired": {
+    "at": "2026-12-22T22:34:09+00:00",
+    "previous_state": "blocked",
+    "by": "Claude (single builder)",
+    "authority": "Andrew, 2026-12-22: take over prototype generation and KiCad, retire redundant project agents (CLAUDE.md, First run step 3)",
+    "note": "Reservation closed by takeover, not by the recorded owner. Findings and handoff are preserved; open work moved to coordination/TASKS.md."
+  }
+}

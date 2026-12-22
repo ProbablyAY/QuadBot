@@ -1,7 +1,7 @@
 {
   "id": "PARTS-003",
   "owner": "codex-integration-20261214",
-  "state": "active",
+  "state": "cancelled",
   "objective": "Refresh shortlist with current breaker and 3S battery pack options, DC/interrupt ratings, prices, availability, and architecture fit",
   "scopes": [
     "coordination/tasks/PARTS-003.json",
@@ -17,7 +17,7 @@
     "Current manufacturer and seller evidence"
   ],
   "created": "2026-12-15T18:57:25+00:00",
-  "updated": "2026-12-15T19:15:00-06:00",
+  "updated": "2026-12-22T22:34:09+00:00",
   "summary": "Sourced breaker and 3S pack comparison added to shortlist. Blue Sea 7038 is best evidenced breaker candidate but not a routine high-inrush switch; PowerHobby 3S 5200 XT90 remains conditional, with conflicting seller stock and unverified sustained-load claims. No purchase or architecture change.",
   "validation": [
     {
@@ -44,5 +44,12 @@
   "context": {
     "head": "ee8fd06a35ebe583f59972a4bf09df51d5dffdf8",
     "summary": "Resumed on main after INT-006 publication; reread AGENTS, memory, task board, selection guide, collaboration protocol, PARTS-002 and ARCH-001 records/handoffs plus architecture v0.6. PARTS-002 released shortlist path to PARTS-003. Codex MCP smoke-test remains scoped to tmp/mcp-001/smoke-test."
+  },
+  "retired": {
+    "at": "2026-12-22T22:34:09+00:00",
+    "previous_state": "active",
+    "by": "Claude (single builder)",
+    "authority": "Andrew, 2026-12-22: take over prototype generation and KiCad, retire redundant project agents (CLAUDE.md, First run step 3)",
+    "note": "Reservation closed by takeover, not by the recorded owner. Findings and handoff are preserved; open work moved to coordination/TASKS.md."
   }
 }

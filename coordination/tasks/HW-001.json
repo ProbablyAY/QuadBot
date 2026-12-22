@@ -1,7 +1,7 @@
 {
   "id": "HW-001",
   "owner": "claude-arch-20261214",
-  "state": "blocked",
+  "state": "cancelled",
   "objective": "Draft the QuadBot arm board (4 identical) KiCad project in PCB Design/arm-board from ARCH-001 v0.6, PARTS-003 and PWR-REVIEW-001: design inputs first, schematic/layout drafts only; no energizing, flashing, buying or fabrication",
   "scopes": [
     "PCB Design/arm-board",
@@ -19,8 +19,8 @@
     "TBD parts (inductors, bulk caps, brake FET/resistor, connectors)"
   ],
   "created": "2026-12-15T19:15:16+00:00",
-  "updated": "2026-12-15T20:32:58+00:00",
-  "summary": "Schematic draft 0.1 written (root + motor_channel x2, power, servo, comms; project symbols for DRV8245H-Q1 and LM61460-Q1). 6.92 V servo rail, XT90 in, 65 A target, MODE=GND (PH/EN), DRVOFF per-driver GPIO with pull-up, ARM_EN gates driver EN and servo buffer, encoder JST-XH unfrozen with DNP map links. ERC 0 errors. Uncommitted, unreviewed. Andrew 2026-12-15: stay on 3S (2S Zeee withdrawn); draft 0.1 already fits 3S. Servo DS3235 non-PRO (limits unverified). Encoder cable goBILDA 5000-0002-4008, pin-to-signal still unverified (F6). Motor SKU still needed. Motor = goBILDA 5000-0002-4008 (stall 9.2 A @12 V), external 1:84. Encoder pinout per Andrew: 1 VCC red, 2 GND black, 3 A blue, 4 B white; applied to schematic, ERC 0 errors. ITRIP raised to ~7.4 A (RIPROPI 2.0k, 6.7-8.1 A; 8x8.1 A = 65 A) per Andrew. Decisions applied 2026-12-15: TVS unidirectional SMCJ15A; coast on reset accepted; servo enable = ARM_EN AND VSERVO present (Q2+Q3); hub pinout v0.1 accepted, ENABLE 3.3 V. Footprints added from EasyEDA (verification pending).",
+  "updated": "2026-12-17T23:37:09+00:00",
+  "summary": "Handoff-to-HW-002-owner-b649eb00",
   "validation": [
     {
       "command": "python tools/workspace.py check",

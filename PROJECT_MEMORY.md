@@ -1,6 +1,6 @@
 # QuadBot central memory
 
-Updated: 2026-12-15. Maintainer: current coordinator (initially Codex).
+Updated: 2026-12-22. Maintainer: Claude. Where sections disagree, the newest dated section wins.
 
 ## Mission and current request
 
@@ -73,3 +73,10 @@ Authority: Andrew's integration request dated 2026-12-15 and `coordination/tasks
 - Integration task `INTEGRATE-001`, receipt planned as `INT-010`: staged local checkpoint pending final real-owner acknowledgement/seal/commit. No push requested or performed. HW-001 stays blocked for independent electrical review, footprint checks, energy/thermal sizing and TBD parts; integration freeze is not design/fabrication approval.
 
 2026-12-15 publication outcome: INT-010 committed HW-001 draft 0.1 and accepted inputs at `46271ef3fb1ed75b2da1a26ccf35d67c99934149` on main. Nonforce push succeeded; remote refs/heads/main matched the full hash by git ls-remote. Freeze thawed. Source/staged/receipt hooks passed; independent electrical and footprint review still pending. This post-publication bookkeeping awaits the next acknowledged checkpoint.
+
+## 2026-12-22 | Claude is the only builder; ChatGPT reviews milestones
+
+- Andrew's instruction of 2026-12-22 (now the first part of `CLAUDE.md`): Claude owns architecture, parts, schematic, layout, checks, exports and revisions, and is the only KiCad MCP client. ChatGPT reviews one exported bundle per milestone and has no KiCad connection. Andrew carries bundles and findings and authorizes ordering, fabrication and physical testing.
+- This replaces every earlier statement here about a Codex coordinator, task claims, freezes, acknowledgements, model routing and the agent mail relay. Thirteen open task records were closed by the takeover; each has a `retired` note with its previous state.
+- KiCad check on 2026-12-22: KiCad 10.0.6, MCP root `PCB Design/arm-board`, file access works; the live editor connection was not tested because KiCad was closed. The only project KiCad MCP entry is Claude's `.mcp.json`.
+- Next unfinished milestone: architecture and part selection for the arm board, with the hub at interface level. See `coordination/TASKS.md`.

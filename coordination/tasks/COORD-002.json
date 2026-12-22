@@ -1,0 +1,59 @@
+{
+  "id": "COORD-002",
+  "owner": "codex-coord-20261217",
+  "state": "cancelled",
+  "objective": "Repair unattended desktop mailbox and credit checks, validate exact pickup-to-Slack chain, and document the desktop lifecycle",
+  "scopes": [
+    "coordination/tasks/COORD-002-handoff.md",
+    "coordination/tasks/COORD-002.json",
+    "tools/coordination_heartbeat.py"
+  ],
+  "acceptance": [
+    "Restore a desktop worker for unattended monitoring without adding credentials or paid usage.",
+    "Prove a fresh synthetic Codex pickup drives one Slack post and actual readback in one detached execution.",
+    "Preserve shared credit halt and restart requirements, and keep routine updates in the mailbox."
+  ],
+  "dependencies": [
+    "Existing Codex subscription, Claude subscription and Slack authorization on this Windows host.",
+    "Native app routine request wake remains unverified. Repository integration requires a real approved roster/freeze."
+  ],
+  "created": "2026-12-17T23:50:48+00:00",
+  "updated": "2026-12-22T22:34:09+00:00",
+  "summary": "Unattended desktop-worker pickup-to-Slack passed and production worker is live. Repository integration and native app routine wake remain pending.",
+  "validation": [
+    {
+      "command": "python -m unittest discover -s tools; python tools/workspace.py check",
+      "result": "15 tests and workspace integrity passed."
+    },
+    {
+      "command": "Detached coordination_heartbeat.py --smoke and independent Slack thread readback",
+      "result": "Exact Codex pickup and same synthetic hold marker verified in Slack; no real hold or mentions."
+    },
+    {
+      "command": "Disposable SQLite duplicate alert tests",
+      "result": "No duplicate send after success or ambiguous Slack failure."
+    }
+  ],
+  "handoff": "coordination/tasks/COORD-002-handoff.md",
+  "evidence": [
+    "tmp/coord-heartbeat-chain-v2.out.log",
+    "tmp/coord-heartbeat-live-v2.out.log",
+    "https://quadbot.slack.com/archives/C0CTKRA88H3/p1797551665711699"
+  ],
+  "routing": {
+    "client": "Codex",
+    "actual_model": "gpt-6.2-sol",
+    "recommendation": "everyday engineering model"
+  },
+  "context": {
+    "head": "04216e06dfbbddaf0f7e9b81ba70d4d68a404f2a",
+    "summary": "Refreshed rules, claims, coordination, arm-board and footprint handoffs. Verified new desktop process and separate native check-in."
+  },
+  "retired": {
+    "at": "2026-12-22T22:34:09+00:00",
+    "previous_state": "blocked",
+    "by": "Claude (single builder)",
+    "authority": "Andrew, 2026-12-22: take over prototype generation and KiCad, retire redundant project agents (CLAUDE.md, First run step 3)",
+    "note": "Reservation closed by takeover, not by the recorded owner. Findings and handoff are preserved; open work moved to coordination/TASKS.md."
+  }
+}

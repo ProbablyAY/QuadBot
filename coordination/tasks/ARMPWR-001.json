@@ -1,0 +1,32 @@
+{
+  "id": "ARMPWR-001",
+  "owner": "claude-relay-202de351-93f3-40cc-a1e0-093f4f5a0ab7",
+  "state": "cancelled",
+  "objective": "Resolve the documentable HW-001 electrical blockers and prepare a bounded brake, current budget, servo and stop-chain review with explicit missing inputs.",
+  "scopes": [
+    "coordination/tasks/ARMPWR-001-handoff.md",
+    "coordination/tasks/ARMPWR-001.json"
+  ],
+  "acceptance": [
+    "Use HW-001 source sheets, its handoff and power review. Read TI source PDF files at tmp/hw001-review-b56ee305/drv8245.pdf and lm61460.pdf as needed. Do not invent missing component characteristics.",
+    "Check brake comparator thresholds with tolerances and clearly distinguish dissipation estimates from actual regeneration energy. Identify evidence needed for R42/Q1 transient, pack absorption, TVS-capacitor margin and continuous loads.",
+    "Trace motor ITRIP tolerance and total/bus current assumptions, independent disable/watchdog/re-arm, and servo supply/enable limits. Give the smallest prerequisite questions and sequence of verifications. Do not treat review as a safe-to-build release."
+  ],
+  "dependencies": [],
+  "created": "2026-12-17T23:35:05+00:00",
+  "updated": "2026-12-22T22:34:09+00:00",
+  "summary": "",
+  "validation": [],
+  "handoff": "coordination/tasks/ARMPWR-001-handoff.md",
+  "context": {
+    "head": "04216e06dfbbddaf0f7e9b81ba70d4d68a404f2a",
+    "summary": "Separate pre-layout review rooted in HW-001. Existing native ownership preserved."
+  },
+  "retired": {
+    "at": "2026-12-22T22:34:09+00:00",
+    "previous_state": "active",
+    "by": "Claude (single builder)",
+    "authority": "Andrew, 2026-12-22: take over prototype generation and KiCad, retire redundant project agents (CLAUDE.md, First run step 3)",
+    "note": "Reservation closed by takeover, not by the recorded owner. Findings and handoff are preserved; open work moved to coordination/TASKS.md."
+  }
+}

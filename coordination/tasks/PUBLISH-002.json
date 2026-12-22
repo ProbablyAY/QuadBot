@@ -1,7 +1,7 @@
 {
   "id": "PUBLISH-002",
   "owner": "codex-integration-20261214",
-  "state": "blocked",
+  "state": "cancelled",
   "objective": "Merge acknowledged codex/kicad-mcp-setup checkpoint into main, push without force, and verify remote main hash",
   "scopes": [
     "coordination/tasks/PUBLISH-002-handoff.md",
@@ -18,7 +18,7 @@
     "Remote main must remain an ancestor; no force push or automatic divergent merge"
   ],
   "created": "2026-12-15T03:55:08+00:00",
-  "updated": "2026-12-15T03:56:28+00:00",
+  "updated": "2026-12-22T22:34:09+00:00",
   "summary": "Main fast-forward planned; awaiting fresh INT-006 acknowledgements before checkpoint commit, branch switch and push",
   "validation": [
     {
@@ -44,5 +44,12 @@
     "initial_main": "62d0bba4d57e05caf1b88632c9f7c54ea924dc96",
     "initial_source": "dfc3bf81c6dbe585d71b8267254bd1f26f3447f0",
     "pushed": false
+  },
+  "retired": {
+    "at": "2026-12-22T22:34:09+00:00",
+    "previous_state": "blocked",
+    "by": "Claude (single builder)",
+    "authority": "Andrew, 2026-12-22: take over prototype generation and KiCad, retire redundant project agents (CLAUDE.md, First run step 3)",
+    "note": "Reservation closed by takeover, not by the recorded owner. Findings and handoff are preserved; open work moved to coordination/TASKS.md."
   }
 }

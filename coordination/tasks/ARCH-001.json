@@ -1,7 +1,7 @@
 {
   "id": "ARCH-001",
   "owner": "claude-arch-20261214",
-  "state": "active",
+  "state": "cancelled",
   "objective": "Propose Pi 5 controller/power/protection architecture (hub + 4 arm boards) with Andrew and hand off component research to ChatGPT",
   "scopes": [
     "coordination/tasks/ARCH-001-handoff.md",
@@ -20,7 +20,7 @@
     "battery selection (deferred)"
   ],
   "created": "2026-12-15T02:20:57+00:00",
-  "updated": "2026-12-15T19:35:10+00:00",
+  "updated": "2026-12-22T22:34:09+00:00",
   "summary": "v0.6 DRV8245 brake wording corrected per DRV-001 (both outputs high, high-side recirculation; brake heat in motor and high-side FETs). Encoder pinout, MODE strap, DRVOFF wiring, energy/thermal review open.",
   "validation": [
     {
@@ -67,5 +67,12 @@
         "on-board charging with full indication requested"
       ]
     }
-  ]
+  ],
+  "retired": {
+    "at": "2026-12-22T22:34:09+00:00",
+    "previous_state": "active",
+    "by": "Claude (single builder)",
+    "authority": "Andrew, 2026-12-22: take over prototype generation and KiCad, retire redundant project agents (CLAUDE.md, First run step 3)",
+    "note": "Reservation closed by takeover, not by the recorded owner. Findings and handoff are preserved; open work moved to coordination/TASKS.md."
+  }
 }

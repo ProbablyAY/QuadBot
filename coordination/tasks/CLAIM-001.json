@@ -1,0 +1,33 @@
+{
+  "id": "CLAIM-001",
+  "owner": "claude-relay-9754213e-cc97-4a0e-a287-4f1e4fb9e2a3",
+  "state": "cancelled",
+  "objective": "Audit the existing Claude QuadBot reservations against their handoffs, classify completion versus remaining review or integration, and request one concrete Codex follow-up.",
+  "scopes": [
+    "coordination/tasks/CLAIM-001-handoff.md",
+    "coordination/tasks/CLAIM-001.json"
+  ],
+  "acceptance": [
+    "For ARCH-001, HW-001, MCP-003 and PWR-001, cite task/handoff evidence and record what is completed, what needs integration, and what is actually blocked.",
+    "Identify the next coordinator action for each reservation without releasing another owner's claim.",
+    "Use repository evidence only for this first pass. Request one concrete, bounded Codex follow-up in the returned message."
+  ],
+  "dependencies": [],
+  "created": "2026-12-17T23:24:28+00:00",
+  "updated": "2026-12-22T22:34:09+00:00",
+  "summary": "",
+  "validation": [],
+  "handoff": "coordination/tasks/CLAIM-001-handoff.md",
+  "context": {
+    "head": "04216e06dfbbddaf0f7e9b81ba70d4d68a404f2a",
+    "summary": "New read-only audit, parallel-safe with the HW-001 pre-layout review."
+  },
+  "relay_resume": true,
+  "retired": {
+    "at": "2026-12-22T22:34:09+00:00",
+    "previous_state": "active",
+    "by": "Claude (single builder)",
+    "authority": "Andrew, 2026-12-22: take over prototype generation and KiCad, retire redundant project agents (CLAUDE.md, First run step 3)",
+    "note": "Reservation closed by takeover, not by the recorded owner. Findings and handoff are preserved; open work moved to coordination/TASKS.md."
+  }
+}

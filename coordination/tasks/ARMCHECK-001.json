@@ -1,0 +1,36 @@
+{
+  "id": "ARMCHECK-001",
+  "owner": "claude-relay-a7ec405c-e447-44d9-a94c-c8071800f49e",
+  "state": "cancelled",
+  "objective": "Close package-drafting questions that do not need battery or V5 inputs, using isolated KiCad footprint artwork and manufacturer drawings.",
+  "scopes": [
+    "coordination/tasks/ARMCHECK-001-handoff.md",
+    "coordination/tasks/ARMCHECK-001.json"
+  ],
+  "acceptance": [
+    "Review the actual RXZ and RJR candidate geometry against the TI drawing copies and the prior footprint handoff.",
+    "For RXZ mask-defined lands, propose or produce disposable copper extension variants with the opening geometry fixed. Document clearance and thermal assumptions without selecting fabrication rules.",
+    "For RJR, check the notch and stencil geometry, outline/orientation and any render-versus-geometry discrepancy. Deliver explicit unresolved items.",
+    "Do not modify or release the real arm-board project, enter design layout, or wait for battery/V5 specs."
+  ],
+  "dependencies": [],
+  "created": "2026-12-17T23:50:17+00:00",
+  "updated": "2026-12-22T22:34:09+00:00",
+  "summary": "",
+  "validation": [],
+  "handoff": "coordination/tasks/ARMCHECK-001-handoff.md",
+  "local_artifacts": [
+    "tmp/armcheck-20261217"
+  ],
+  "context": {
+    "head": "04216e06dfbbddaf0f7e9b81ba70d4d68a404f2a",
+    "summary": "Follow-on, disjoint from HW-002; the reviewed original and candidates stay intact."
+  },
+  "retired": {
+    "at": "2026-12-22T22:34:09+00:00",
+    "previous_state": "active",
+    "by": "Claude (single builder)",
+    "authority": "Andrew, 2026-12-22: take over prototype generation and KiCad, retire redundant project agents (CLAUDE.md, First run step 3)",
+    "note": "Reservation closed by takeover, not by the recorded owner. Findings and handoff are preserved; open work moved to coordination/TASKS.md."
+  }
+}

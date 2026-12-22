@@ -1,0 +1,35 @@
+{
+  "id": "ARMFIX-001",
+  "owner": "claude-relay-1b21fe6f-8587-4824-8fea-dba3a8d5fd76",
+  "state": "cancelled",
+  "objective": "Draft corrections for the two HW-001 package footprints on disposable copies using the exact manufacturer drawings and a reviewable pad mapping.",
+  "scopes": [
+    "coordination/tasks/ARMFIX-001-handoff.md",
+    "coordination/tasks/ARMFIX-001.json"
+  ],
+  "acceptance": [
+    "Use TI DRV8245-Q1 Rev E pages 80-81 (RXZ0016A hardware variant) and LM61460-Q1 Rev F pages 56-57 (RJR0014A). Document pad numbering and actual pin-1 orientation.",
+    "On isolated copies only, produce reviewable KiCad draft candidates if the source drawing supports each dimension, including copper, mask and paste distinctions; otherwise report exact ambiguities and preserve the original.",
+    "Record which files changed, page references, physical assumptions and required footprint verification. No board placement, routing, native project edits, fabrication or approval."
+  ],
+  "dependencies": [],
+  "created": "2026-12-17T23:35:05+00:00",
+  "updated": "2026-12-22T22:34:09+00:00",
+  "summary": "",
+  "validation": [],
+  "handoff": "coordination/tasks/ARMFIX-001-handoff.md",
+  "context": {
+    "head": "04216e06dfbbddaf0f7e9b81ba70d4d68a404f2a",
+    "summary": "Separate pre-layout review rooted in HW-001. Existing native ownership preserved."
+  },
+  "local_artifacts": [
+    "tmp/armfix-20261217"
+  ],
+  "retired": {
+    "at": "2026-12-22T22:34:09+00:00",
+    "previous_state": "active",
+    "by": "Claude (single builder)",
+    "authority": "Andrew, 2026-12-22: take over prototype generation and KiCad, retire redundant project agents (CLAUDE.md, First run step 3)",
+    "note": "Reservation closed by takeover, not by the recorded owner. Findings and handoff are preserved; open work moved to coordination/TASKS.md."
+  }
+}
