@@ -1,13 +1,10 @@
-"""Focused checks for collaboration guardrails; fixtures stay under QuadBot/tmp."""
-import contextlib
+"""Focused checks for the pre-commit checks; fixtures stay under QuadBot/tmp."""
 import importlib.util
-import io
 import json
 from pathlib import Path
 import subprocess
 import tempfile
 import unittest
-from argparse import Namespace
 
 spec = importlib.util.spec_from_file_location('workspace', Path(__file__).with_name('workspace.py'))
 w = importlib.util.module_from_spec(spec)
@@ -34,46 +31,10 @@ class GuardrailTests(unittest.TestCase):
         w.ROOT, w.TASKS = self.original
         # Git fixture files may be read-only on Windows; retain for inspection.
 
-    def claim(self, task, owner, path):
-        with contextlib.redirect_stdout(io.StringIO()):
-            w.claim(Namespace(id=task, owner=owner, scope=[path], objective='test'))
-
-    def test_case_insensitive_parent_scope_collision(self):
-        self.claim('TEST-001', 'a', 'PCB Design/project')
-        with self.assertRaisesRegex(ValueError, 'overlaps'):
-            self.claim('TEST-002', 'b', 'pcb design/PROJECT/board.kicad_pcb')
-        self.claim('TEST-003', 'b', 'docs/independent.md')
-
     def test_escape_and_globs_rejected(self):
         for path in ['../outside', 'C:/outside', '/outside', 'docs/*', '.git/config']:
             with self.subTest(path=path), self.assertRaises(ValueError):
                 w.scope(path)
-
-    def test_owner_and_blocked_claim(self):
-        self.claim('TEST-001', 'a', 'docs/design.md')
-        with self.assertRaisesRegex(ValueError, 'recorded owner'):
-            w.finish(Namespace(id='TEST-001', owner='b', state='done', summary='no'))
-        with contextlib.redirect_stdout(io.StringIO()):
-            w.finish(Namespace(id='TEST-001', owner='a', state='blocked', summary='waiting'))
-        with self.assertRaisesRegex(ValueError, 'overlaps'):
-            self.claim('TEST-002', 'b', 'docs/design.md')
-        with self.assertRaisesRegex(ValueError, 'Done requires'):
-            w.finish(Namespace(id='TEST-001', owner='a', state='done', summary='premature'))
-        path = w.task_path('TEST-001')
-        task = json.loads(path.read_text())
-        handoff = 'coordination/tasks/TEST-001-handoff.md'
-        (w.ROOT / handoff).write_text('Reviewed fixture handoff\n')
-        task.update(acceptance=['met'], validation=['passed'], handoff=handoff,
-                    integration={'reviewed_by': 'fixture-coordinator', 'reference': 'fixture integration'})
-        w.save(path, task)
-        with contextlib.redirect_stdout(io.StringIO()):
-            w.finish(Namespace(id='TEST-001', owner='a', state='done', summary='reviewed'))
-        self.claim('TEST-002', 'b', 'docs/design.md')
-
-    def test_gate_refuses_concurrent_claim(self):
-        with w.gate():
-            with self.assertRaisesRegex(ValueError, 'busy/stale'):
-                self.claim('TEST-001', 'a', 'docs/design.md')
 
     def test_staged_snapshot_and_source_integrity(self):
         subprocess.run(['git', '-C', str(w.ROOT), 'add', 'docs/SOURCE_MANIFEST.json',

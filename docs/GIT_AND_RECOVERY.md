@@ -4,7 +4,7 @@
 
 Git identity uses the existing configured owner identity; no global settings are changed. Local hooks and fast-forward-only pulls are configured for this checkout. Each fresh clone must enable `.githooks` using README instructions. Hooks can be bypassed and do not protect the server; configure remote protections separately.
 
-At the initial commit the coordinator may commit to `main`. Later implementation uses task branches (`codex/<ID>-<description>` when created by Codex). Follow the full freeze/acknowledge/seal/refresh procedure in `COLLABORATION.md` for every commit, including bookkeeping commits. Account for every dirty path and task owner. Stage explicit paths, inspect `git diff --cached --stat` and `git diff --cached`, run `python tools/workspace.py check --staged`, seal and stage the integration receipt, then commit with a descriptive message containing task ID. Do not include another worker's unfinished task. Publish task branches for review; integrate into main through a PR when a host is available. Do not self-approve electrical/fabrication changes as independently reviewed.
+Claude works on a task branch and stages explicit paths. Inspect `git diff --cached --stat` and `git diff --cached`; the pre-commit hook then runs `python tools/workspace.py check --staged`. Push the task branch. Andrew approves merges to `main`. An electrical or fabrication change checked only by its author is not independently reviewed.
 
 ## First remote push
 
@@ -21,11 +21,11 @@ Once hosted, configure main to require PR review and passing checks, prevent for
 
 ## Incident response
 
-1. Stop writers and capture `git status`, affected paths, active task IDs and recent commits. Do not clean/reset/stash unknown changes.
+1. Stop writers and capture `git status`, affected paths and recent commits. Do not clean/reset/stash unknown changes.
 2. Preserve a copy of affected uncommitted files inside ignored `tmp/recovery/<timestamp>/`, including binary files and untracked work. A patch alone does not preserve untracked/binary contents. Use explicit verified paths; do not blindly copy credentials.
 3. Compare working tree, index and known good commits. `git log`/`git reflog` help locate commits but do not back up uncommitted edits.
 4. For a bad published commit, propose `git revert <commit>` and review its diff; avoid history rewriting. For overwritten local files, recover to a separate path for inspection before replacing anything. Destructive restoration requires the user's authorization.
-5. Check original PDF hashes with `python tools/workspace.py check`, rerun affected checks and record the cause/remedy in the task handoff. Treat a committed credential as compromised: owner revokes it; deleting it in a later commit alone is insufficient.
+5. Check original PDF hashes with `python tools/workspace.py check`, rerun affected checks and record the cause and remedy in `PROJECT_MEMORY.md`. Treat a committed credential as compromised: owner revokes it; deleting it in a later commit alone is insufficient.
 
 ## Native design releases
 

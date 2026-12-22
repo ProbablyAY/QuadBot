@@ -1,3 +1,2 @@
 #!/bin/sh
-python tools/workspace.py check --staged || exit $?
-exec python tools/integration.py verify
+exec python tools/workspace.py check --staged
