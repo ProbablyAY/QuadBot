@@ -14,7 +14,7 @@ Andrew is designing mechanical version 5 for lower weight and better packaging. 
 - **At workspace intake:** only two reference PDFs and an empty `PCB Design/` directory. No firmware, native CAD, schematics, PCB, BOM, part numbers or measured electrical budgets were supplied.
 - Current motor, battery and connector decisions are recorded in the 2026-12-15 section below. Servo electrical limits, exact pack specification, measured loads and encoder output type remain unverified. Historical ratings do not establish current hardware limits.
 
-## Collaboration and decisions
+## Collaboration and decisions (historical, replaced by the 2026-12-22 section)
 
 - Protocol: `AGENTS.md`; entry point for Claude: `CLAUDE.md`; practical workflow: `docs/COLLABORATION.md`.
 - Task authority: `coordination/TASKS.md` + individual JSON records. Same-checkout claims are enforced by the local coordination tool; remote clones need coordinator serialization. Claims do not prevent arbitrary manual writes.

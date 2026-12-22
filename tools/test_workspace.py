@@ -1,5 +1,7 @@
 """Focused checks for the pre-commit checks; fixtures stay under QuadBot/tmp."""
+import contextlib
 import importlib.util
+import io
 import json
 from pathlib import Path
 import subprocess
