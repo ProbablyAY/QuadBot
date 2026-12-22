@@ -80,7 +80,7 @@ There has been no earlier ChatGPT milestone review. Changes since schematic draf
 
 | Check | Result |
 | --- | --- |
-| KiCad 10.0.6 electrical rules check on draft 0.2 | 0 errors, 16 warnings. Three checks are off by KiCad default, listed at the end of the report: four-way junctions, SPICE models and footprint filters |
+| KiCad 10.0.6 electrical rules check on draft 0.2 | 0 errors, 16 warnings. Four checks are switched off in the project and listed at the end of the report: single-use global labels, four-way junctions, SPICE models and footprint filters |
 | Netlist compared with draft 0.1 | Only C55 and C56 were added; no other net changed |
 | Every fitted part has a part number | Yes. C14, C21 and C43 are deliberately not fitted |
 | Budget script rerun from the exported netlist | Done |
