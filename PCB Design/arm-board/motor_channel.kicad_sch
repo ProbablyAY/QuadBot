@@ -3720,6 +3720,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "SN74LVC1G08DBVR"
+			(at 49.53 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 49.53 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7666"
+			(at 49.53 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -3950,6 +3977,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 153.67 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 153.67 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14675"
+			(at 153.67 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -4106,6 +4160,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 40.64 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 40.64 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 40.64 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14675"
 			(at 40.64 110.49 0)
 			(effects
 				(font
@@ -4278,6 +4359,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 128.27 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 128.27 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -4434,6 +4533,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 58.42 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-0747KL"
+			(at 58.42 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
 			(at 58.42 158.75 0)
 			(effects
 				(font
@@ -4606,6 +4723,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603JR-070RL"
+			(at 87.63 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 87.63 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -4770,6 +4905,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 116.84 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 116.84 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14675"
+			(at 116.84 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -4926,6 +5088,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 140.97 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-072KL"
+			(at 140.97 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
 			(at 140.97 127 0)
 			(effects
 				(font
@@ -5273,6 +5453,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-071KL"
+			(at 204.47 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 204.47 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -5363,6 +5561,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 238.76 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL10B102KB8NNNC"
+			(at 238.76 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 238.76 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1588"
 			(at 238.76 130.81 0)
 			(effects
 				(font
@@ -5538,6 +5763,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 231.14 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "BAT54S,215"
+			(at 231.14 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Nexperia"
+			(at 231.14 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C47546"
 			(at 231.14 54.61 0)
 			(effects
 				(font
@@ -5776,6 +6028,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 191.77 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 191.77 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -5943,6 +6213,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 102.87 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 102.87 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 102.87 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 102.87 203.2 0)
 			(effects
 				(font
@@ -6126,6 +6423,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "CC1210KKX7R8BB106"
+			(at 73.66 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 73.66 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C700527"
+			(at 73.66 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -6266,7 +6590,7 @@
 				)
 			)
 		)
-		(property "Value" "Motor out (>=10 A part TBD)"
+		(property "Value" "Motor out (17.5 A IEC / 10 A CSA)"
 			(at 162.56 180.34 0)
 			(effects
 				(font
@@ -6293,6 +6617,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 162.56 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "1715721"
+			(at 162.56 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Phoenix Contact"
 			(at 162.56 172.72 0)
 			(effects
 				(font
@@ -6446,6 +6788,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 281.94 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "B4B-XH-A(LF)(SN)"
+			(at 281.94 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 281.94 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C144395"
 			(at 281.94 54.61 0)
 			(effects
 				(font
@@ -6621,6 +6990,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 264.16 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TPD4E05U06DQAR"
+			(at 264.16 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 264.16 184.15 0)
 			(effects
 				(font
@@ -6859,6 +7246,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603JR-070RL"
+			(at 172.72 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 172.72 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -7034,6 +7439,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603JR-070RL"
+			(at 203.2 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 203.2 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -7135,6 +7558,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 308.61 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603JR-070RL"
+			(at 308.61 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
 			(at 308.61 85.09 0)
 			(effects
 				(font
@@ -7252,6 +7693,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603JR-070RL"
+			(at 270.51 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 270.51 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -7342,6 +7801,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 137.16 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603JR-070RL"
+			(at 137.16 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
 			(at 137.16 215.9 0)
 			(effects
 				(font
@@ -7514,6 +7991,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "CC0603KRX5R6BB105"
+			(at 233.68 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 233.68 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C106214"
+			(at 233.68 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -7678,6 +8182,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 340.36 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 340.36 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -7834,6 +8356,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 327.66 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 327.66 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
 			(at 327.66 218.44 0)
 			(effects
 				(font
@@ -8017,6 +8557,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-07100RL"
+			(at 273.05 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 273.05 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -8126,6 +8684,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-07100RL"
+			(at 44.45 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 44.45 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/01c71188-0dfd-483f-8f3b-45cbf7b0bb38"
@@ -8216,6 +8792,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 356.87 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL10B102KB8NNNC"
+			(at 356.87 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 356.87 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1588"
 			(at 356.87 209.55 0)
 			(effects
 				(font
@@ -8380,6 +8983,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 73.66 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL10B102KB8NNNC"
+			(at 73.66 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 73.66 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1588"
 			(at 73.66 251.46 0)
 			(effects
 				(font

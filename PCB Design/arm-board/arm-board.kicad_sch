@@ -6,7 +6,7 @@
 	(paper "A2")
 	(title_block
 		(title "QuadBot arm board (x4 identical)")
-		(rev "0.1-DRAFT")
+		(rev "0.2-DRAFT")
 		(company "QuadBot")
 	)
 	(lib_symbols
@@ -4738,6 +4738,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RP2040"
+			(at 199.39 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Raspberry Pi"
+			(at 199.39 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2040"
+			(at 199.39 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c"
@@ -5822,6 +5849,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "W25Q16JVSSIQ"
+			(at 120.65 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Winbond"
+			(at 120.65 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C131025"
+			(at 120.65 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c"
@@ -6021,6 +6075,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 396.24 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 396.24 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 396.24 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 396.24 60.96 0)
 			(effects
 				(font
@@ -6236,6 +6317,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 424.18 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 424.18 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 424.18 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c"
@@ -6435,6 +6543,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 452.12 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 452.12 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 452.12 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 452.12 43.18 0)
 			(effects
 				(font
@@ -6650,6 +6785,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 480.06 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 480.06 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 480.06 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c"
@@ -6849,6 +7011,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 509.27 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 509.27 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 509.27 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 509.27 34.29 0)
 			(effects
 				(font
@@ -7064,6 +7253,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 538.48 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 538.48 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 538.48 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c"
@@ -7263,6 +7479,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 59.69 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05A105KQ5NNNC"
+			(at 59.69 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 59.69 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C107372"
 			(at 59.69 250.19 0)
 			(effects
 				(font
@@ -7478,6 +7721,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "CL05A105KQ5NNNC"
+			(at 80.01 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 80.01 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C107372"
+			(at 80.01 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c"
@@ -7677,6 +7947,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 100.33 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 100.33 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 100.33 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 100.33 250.19 0)
 			(effects
 				(font
@@ -7892,6 +8189,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 119.38 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 119.38 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 119.38 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c"
@@ -8091,6 +8415,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 139.7 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05B104KO5NNNC"
+			(at 139.7 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 139.7 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C1525"
 			(at 139.7 250.19 0)
 			(effects
 				(font
@@ -8350,6 +8701,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "ABM8-272-T3"
+			(at 59.69 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Abracon"
+			(at 59.69 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c"
@@ -8579,6 +8948,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0402FR-071KL"
+			(at 80.01 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 80.01 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c"
@@ -8665,6 +9052,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 100.33 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL05C150JB5NNNC"
+			(at 100.33 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 100.33 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C86285"
 			(at 100.33 279.4 0)
 			(effects
 				(font
@@ -8829,6 +9243,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "CL05C150JB5NNNC"
+			(at 119.38 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 119.38 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C86285"
+			(at 119.38 279.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c"
@@ -8977,6 +9418,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 59.69 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "PTS810SJG250SMTRLFS"
+			(at 59.69 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 59.69 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C221895"
 			(at 59.69 309.88 0)
 			(effects
 				(font
@@ -9152,6 +9620,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0402FR-071KL"
+			(at 80.01 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 80.01 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c"
@@ -9238,6 +9724,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 100.33 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0402FR-0710KL"
+			(at 100.33 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
 			(at 100.33 309.88 0)
 			(effects
 				(font
@@ -9394,6 +9898,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 119.38 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "PTS810SJG250SMTRLFS"
+			(at 119.38 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "C&K"
+			(at 119.38 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C221895"
 			(at 119.38 309.88 0)
 			(effects
 				(font
@@ -9580,6 +10111,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "SM03B-SRSS-TB(LF)(SN)"
+			(at 149.86 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "JST"
+			(at 149.86 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C160403"
+			(at 149.86 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c"
@@ -9728,6 +10286,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 180.34 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "19-217/G7C-AN1P2/6T"
+			(at 180.34 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Everlight"
+			(at 180.34 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2986030"
 			(at 180.34 309.88 0)
 			(effects
 				(font
@@ -9903,6 +10488,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0402FR-071KL"
+			(at 199.39 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 199.39 309.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c"
@@ -9940,7 +10543,7 @@
 		(at 173.99 137.16)
 		(uuid "4898eb1b-edf8-486a-9a21-c04cde61acdb")
 	)
-	(text "QuadBot arm board (x4 identical) - DRAFT 0.1 - HW-001 - NOT REVIEWED - NOT FOR FABRICATION.\nNo energizing, flashing or purchasing is authorized by this drawing.\nRP2040 GPIO: 0/1 UART TX/RX | 2/3 M1 PWM/PH | 4/5 M2 PWM/PH | 6/7 M1/M2 nSLEEP | 8/9 M1/M2 DRVOFF | 10/11 nFAULT\n12/13 ENC1 A/B | 14/15 ENC2 A/B | 16 SERVO_PWM | 17 ARM_EN sense | 18 SERVO_PG | 22 SPARE | 25 LED\nADC0/1 M1/M2 IPROPI | ADC2 VSERVO_SENSE | ADC3 VMOT_SENSE | GPIO19-21,23,24 and USB unused (SWD only).\nSafety: ARM_EN (hub hardware enable) gates both driver EN inputs and the servo PWM buffer; the MCU alone cannot enable actuators."
+	(text "QuadBot arm board (x4 identical) - DRAFT 0.2 - HW-001 - NOT REVIEWED - NOT FOR FABRICATION.\nNo energizing, flashing or purchasing is authorized by this drawing.\nRP2040 GPIO: 0/1 UART TX/RX | 2/3 M1 PWM/PH | 4/5 M2 PWM/PH | 6/7 M1/M2 nSLEEP | 8/9 M1/M2 DRVOFF | 10/11 nFAULT\n12/13 ENC1 A/B | 14/15 ENC2 A/B | 16 SERVO_PWM | 17 ARM_EN sense | 18 SERVO_PG | 22 SPARE | 25 LED\nADC0/1 M1/M2 IPROPI | ADC2 VSERVO_SENSE | ADC3 VMOT_SENSE | GPIO19-21,23,24 and USB unused (SWD only).\nSafety: ARM_EN (hub hardware enable) gates both driver EN inputs and the servo PWM buffer; the MCU alone cannot enable actuators."
 		(exclude_from_sim no)
 		(at 250 330 0)
 		(effects

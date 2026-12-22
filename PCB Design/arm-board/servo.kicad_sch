@@ -2051,6 +2051,185 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286)
+						(xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794)
+						(xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(wire
 		(pts
@@ -2388,7 +2567,7 @@
 				)
 			)
 		)
-		(property "Value" "LM61460AASQRJRRQ1"
+		(property "Value" "LM61460AFSQRJRRQ1"
 			(at 100.33 105.41 0)
 			(effects
 				(font
@@ -2423,7 +2602,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C1855832"
+		(property "LCSC" "C2876600"
 			(at 100.33 90.17 0)
 			(effects
 				(font
@@ -2433,6 +2612,24 @@
 			)
 		)
 		(property "FootprintSource" "EasyEDA/JLCEDA library via LCSC C1855832; verify against TI RJR land pattern"
+			(at 100.33 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "LM61460AFSQRJRRQ1"
+			(at 100.33 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
 			(at 100.33 90.17 0)
 			(effects
 				(font
@@ -2743,6 +2940,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 43.18 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 43.18 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14675"
+			(at 43.18 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -2829,6 +3053,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 40.64 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-0717K4L"
+			(at 40.64 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
 			(at 40.64 140.97 0)
 			(effects
 				(font
@@ -2993,6 +3235,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-0733K2L"
+			(at 69.85 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 69.85 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C185338"
+			(at 69.85 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -3141,6 +3410,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 100.33 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "C0603C105K4PACTU"
+			(at 100.33 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 100.33 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2181804"
 			(at 100.33 142.24 0)
 			(effects
 				(font
@@ -3316,6 +3612,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "C0603C105K4PACTU"
+			(at 162.56 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "KEMET"
+			(at 162.56 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2181804"
+			(at 162.56 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -3483,6 +3806,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 134.62 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 134.62 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 134.62 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -3588,6 +3938,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603JR-070RL"
+			(at 191.77 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 191.77 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -3669,7 +4037,7 @@
 				)
 			)
 		)
-		(property "Value" "6.8uH Isat>=11.5A (TBD part)"
+		(property "Value" "6.8uH 18A sat"
 			(at 214.63 95.25 0)
 			(effects
 				(font
@@ -3677,7 +4045,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Bourns_SRP1245A"
 			(at 214.63 86.36 0)
 			(effects
 				(font
@@ -3696,6 +4064,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 214.63 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "SRP1265A-6R8M"
+			(at 214.63 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Bourns"
 			(at 214.63 86.36 0)
 			(effects
 				(font
@@ -3820,6 +4206,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RT0603DRE07100KL"
+			(at 148.59 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 148.59 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C327122"
+			(at 148.59 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -3906,6 +4319,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 252.73 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RT0603DRE0716K9L"
+			(at 252.73 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
 			(at 252.73 57.15 0)
 			(effects
 				(font
@@ -4162,7 +4593,7 @@
 				)
 			)
 		)
-		(property "Value" "47uF 16V X7R"
+		(property "Value" "22uF 25V X7R"
 			(at 243.84 111.76 0)
 			(effects
 				(font
@@ -4189,6 +4620,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 243.84 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC1210KKX7R8BB226"
+			(at 243.84 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 243.84 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C5341638"
 			(at 243.84 102.87 0)
 			(effects
 				(font
@@ -4329,7 +4787,7 @@
 				)
 			)
 		)
-		(property "Value" "47uF 16V X7R"
+		(property "Value" "22uF 25V X7R"
 			(at 275.59 111.76 0)
 			(effects
 				(font
@@ -4356,6 +4814,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 275.59 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC1210KKX7R8BB226"
+			(at 275.59 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 275.59 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C5341638"
 			(at 275.59 102.87 0)
 			(effects
 				(font
@@ -4496,7 +4981,7 @@
 				)
 			)
 		)
-		(property "Value" "47uF 16V X7R"
+		(property "Value" "22uF 25V X7R"
 			(at 304.8 111.76 0)
 			(effects
 				(font
@@ -4523,6 +5008,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 304.8 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC1210KKX7R8BB226"
+			(at 304.8 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 304.8 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C5341638"
 			(at 304.8 102.87 0)
 			(effects
 				(font
@@ -4698,6 +5210,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "CC1210KKX7R8BB106"
+			(at 41.91 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 41.91 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C700527"
+			(at 41.91 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -4857,6 +5396,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 73.66 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC1210KKX7R8BB106"
+			(at 73.66 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 73.66 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C700527"
 			(at 73.66 185.42 0)
 			(effects
 				(font
@@ -5032,6 +5598,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 104.14 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 104.14 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 104.14 194.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -5191,6 +5784,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 292.1 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 292.1 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 292.1 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14675"
 			(at 292.1 50.8 0)
 			(effects
 				(font
@@ -5515,6 +6135,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "SN74AHCT1G125DBVR"
+			(at 276.86 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 276.86 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7484"
+			(at 276.86 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -5714,6 +6361,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 318.77 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 318.77 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 318.77 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 318.77 41.91 0)
 			(effects
 				(font
@@ -5940,6 +6614,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 360.68 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 360.68 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -6118,6 +6810,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 349.25 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 349.25 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -6204,6 +6914,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 246.38 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 246.38 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 246.38 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14675"
 			(at 246.38 219.71 0)
 			(effects
 				(font
@@ -6379,6 +7116,24 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-07220RL"
+			(at 382.27 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 382.27 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -6465,6 +7220,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 121.92 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 121.92 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
 			(at 121.92 242.57 0)
 			(effects
 				(font
@@ -6628,7 +7401,7 @@
 				)
 			)
 		)
-		(property "Value" "Servo (S, +, -) contact rating TBD"
+		(property "Value" "Servo (S, +, -)"
 			(at 59.69 240.03 0)
 			(effects
 				(font
@@ -6655,6 +7428,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 59.69 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TSW-103-07-G-S"
+			(at 59.69 232.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samtec"
 			(at 59.69 232.41 0)
 			(effects
 				(font
@@ -6852,6 +7643,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 158.75 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 158.75 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14675"
+			(at 158.75 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -6949,6 +7767,24 @@
 			)
 		)
 		(property "Description" ""
+			(at 194.31 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-0733KL"
+			(at 194.31 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
 			(at 194.31 250.19 0)
 			(effects
 				(font
@@ -7124,6 +7960,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "HGC0603R7103K500NTHJ"
+			(at 355.6 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Chinocera"
+			(at 355.6 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C482472"
+			(at 355.6 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -7195,7 +8058,7 @@
 			)
 		)
 	)
-	(text "DRAFT HW-001 (unreviewed). LM61460 servo buck: FB 100k/16.9k -> 6.92 V nominal (approved range 6.8-7.0 V), 400 kHz (RT 33.2k).\nEN UVLO divider ~8.5 V rising / ~6.1 V falling. L3 6.8 uH, Isat >= 11.5 A, part TBD. LM61460 RJR footprint not yet created.\nServo PWM buffered at 5 V by 74AHCT1G125; enabled only while ARM_EN is high AND VSERVO is present (Q2 and Q3 in series pull /OE low; Q3 gate = VSERVO/2). 220R series, 10k pull-down.\nServo signal stays disabled while VSERVO is absent (no phantom powering). OPEN: DS3235 electrical limits unverified.\nServo connector current rating TBD. VSERVO_SENSE = VSERVO x 33/133 (ADC2)."
+	(text "DRAFT HW-001 (unreviewed). LM61460 servo buck: FB 100k/16.9k -> 6.92 V nominal (approved range 6.8-7.0 V), 400 kHz (RT 33.2k).\nEN UVLO divider ~8.5 V rising / ~6.1 V falling. L3 Bourns SRP1265A-6R8M, Isat 18 A. U11 is the forced-PWM version (AFS). COUT 3 x 22 uF ceramic + 470 uF low-ESR (TI Table 10-4). U11 (and U4, U16) footprints are vendor imports to be replaced by the TI land patterns in docs/evidence/footprints.\nServo PWM buffered at 5 V by 74AHCT1G125; enabled only while ARM_EN is high AND VSERVO is present (Q2 and Q3 in series pull /OE low; Q3 gate = VSERVO/2). 220R series, 10k pull-down.\nServo signal stays disabled while VSERVO is absent (no phantom powering). DS3235 datasheet: 5-7.4 V, stall 2.3 A at 7.4 V.\nServo connector current rating TBD. VSERVO_SENSE = VSERVO x 33/133 (ADC2)."
 		(exclude_from_sim no)
 		(at 20 262 0)
 		(effects
@@ -7325,6 +8188,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "L2N7002LT1G"
+			(at 207.01 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "LRC"
+			(at 207.01 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C12779"
+			(at 207.01 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -7441,6 +8331,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 241.3 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 241.3 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14675"
+			(at 241.3 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -7527,6 +8444,33 @@
 			)
 		)
 		(property "Description" ""
+			(at 261.62 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 261.62 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 261.62 274.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14675"
 			(at 261.62 274.32 0)
 			(effects
 				(font
@@ -7713,6 +8657,33 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "L2N7002LT1G"
+			(at 287.02 259.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "LRC"
+			(at 287.02 259.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C12779"
+			(at 287.02 259.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(instances
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
@@ -7779,6 +8750,385 @@
 			(project "arm-board"
 				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
 					(reference "#PWR157")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 387.35 100.33)
+			(xy 387.35 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d153d433-cdc1-4ad9-9c43-be87086534cf")
+	)
+	(wire
+		(pts
+			(xy 387.35 107.95)
+			(xy 387.35 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8f819b8-67cb-45e9-9f62-b8c5bf9988cd")
+	)
+	(global_label "VSERVO"
+		(shape passive)
+		(at 387.35 95.25 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "32341090-84e2-4bfe-a566-55fa83fa4b07")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 387.35 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 387.35 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b8044304-58c0-4d47-af4d-e17a8b17c8b6")
+		(property "Reference" "C55"
+			(at 387.35 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470uF 25V low-ESR (VSERVO bulk)"
+			(at 387.35 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+			(at 387.35 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 387.35 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 387.35 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "25ZLH470MEFC10X12.5"
+			(at 387.35 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Rubycon"
+			(at 387.35 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "arm-board"
+				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
+					(reference "C55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 387.35 113.03 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "791e7a4d-adbe-4285-8ade-5ba35b4b1bf4")
+		(property "Reference" "#PWR178"
+			(at 387.35 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 387.35 118.34 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 387.35 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 387.35 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 387.35 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "arm-board"
+				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
+					(reference "#PWR178")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 171.45 171.45)
+			(xy 171.45 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab1d2094-facc-4fbc-ad5c-ea2c08c27932")
+	)
+	(wire
+		(pts
+			(xy 171.45 179.07)
+			(xy 171.45 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9ce904e-f04c-4785-b6af-5424eda51708")
+	)
+	(global_label "VMOTOR"
+		(shape passive)
+		(at 171.45 166.37 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "adc6606e-22f9-4493-a277-5b1c0e7a5afb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 171.45 166.37 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 171.45 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "edc31337-66f0-40a2-98da-b15a891ac860")
+		(property "Reference" "C56"
+			(at 171.45 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF 50V (CIN HF, second VIN/PGND pair)"
+			(at 171.45 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 171.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 171.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 171.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 171.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "arm-board"
+				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
+					(reference "C56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 171.45 184.15 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e8c4449c-4f3b-49b2-a1d5-2c8040cd4491")
+		(property "Reference" "#PWR179"
+			(at 171.45 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 171.45 189.46 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "arm-board"
+				(path "/c7cb8473-6637-4df2-b803-b4e72094ae0c/017a1b9b-a6da-42fa-afe8-c5316c580026"
+					(reference "#PWR179")
 					(unit 1)
 				)
 			)

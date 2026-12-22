@@ -6,7 +6,7 @@ Claude maintains this board and does the build work. ChatGPT reviews one bundle 
 
 | Board | Architecture and part selection | Schematic complete | PCB and fabrication package | Bring-up |
 | --- | --- | --- | --- | --- |
-| Arm board (x4) | **In progress**, bundle M1 | Draft 0.1 exists; not started as a milestone | Not started (board file is blank) | Not started |
+| Arm board (x4) | **Bundle ready** in `reviews/M1_architecture-and-parts`, waiting for ChatGPT | Draft 0.2 exists; not started as a milestone | Not started (board file is blank) | Not started |
 | Hub board | In M1 at interface and power-entry level only | Not started | Not started | Not started |
 | Charge module | Concept only, after the hub | Not started; needs qualified review first | Not started | Not started |
 

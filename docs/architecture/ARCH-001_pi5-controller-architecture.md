@@ -1,10 +1,27 @@
-# QuadBot V5 controller electronics: architecture (v0.6)
+# QuadBot V5 controller electronics: architecture (v0.7)
 
-Status: DRAFT, baseline for starting schematic work (arm board first). v0.6, 2026-12-14 (America/Chicago). Not independently reviewed by a qualified electrical reviewer; nothing selected, purchased, fabricated, flashed or powered.
-Owner: ARCH-001, `claude-arch-20261214` (Claude Code, Opus 5.5).
+Status: DRAFT, submitted for ChatGPT milestone review M1. v0.7, 2026-12-22 (America/Chicago). Not independently reviewed by a qualified electrical reviewer; nothing selected, purchased, fabricated, flashed or powered.
+Owner: Claude (sole builder, D-008).
 Labels: **[APPROVED]** decided by Andrew. **[PROPOSED]** this author's proposal, awaiting Andrew. **[WEB]/[DS]** vendor page / datasheet. **[EST]** estimate. **[OPEN]** unresolved.
 
 Change log: v0.1 single cross board. v0.2 confirmed motor/servo, Pi stacking. v0.3 hub + 4 arm boards, MCU per arm, RS-485. **v0.4 incorporates the ARCH-001 review of PARTS-002 (`docs/architecture/PARTS-001_parts-shortlist.md`)**: arm logic on an unswitched supply, Pi below the hub (HAT+ orientation), four point-to-point serial links instead of a passive star, 4-layer arm boards, regeneration/E-stop sequence, >=36 V converters only, motor voltage/current limits, servo signal supply. Finding-by-finding disposition is in `coordination/tasks/ARCH-001-handoff.md`. **v0.5 records Andrew's decisions of 2026-12-14 21:15 CT**: 3S LiPo battery, on-board charging with a "full" indication, regular (non-PRO) DS3235 servo, mechanical main power switch, servos may go limp on E-stop, hub above the Pi. **v0.6 dispositions PARTS-002's v0.5 findings V05-01..V05-11** (see handoff): charging moved to its own charge-module section with independent cell protection, soft power-off sequence so the main switch normally breaks no load, brake-then-sleep driver sequencing, per-arm brake-clamp footprint, hardware aggregate current limit, common ground wording. Design-start order and remaining blockers: section 6.
+
+## 0. What v0.7 changes
+
+These rows win over older text below. Numbers come from `tools/m1_budgets.py`; the CSVs are in `reviews/M1_architecture-and-parts/data/`.
+
+| Topic | v0.7 |
+| --- | --- |
+| Main switch (F1, F2) | FRC-style panel breaker, used under load [APPROVED]. The design must survive power loss at any moment: arms brake or coast without firmware help, the Pi runs from a read-only or overlay root file system, and the hub gives the Pi a power-fail signal. A separate fast fuse sits close to the pack because the breaker is not a short-circuit fuse. Breaker and fuse parts stay open until the pack is chosen. |
+| Charge tap (F3, F4) | Own fuse at the tap, near the pack. Charging is inhibited whenever voltage is present after the breaker; this is sensed electrically because the breaker has no auxiliary contact. A pack-side link or unplugging is the storage isolation. |
+| Servo rail (F5) | 6.92 V nominal [APPROVED], 6.79 to 7.05 V over tolerance. Replaces the 7.4 V set point. The servo's maximum is 7.4 V. |
+| Arm power connector | XT90 [APPROVED]. Replaces XT60. |
+| Motor current limit | Hardware regulation about 7.4 A typical, 6.3 to 8.6 A worst corner [APPROVED target]. Replaces 6 A. This is above what the driver can carry continuously (4.8 A DC with PWM at 85 C) and above its 7.7 A ten-second rating at the worst corner. Firmware must hold a 4 A long-term average per motor and stop a stalled motor after about 1 s. The driver's thermal shutdown is the backstop. |
+| Arm fuse | 20 A candidate. The 15 A study value is below the 16 to 19 A an arm can draw at the current limit. Time-current check open. |
+| Robot current | Every limit at once is 67 to 81 A, more than the 65 A design target, which counted motors only at 8.1 A each. The hub disconnect must cap the total: 40 A sustained and 65 A for short peaks [PROPOSED]. |
+| Brake clamp | Fitted on every arm board. Turns on at 14.4 V (14.0 to 14.7) and off at 13.9 V (13.5 to 14.2). 2.2 ohm load sinks 6.5 A at 14.4 V; one arm can return at most 3.8 A. The resistor takes 250 J in a 5 s event. |
+| E-stop and the servo | ENABLE low brakes the motors and stops the servo signal at once. Servo power goes away only when the hub opens VMOTOR 50 to 100 ms later, so the hub delay circuit is part of the stop function. |
+| Servo buck | Forced-PWM LM61460 version, so servo back-drive returns to the motor bus and its clamp. |
 
 ## 1. Decisions and inputs
 
@@ -43,7 +60,7 @@ Main switch requirements [PROPOSED]: DC-rated at >= 12.6 V and >= the main fuse'
  ARM BOARD x4 (identical, 4-layer)
    VLOGIC -> 65 V-rated buck (LMR36510-class) -> 5 V -> 3.3 V LDO (TLV755-class; ~100-150 mA real load [EST], <0.3 W): RP2040, encoders, transceiver, servo-signal buffer
    VMOTOR -> arm TVS + bulk -> 2 x DRV8245-class H-bridge (hardware ITRIP current regulation) -> 2 motors
-          -> >=36 V-input buck, 7.4 V -> servo (switched with VMOTOR, so E-stop removes servo power)
+          -> 36 V-input buck, 6.92 V -> servo (switched with VMOTOR, so E-stop removes servo power)
    RP2040: PIO quadrature for 2 encoders, PWM to 2 drivers and 1 servo, IPROPI ADC, watchdog
 ```
 
@@ -87,9 +104,9 @@ v0.3 had the Pi sitting on top of the hub. That does not mate: the Pi's male GPI
 
 ### 2.6 Arm board
 - **4 layers, 2 oz outer** [PROPOSED]. DRV8245 VQFN-HR continuous ratings (5.9 A DC without PWM, 4.8 A with PWM, at 85 C ambient) are characterized on a 40 x 40 mm 4-layer board with 2 oz outer / 1 oz inner copper [DS: DRV8245-Q1 Table 6-1]. A 2-layer arm holding two drivers and a servo buck has no supporting data.
-- Motor current: hardware ITRIP regulation at ~6 A peak [EST], firmware long-term average limit ~4 A per motor, and stall > ~1 s -> disable and report. DRV8245 reference-board transient data (10.8 A for 1 s, 8.9 A for 10 s at 85 C) [DS Table 6-1] is encouraging but does **not** validate two drivers plus a buck on this arm layout: a board-specific thermal estimate is required before layout freeze, and measurement later under separate authorization (V05-11). Motor cold stall at 12.6 V ~9.7 A.
+- Motor current: hardware ITRIP regulation at ~7.4 A [APPROVED, see section 0], firmware long-term average limit ~4 A per motor, and stall > ~1 s -> disable and report. DRV8245 reference-board transient data (10.8 A for 1 s, 8.9 A for 10 s at 85 C) [DS Table 6-1] is encouraging but does **not** validate two drivers plus a buck on this arm layout: a board-specific thermal estimate is required before layout freeze, and measurement later under separate authorization (V05-11). Motor cold stall at 12.6 V ~9.7 A.
 - Motor voltage: firmware caps PWM duty to ~12 V / VBAT so the motors are not over-driven on a higher-voltage pack.
-- Servo: buck at 7.4 V (resistor-set 6 V option) from VMOTOR side, >= 36 V input, **>= 3.5 A** (DS3235 stalls at 2.3 A; margin for inrush). Needs >= ~8.5 V input, so it stays in regulation down to the 3S LiPo's low end only marginally: at ~9 V input check dropout. Servo signal from a 5 V buffer (SN74AHCT1G125 class) powered from the arm's 5 V logic rail, /OE pulled high (disabled) by default and enabled only by hardware permit, 220 ohm series, 10 k pull-down at the servo pin so a de-powered servo is not phantom-powered from logic (V05-10). Standard 3-pin servo header is acceptable at 2.3 A [EST, verify contact rating]. Servos go limp on E-stop [APPROVED].
+- Servo: buck at 6.92 V from VMOTOR side, >= 36 V input, **>= 3.5 A** (DS3235 stalls at 2.3 A; margin for inrush). Needs >= ~8.5 V input, so it stays in regulation down to the 3S LiPo's low end only marginally: at ~9 V input check dropout. Servo signal from a 5 V buffer (SN74AHCT1G125 class) powered from the arm's 5 V logic rail, /OE pulled high (disabled) by default and enabled only by hardware permit, 220 ohm series, 10 k pull-down at the servo pin so a de-powered servo is not phantom-powered from logic (V05-10). Standard 3-pin servo header is acceptable at 2.3 A [EST, verify contact rating]. Servos go limp on E-stop [APPROVED].
 - Encoders: 3.3 V supply, 100 ohm + 1 nF filter, pull-ups, ESD; confirm encoder output type and pin order before schematic [OPEN].
 
 ### 2.7 On-board 3S LiPo charging and "full" indication [PROPOSED design for Andrew's request; v0.6 revisions below take precedence]
@@ -112,30 +129,23 @@ Purpose: charge the robot's 3S LiPo from a USB-C PD power adapter through the hu
 - **Over-discharge:** the same cell monitor flags any cell below ~3.3 V (warn) / 3.0 V (cut). Hub UVLO opens the motor bus, then all hub loads, so the Pi gets a shutdown warning first.
 
 ## 3. Current and fuse envelope [EST, battery-dependent]
-- Per arm with limits above: 2 x 6 A peak motors + servo (2.3 A stall at 7.4 V, ~1.6 A from a 12 V battery) + logic. Arm fuse ~15 A candidate (PARTS-002), final after battery and wiring.
-- Whole robot: all limits at once ~57-65 A (PARTS-002 Check B); realistic gait current unknown. [PROPOSED] Pi computes a whole-robot current budget from the INA238 and lowers per-arm limits if total exceeds the main-fuse/connector rating. Hardware per-arm limits remain the backstop.
+- Per arm at the current limit: 2 x 7.4 A motors + servo (~1.4 to 2.0 A from the battery) = 16 to 17 A typical, 19 A worst corner. Arm fuse 20 A candidate, final after battery and wiring.
+- Whole robot: all limits at once 67 to 81 A (section 0); realistic gait current unknown. [PROPOSED] Pi computes a whole-robot current budget from the INA238 and lowers per-arm limits if total exceeds the main-fuse/connector rating. Hardware per-arm limits remain the backstop.
 - Battery connector: XT60 (30 A continuous) is insufficient if the budget allows > 30 A sustained; XT90 (40 A) or larger [OPEN after battery].
-- Arm power connector: XT60 per arm (XT30's 15 A rating is too low for the limited arm envelope) [DS per PARTS-002].
+- Arm power connector: XT90 per arm [APPROVED]; the board part is listed at 30 A.
 
 ## 4. Layout guidance
 Hub: power entry, main fuse/disconnect and bulk on one side of the top layer; four arm connector groups on the four edges; female Pi header on the underside, mounting holes on the Pi 5's 58 x 49 mm pattern. Split current into fused arm branches immediately after the disconnect. Hub is 4-layer, 2 oz outer; high-current paths may need wider pours or busbar/wiring than a 100 x 100 mm board can carry (PARTS-002 Check A).
 Arm: power and signal in at the hub end, drivers next to the power input with local bulk/TVS, connectors for motors/encoders/servo at the leg end, drivers on large copper with thermal vias into inner planes, logic and encoder routing over unbroken ground away from switch nodes.
 
 ## 5. Aggregate current and pack [PROPOSED, V05-06]
-The ~57-60 A all-limits envelope is a peak, not a continuous rating. Hardware aggregate limit: TPS48111-class disconnect with shunt sensing set to trip on sustained total current above the main fuse/connector continuous rating (~40 A [EST]) with a timer allowing short peaks; Pi/INA238 software governor lowers per-arm limits first. Main fuse 40 A MIDI-class slow-blow [EST]; peak duration and time-current coordination to be checked against the chosen pack and wire. Battery pack recommendation from PARTS-002: ~5.2 Ah 3S 50C with XT90 [DIST, Andrew to choose]. Estimated runtime only ~8 min at a 30 A average [CALC, unmeasured gait current]: a larger pack may be wanted.
+The 67 to 81 A all-limits envelope is a peak, not a continuous rating. Hardware aggregate limit: TPS48111-class disconnect with shunt sensing set to trip on sustained total current above the main fuse/connector continuous rating (~40 A [EST]) with a timer allowing short peaks; Pi/INA238 software governor lowers per-arm limits first. Main fuse 40 A MIDI-class slow-blow [EST]; peak duration and time-current coordination to be checked against the chosen pack and wire. Battery pack recommendation from PARTS-002: ~5.2 Ah 3S 50C with XT90 [DIST, Andrew to choose]. Estimated runtime only ~8 min at a 30 A average [CALC, unmeasured gait current]: a larger pack may be wanted.
 
-## 6. Design-start plan (for 2026-12-15 onward)
-1. **Arm board first** (least affected by battery/charging questions). Blockers before its schematic is frozen: DRV8245 HW-variant PH/EN brake/nSLEEP truth table; encoder 4-pin order (goBILDA doc or unpowered continuity check); arm thermal estimate; 10-pin signal pinout.
-2. **Hub board** second: power entry, LM74502 reverse protection, TPS48111 disconnect with E-stop latch/delay/re-arm, soft-power sequence, staged UVLO, Pi buck + LM73100 + HAT header/EEPROM, 4 x THVD1451, INA238. Blockers: main switch choice, pack choice/fuse coordination.
-3. **Charge module** third (separate small board), after qualified review of 2.7.
-4. KiCad: one owner claims each native project directory; MCP-001 tool setup state per its handoff.
+## 6. Order of work
+Arm board, then hub board, then charge module. The live plan is `coordination/TASKS.md`.
 
 ## 7. Open items for Andrew
-Answered 2026-12-14 21:15 CT: 3S LiPo; regular DS3235; mechanical main switch; limp servos on E-stop OK; hub above Pi OK; on-board charging with full indication requested.
-1. Battery pack: capacity (5.2 Ah gives ~8 min at 30 A [CALC]; bigger = longer, heavier), case, XT90 connector.
-2. Charging: keep on-board as a separate charge-module board designed after arm + hub (recommended), or put it on the hub, or use an external balance charger.
-3. Main switch: no-load isolator with soft-power sequence (ED125A-2 class) vs FRC-style manual breaker combining fuse + switch; budget sensitivity (PARTS-002 estimate rose to USD 670-1,160 controller electronics).
-4. Encoder cable pin order and the owned servo's label.
-5. Qualified independent review of power, E-stop, regeneration and charging before those schematics are frozen.
-
-No purchasing, fabrication, KiCad work, firmware flashing or powered testing is authorized by this document.
+1. Exact battery pack, and whether it is standard LiPo (12.6 V) or LiHV (13.05 V).
+2. Robot mass and the largest drop or fast lowering of a leg, for the braking-energy check.
+3. Encoder cable check with the cable unplugged: pin 1 end, and whether the outputs are push-pull or open drain.
+4. A qualified human electrical review before any power board is released.
