@@ -1,0 +1,13 @@
+block,candidate,key_rating,price_USD_and_date,status
+Battery,PowerHobby PHB3S520050CXT90 5.2 Ah,"3S, XT90; 50C is a seller claim","54.99, 2026-12-15",candidate; Andrew chooses
+Main breaker,Blue Sea 7038 40 A,"48 V DC, interrupts 5000 A at 14 V DC","97.95 to 109.14, 2026-12-15",candidate; not meant for high-inrush switching
+"Main breaker, lower cost",TE W23-X1A1G-40,"50 V DC, 40 A; DC interrupt rating not found",25.17 (old catalog),not usable until the interrupt rating is known
+Pack fuse,Littelfuse 0498040.M MIDI 40 A,time-current check open,not checked,candidate
+Arm fuse,20 A ATOF class,time-current check open,not checked,value proposed here
+Reverse protection,LM74502DDFR + back-to-back FETs,3.2 to 65 V; no reverse-current blocking,"1.812 at 10, 2026-12-14",FETs not selected
+Motor disconnect and current cap,TPS48111LQDGXRQ1 + FET bank,"40 A sustained, 65 A short","4.076 at 10, 2026-12-14",circuit not designed
+Undervoltage stages,3 x TPS3710DDCR,"18 V supply maximum, so feed from regulated logic","1.76 at 10, 2026-12-14",candidate
+Pi supply,LM61460 at 5.1 V + LM73100RPWR,6 A buck; blocks USB-C backfeed,"3.393 + 0.896 at 10, 2026-12-14",candidate
+Battery monitor,INA238AIDGSR,I2C,"2.447 at 10, 2026-12-14",candidate
+Pi header,SparkFun PRT-16763,16 mm body; 3 A per contact listed,"3.25, 2026-12-14",5 A path to verify
+Charge module,BQ25798 + BQ76920 + separate over-voltage protector,concept only,"4.202 + 3.017 at 10, 2026-12-14",needs qualified review before a schematic

@@ -1,0 +1,8 @@
+quantity,value,unit,basis
+Motor winding resistance,1.304,ohm,"CALC 12 V / 9.2 A, goBILDA sheet"
+Most power one motor can return at 12 V back-EMF,27.6,W,CALC matched-load bound E^2/4R
+Most power one arm can return,55.2,W,CALC two motors
+Arm return current at 14.4 V,3.833,A,CALC
+Brake resistor power at 14.4 V,94.25,W,CALC
+Brake resistor current at 14.4 V,6.545,A,CALC
+Four arms returning into one clamp,220.8,W,"CALC; exceeds one clamp, so all four must share"

@@ -1,0 +1,70 @@
+MPN,Manufacturer,References,Qty_per_board,Qty_robot,Values,Footprint,LCSC,USD_each_qty1,Sourcing_note
+CL05B104KO5NNNC,Samsung Electro-Mechanics,C1 C2 C3 C4 C5 C6 C9 C10 C11,9,36,100nF,Capacitor_SMD:C_0402_1005Metric,C1525,0.006,stock not shown
+CL05C150JB5NNNC,Samsung Electro-Mechanics,C12 C13,2,8,15pF,Capacitor_SMD:C_0402_1005Metric,C86285,0.0059,stock not shown
+DNP,,C14 C21 C43,3,12,"10nF 6.3V DNP (optional ITRIP loop filter) / 22pF DNP (CFF, tune)",Capacitor_SMD:C_0603_1608Metric,,,not fitted
+CL10B102KB8NNNC,Samsung Electro-Mechanics,C15 C18 C20 C22 C25 C27 C40,7,28,1nF / 1nF (sense filter),Capacitor_SMD:C_0603_1608Metric,C1588,0.0059,stock not shown
+CC1210KKX7R8BB106,Yageo,C16 C23 C34 C37 C51 C52,6,24,10uF 25V X7R / 10uF 25V X7R (CIN) / 10uF 25V X7R (local bulk),Capacitor_SMD:C_1210_3225Metric,C700527,0.2294,
+CC0603KRX7R9BB104,Yageo,C17 C24 C36 C42 C50 C53 C56 C54,8,32,"100nF / 100nF 16V (BOOT) / 100nF 16V (CBOOT) / 100nF 50V (CIN HF) / 100nF 50V (CIN HF, second VIN/PGND pair) / 100nF 50V (VM bypass, at pin 4)",Capacitor_SMD:C_0603_1608Metric,C14663,0.0106,50 V; stock not shown
+CC0603KRX5R6BB105,Yageo,C19 C26 C30 C31 C41,5,20,1uF / 1uF 10V,Capacitor_SMD:C_0603_1608Metric,C106214,0.0105,10 V X5R
+TCC1206X5R226K250HT,CCTC,C28 C29,2,8,22uF 25V X5R,Capacitor_SMD:C_1206_3216Metric,C5448922,0.1709,
+C0603C105K4PACTU,KEMET,C32 C45 C49,3,12,1uF 16V / 1uF 16V (BIAS),Capacitor_SMD:C_0603_1608Metric,C2181804,0.0477,16 V X5R
+APSG250ELL471MJB5S,Chemi-Con,C33 C35,2,8,470uF 25V polymer (bulk),Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,,,"14 mohm, 5 A rms at 100 kHz per DigiKey listing; price not seen"
+GCM21BR71E225KA73L,Murata,C38,1,4,2.2uF 25V (VLOGIC CIN),Capacitor_SMD:C_0805_2012Metric,C126591,0.0827,
+HGC0603R7103K500NTHJ,Chinocera,C39 C44,2,8,10nF,Capacitor_SMD:C_0603_1608Metric,C482472,0.0035,
+CC1210KKX7R8BB226,Yageo,C46 C47 C48,3,12,22uF 25V X7R,Capacitor_SMD:C_1210_3225Metric,C5341638,0.735,"replaces 47 uF 16 V X7R, which has no practical source"
+25ZLH470MEFC10X12.5,Rubycon,C55,1,4,470uF 25V low-ESR (VSERVO bulk),Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,,,DigiKey listing; price not seen
+CL05A105KQ5NNNC,Samsung Electro-Mechanics,C7 C8,2,8,1uF,Capacitor_SMD:C_0402_1005Metric,C107372,0.0042,
+19-217/G7C-AN1P2/6T,Everlight,D1,1,4,Green status,LED_SMD:LED_0603_1608Metric,C2986030,0.0157,VF 2 V
+"BAT54S,215",Nexperia,D2 D3,2,8,BAT54S (ADC clamp),Package_TO_SOT_SMD:SOT-23,C47546,,
+SMAJ15CA,Littelfuse,D5,1,4,SMAJ15CA (VLOGIC_IN),Diode_SMD:D_SMA,,,no match in the LCSC search; use a stocking distributor
+SMCJ15A-13-F,Diodes Inc.,D6,1,4,SMCJ15A (unidirectional TVS),Diode_SMD:D_SMC,C135138,0.3643,stock 248
+SS24,various,D7,1,4,SS24 40V 2A (VLOGIC reverse block),Diode_SMD:D_SMA,C7420362,,40 V 2 A
+BZT52C5V1-7-F,Diodes Inc.,D8,1,4,5.1V zener 370mW (clamp VDD),Diode_SMD:D_SOD-123,C151588,0.0748,
+SM03B-SRSS-TB(LF)(SN),JST,J1,1,4,SWD (RPi debug 3-pin JST-SH),Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal,C160403,0.1864,
+B4B-XH-A(LF)(SN),JST,J2 J4,2,8,JST-XH 4 encoder: 1 VCC(red) 2 GND(black) 3 A(blue) 4 B(white),Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,C144395,0.0568,3 A per contact
+1715721,Phoenix Contact,J3 J5,2,8,Motor out (17.5 A IEC / 10 A CSA),"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",,,"MKDS 1,5/2-5,08; 17.5 A nominal (2016 sheet), 10 A CSA"
+XT90PW-M.G.Y,Changzhou Amass,J6,1,4,XT90 VMOTOR in,Connector_AMASS:AMASS_XT90PW-M_1x02_P10.90mm_Horizontal,C3040689,0.8557,listed 30 A at LCSC
+TSW-103-07-G-S,Samtec,J7,1,4,"Servo (S, +, -)",Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,,,contact rating against 2.3 A stall still to be cited
+SM10B-GHS-TB,JST,J8,1,4,"JST-GH 10 hub link (pinout v0.1, accepted by Andrew 2026-12-15; hub matches)",Connector_JST:JST_GH_SM10B-GHS-TB_1x10-1MP_P1.25mm_Horizontal,C2683602,0.3911,1 A per contact
+VLS6045EX-220M-H,TDK,L2,1,4,22uH,Inductor_SMD:L_TDK_VLS6045EX_VLS6045AF,C501934,0.2838,1.9 A / 2.4 A
+SRP1265A-6R8M,Bourns,L3,1,4,6.8uH 18A sat,Inductor_SMD:L_Bourns_SRP1245A,,0.642,"price from an Octopart listing, quantity break not stated; Isat 18 A, Irms 11.5 A"
+CSD18563Q5A,Texas Instruments,Q1,1,4,CSD18563Q5A,Package_SON:VSONP-8-1EP_5x6_P1.27mm,,3.36,"price from DigiKey; 60 V, 10.8 mohm max at 4.5 V"
+L2N7002LT1G,LRC,Q2 Q3,2,8,2N7002 (ARM_EN) / 2N7002 (VSERVO present),Package_TO_SOT_SMD:SOT-23,C12779,0.0154,
+RC0402FR-071KL,Yageo,R1 R2 R4,3,12,1k,Resistor_SMD:R_0402_1005Metric,,,ordering code follows the Yageo series code; stock not checked
+RC0603FR-072KL,Yageo,R11 R29,2,8,"2.0k 1% (RIPROPI, ITRIP ~7.4 A typ)",Resistor_SMD:R_0603_1608Metric,,,ordering code follows the Yageo series code; stock not checked
+RC0603FR-071KL,Yageo,R12 R30 R68 R69,4,16,1k,Resistor_SMD:R_0603_1608Metric,,,ordering code follows the Yageo series code; stock not checked
+RC0603FR-07100RL,Yageo,R13 R22 R31 R40,4,16,100R,Resistor_SMD:R_0603_1608Metric,,,ordering code follows the Yageo series code; stock not checked
+RC0603FR-0747KL,Yageo,R15 R33,2,8,"47k 1% (ITRIP LVL4, 2.31 V)",Resistor_SMD:R_0603_1608Metric,,,ordering code follows the Yageo series code; stock not checked
+RC0402FR-0710KL,Yageo,R3,1,4,10k,Resistor_SMD:R_0402_1005Metric,,,ordering code follows the Yageo series code; stock not checked
+CW0052R200JE12,Vishay Dale,R42,1,4,2.2R 5W wirewound brake load,Resistor_THT:R_Axial_Power_L25.0mm_W9.0mm_P27.94mm,,,wirewound 5 W; 10x rated power for 5 s (Vishay 30215). Value and packaging code to confirm at the distributor
+RC0603FR-0710RL,Yageo,R43,1,4,10R (gate),Resistor_SMD:R_0603_1608Metric,,,ordering code follows the Yageo series code; stock not checked
+RC0603FR-0724K9L,Yageo,R44,1,4,24.9k 1%,Resistor_SMD:R_0603_1608Metric,,,ordering code follows the Yageo series code; stock not checked
+RC0603FR-0715KL,Yageo,R47,1,4,15k 1%,Resistor_SMD:R_0603_1608Metric,,,ordering code follows the Yageo series code; stock not checked
+RC1206FR-072K2L,Yageo,R48,1,4,2.2k 0.25W (clamp supply),Resistor_SMD:R_1206_3216Metric,,,ordering code follows the Yageo series code; stock not checked
+RC0603FR-0722KL,Yageo,R49,1,4,22k (ref bias),Resistor_SMD:R_0603_1608Metric,,,ordering code follows the Yageo series code; stock not checked
+RC0603FR-0710KL,Yageo,R5 R6 R9 R20 R23 R24 R27 R38 R60 R61 R64,11,44,10k / 10k (/OE default high = disabled),Resistor_SMD:R_0603_1608Metric,,,ordering code follows the Yageo series code; stock not checked
+RC0603FR-0721K5L,Yageo,R51,1,4,"21.5k 1% (clamp on ~14.4 V, off ~13.9 V)",Resistor_SMD:R_0603_1608Metric,C112318,0.0009,stock not shown
+RC0603FR-071ML,Yageo,R52,1,4,"1M (hysteresis, tune)",Resistor_SMD:R_0603_1608Metric,,,ordering code follows the Yageo series code; stock not checked
+RT0603DRE07100KL,Yageo,R53,1,4,100k 0.5% (RFBT),Resistor_SMD:R_0603_1608Metric,C327122,0.0157,"0.5 %, thin film"
+RT0603DRE0716K9L,Yageo,R55,1,4,"16.9k 0.5% (RFBB, 6.92 V nom)",Resistor_SMD:R_0603_1608Metric,,,0.5 %; ordering code follows the Yageo series code; stock not checked
+RC0603FR-0717K4L,Yageo,R58,1,4,17.4k 1%,Resistor_SMD:R_0603_1608Metric,,,ordering code follows the Yageo series code; stock not checked
+RC0603FR-0733K2L,Yageo,R59,1,4,33.2k 1% (400 kHz),Resistor_SMD:R_0603_1608Metric,C185338,,ordering code follows the Yageo series code; stock not checked
+RC0603FR-07220RL,Yageo,R62,1,4,220R,Resistor_SMD:R_0603_1608Metric,,,ordering code follows the Yageo series code; stock not checked
+RC0603FR-0733KL,Yageo,R66,1,4,33k 1%,Resistor_SMD:R_0603_1608Metric,,,ordering code follows the Yageo series code; stock not checked
+RC0603FR-07100KL,Yageo,R7 R10 R14 R25 R28 R32 R41 R45 R46 R50 R54 R56 R63 R65 R71 R72 R67,17,68,"100k / 100k (ARM_EN default low) / 100k (PGOOD pull-up) / 100k (gate pull-down) / 100k 1% / 100k 1% (DIAG LVL5: OLP off, latch)",Resistor_SMD:R_0603_1608Metric,C14675,,ordering code follows the Yageo series code; stock not checked
+AC0805FR-7W120RL,Yageo,R70,1,4,120R (RX termination),Resistor_SMD:R_0805_2012Metric,C727984,0.0116,0.25 W
+RC0603JR-070RL,Yageo,R8 R16 R17 R18 R19 R21 R26 R34 R35 R36 R37 R39 R57,13,52,"0R (RBOOT) / 0R (SR LVL1, 26 V/us) / 0R (encoder supply link; was 10R) / 0R MAP P1->ENC_VCC (red) / 0R MAP P2->GND (black) / 0R MAP P3->ENC_A (blue) / 0R MAP P4->ENC_B (white)",Resistor_SMD:R_0603_1608Metric,,,ordering code follows the Yageo series code; stock not checked
+PTS810SJG250SMTRLFS,C&K,SW1 SW2,2,8,BOOTSEL / RESET,Button_Switch_SMD:SW_SPST_PTS810,C221895,0.3422,
+RP2040,Raspberry Pi,U1,1,4,RP2040,Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm,C2040,1,
+TLV7031DBVR,Texas Instruments,U10,1,4,TLV7031DBV,Package_TO_SOT_SMD:SOT-23-5,C2869832,0.386,
+LM61460AFSQRJRRQ1,Texas Instruments,U11,1,4,LM61460AFSQRJRRQ1,LCSC:VQFN-14-HR_L4.0-W3.5-TL_LM61460AASQRJRRQ1,C2876600,1.83,"forced-PWM version, same pinout; was LM61460AASQRJRRQ1 at $11.39"
+SN74AHCT1G125DBVR,Texas Instruments,U12,1,4,74AHCT1G125,Package_TO_SOT_SMD:SOT-23-5,C7484,0.1,
+THVD1451DR,Texas Instruments,U14,1,4,THVD1451D,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,C2671319,3.5,
+W25Q16JVSSIQ,Winbond,U2,1,4,W25Q16JVSSIQ,Package_SO:SOIC-8_5.3x5.3mm_P1.27mm,C131025,1.26,
+SN74LVC1G08DBVR,Texas Instruments,U3 U17,2,8,74LVC1G08,Package_TO_SOT_SMD:SOT-23-5,C7666,0.0451,
+DRV8245HQRXZRQ1,Texas Instruments,U4 U16,2,8,DRV8245HQRXZRQ1,LCSC:VQFN-16_L5.5-W3.5-P0.50-TL,,5.957,not at LCSC; price from the December 2026 shortlist
+TPD4E05U06DQAR,Texas Instruments,U5 U6 U13 U15,4,16,TPD4E05U06DQA,Package_SON:USON-10_2.5x1.0mm_P0.5mm,,,TI part; a pin-compatible C19829470 is listed at LCSC
+LM4040AIM3X-2.5/NOPB,Texas Instruments,U7,1,4,LM4040DBZ-2.5,Package_TO_SOT_SMD:SOT-23,C111866,0.89,0.1 %
+LMR36510ADDAR,Texas Instruments,U8,1,4,LMR36510ADDAR,Package_SO:Texas_HTSOP-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.4x3.1mm_ThermalVias,C1858393,1.76,
+TLV75533PDBVR,Texas Instruments,U9,1,4,TLV75533PDBV,Package_TO_SOT_SMD:SOT-23-5,C404027,0.12,
+ABM8-272-T3,Abracon,Y1,1,4,12MHz ABM8-272-T3,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,,,crystal used in the RP2040 design guide

@@ -1,0 +1,15 @@
+id,requirement,limit,source,status_in_this_revision
+R1,Battery,"3S LiPo, 12.6 V full, 9.0 V minimum, motor bus cut at 9.6 V","Andrew, D-007; cutoffs proposed",pack model and LiPo or LiHV open
+R2,Motors,"8 x goBILDA 5000-0002-4008, 9.2 A stall at 12 V, external 1:84","Andrew, D-007; goBILDA sheet",covered
+R3,Servos,"4 x DS3235 non-PRO, 5 to 7.4 V, 2.3 A stall at 7.4 V",Andrew; DS3235 datasheet,covered
+R4,Servo rail,"6.8 to 7.0 V nominal, never above 7.4 V","Andrew, D-007","6.92 V nominal, 6.79 to 7.05 V over tolerance"
+R5,Motor current regulation,about 7.4 A,"Andrew, D-007","7.39 A typical, 6.26 to 8.62 A worst corner"
+R6,Total battery current,65 A design target,"Andrew, D-007",not met by per-arm limits alone (67 to 81 A); hub cap proposed
+R7,Emergency stop,"hardware path; motors brake at once, bus opens 50 to 100 ms later, manual re-arm, Pi cannot arm",Andrew; ARCH-001 2.2,arm side in schematic; hub side not designed
+R8,Default state,"motor and servo outputs disabled with no MCU, no cable or no ENABLE",CLAUDE.md; D-007 coast on MCU reset,in schematic; not simulated or tested
+R9,Servo signal,only when ENABLE is high and servo power is present,"Andrew, D-007","in schematic (Q2, Q3, U12)"
+R10,Arm logic,stays powered during E-stop,ARCH-001 2.1,separate VLOGIC supply
+R11,Converter input rating on battery nets,36 V or more,ARCH-001 2.3,"LM61460 36 V, LMR36510 65 V, DRV8245 35 V recommended and 40 V maximum"
+R12,Encoder connector,"JST XH: 1 VCC, 2 GND, 3 A, 4 B","Andrew, D-007",in schematic; cable check open
+R13,Hub connector,JST GH 10-pin v0.1,"Andrew, D-007",in schematic; hub to match
+R14,Board outline,cross corners inside 9 x 9 in; arm board under 100 x 100 mm preferred,Andrew; PWR-REVIEW F7,layout milestone

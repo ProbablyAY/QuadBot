@@ -1,0 +1,17 @@
+item,load,limit,unit,margin_pct,status,note
+"Battery path, worst corner of every limit at 9.0 V",80.63,65,A,-24.04,EXCEEDED,65 A target covers motors only; hub must cap the total
+"Battery path, all motors at the 4 A average limit, 9.6 V",42.93,40,A,-7.332,EXCEEDED,40 A XT90 continuous planning value
+"Arm XT90PW connector, worst corner",19.21,30,A,35.98,OK,30 A per LCSC listing
+"Motor terminal, worst corner",8.621,10,A,13.79,TIGHT,10 A CSA; 17.5 A IEC nominal
+DRV8245 continuous with PWM at 85 C ambient,4,4.8,A,16.67,TIGHT,depends on the 4 A firmware average limit
+DRV8245 10 s with PWM at 85 C ambient,7.392,7.7,A,4,TIGHT,typical regulation limit; worst corner exceeds it
+"DRV8245 10 s with PWM, worst regulation corner",8.621,7.7,A,-11.96,EXCEEDED,needs a stall timeout below 10 s
+Servo buck output,2.3,6,A,61.67,OK,DS3235 stall at 7.4 V
+Servo inductor saturation against high-side limit max,11.5,18,A,36.11,OK,DS
+Servo rail maximum against servo maximum,7.046,7.4,V,4.778,TIGHT,DS
+Motor bus clamp voltage against driver absolute maximum,24.4,40,V,39,OK,SMCJ15A at 61.5 A
+Motor bus clamp voltage against 25 V capacitors,24.4,25,V,2.4,TIGHT,only at the full 61.5 A surge
+Encoder connector contact,0.02,3,A,99.33,OK,DS JST XH
+VLOGIC contacts,0.125,2,A,93.75,OK,two GH contacts
+3.3 V regulator,0.181,0.5,A,63.8,OK,
+Brake resistor against one-arm return power,55.2,94.25,W,41.44,OK,"power, not energy"

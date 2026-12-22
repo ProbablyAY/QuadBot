@@ -1,0 +1,10 @@
+quantity,unit,min,typ,max,requirement,margin_or_result,basis
+"Motor current regulation, reference spread only",A,6.656,7.392,8.128,about 7.4 A (D-007),meets target,DS DRV8245-Q1 p17 VITRIP level 4
+"Motor current regulation, plus 5 % mirror gain and 1 % RIPROPI",A,6.261,7.392,8.621,below 32 A driver OCP and 10 A CSA terminal rating,1.38 A to terminal rating,CALC worst corner
+Current-sense voltage at worst regulation current,V,,2.31,2.54,below 3.3 V ADC range,0.76 V,CALC
+Servo rail,V,6.79,6.917,7.046,6.8 to 7.0 V nominal target; 7.4 V servo maximum,0.35 V to servo maximum; corners leave the 6.8 to 7.0 V band,DS LM61460-Q1 p7 FB 1 %; R 0.5 %
+Brake clamp turns on,V,14.04,14.38,14.73,above full pack (12.6 V; LiHV 13.05 V) and below 15 V TVS standoff,"1.44 V above 12.6 V, 0.99 V above LiHV, 0.27 V below standoff",DS TLV7031 offset 8 mV + half of 17 mV hysteresis; LM4040A 0.1 %; R 1 %
+Brake clamp turns off,V,13.5,13.87,14.24,"above full pack, or the clamp drains the battery","0.90 V above 12.6 V, 0.45 V above LiHV",CALC; output high 4.8 to 5.4 V
+Servo buck start (rising input),V,7.959,8.522,9.102,starts at 9.6 V motor-bus cutoff,0.50 V,DS LM61460-Q1 p6 VEN 1.263 V 5 %
+Servo buck stop (falling input),V,5.412,6.136,6.917,below 9.6 V,2.68 V,DS hysteresis 24/28/32 %
+VMOTOR sense at 24.4 V TVS clamp,V,,3.183,,below 3.3 V,0.12 V,CALC

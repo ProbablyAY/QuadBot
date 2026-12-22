@@ -1,0 +1,17 @@
+part,current_A,ambient_C,loss_W_25C_die,loss_W_hot_die,est_junction_C,limit_C,basis
+DRV8245 (one of two),3,25,0.6436,0.9136,62.73,150,"continuous; 20 kHz, 26 V/us; RthJA 41.3 C/W on the TI board"
+DRV8245 (one of two),3,40,0.6436,0.9136,77.73,150,"continuous; 20 kHz, 26 V/us; RthJA 41.3 C/W on the TI board"
+DRV8245 (one of two),3,60,0.6436,0.9136,97.73,150,"continuous; 20 kHz, 26 V/us; RthJA 41.3 C/W on the TI board"
+DRV8245 (one of two),4,25,0.9813,1.461,85.35,150,"continuous; 20 kHz, 26 V/us; RthJA 41.3 C/W on the TI board"
+DRV8245 (one of two),4,40,0.9813,1.461,100.4,150,"continuous; 20 kHz, 26 V/us; RthJA 41.3 C/W on the TI board"
+DRV8245 (one of two),4,60,0.9813,1.461,120.4,150,"continuous; 20 kHz, 26 V/us; RthJA 41.3 C/W on the TI board"
+DRV8245 (one of two),4.8,25,1.296,1.987,107.1,150,"continuous; 20 kHz, 26 V/us; RthJA 41.3 C/W on the TI board"
+DRV8245 (one of two),4.8,40,1.296,1.987,122.1,150,"continuous; 20 kHz, 26 V/us; RthJA 41.3 C/W on the TI board"
+DRV8245 (one of two),4.8,60,1.296,1.987,142.1,150,"continuous; 20 kHz, 26 V/us; RthJA 41.3 C/W on the TI board"
+DRV8245 (one of two),7.392,25,2.586,4.225,199.5,150,"continuous; 20 kHz, 26 V/us; RthJA 41.3 C/W on the TI board"
+DRV8245 (one of two),7.392,40,2.586,4.225,214.5,150,"continuous; 20 kHz, 26 V/us; RthJA 41.3 C/W on the TI board"
+DRV8245 (one of two),7.392,60,2.586,4.225,234.5,150,"continuous; 20 kHz, 26 V/us; RthJA 41.3 C/W on the TI board"
+LM61460 at servo stall,2.3,60,,1.768,104.2,150,90 % efficiency EST; 25 C/W on the TI EVM
+TLV75533 (SOT-23-5),0.181,60,,0.3077,see note,125,RthJA depends on the DBV thermal table; close in the thermal estimate
+L3 copper loss,2.3,60,,0.06083,,150,DS Bourns DCR 11.5 mohm max
+Q1 while clamping,6.545,60,,0.4627,,150,DS TI 10.8 mohm max at 4.5 V

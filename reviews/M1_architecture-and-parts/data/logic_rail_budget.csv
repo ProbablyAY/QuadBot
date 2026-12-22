@@ -1,0 +1,11 @@
+load,rail,mA,basis
+RP2040,+3V3,100,EST upper planning value; to confirm in the RP2040 datasheet power section
+W25Q16 flash,+3V3,25,EST read/program peak
+THVD1451 quiescent,+3V3,3,"DS THVD1451, driver and receiver on, max"
+THVD1451 driving 120 ohm,+3V3,28,CALC 3.3 V / 120 ohm upper bound
+Two encoders with pull-ups,+3V3,20,EST; encoder supply current not published
+Status LED and pull-ups,+3V3,5,CALC
+Total on +3V3,+3V3,181,limit 500 mA (DS TLV755P)
+Servo signal buffer and pull-ups,+5V,10,EST
+Total on +5V,+5V,191,limit 1000 mA (DS LMR36510)
+Input from VLOGIC at 9.0 V,VLOGIC,125,limit 500 mA hub polyfuse; 2 A across two GH contacts
